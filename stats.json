@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-24T13:51:21",
+  "updated": "2026-12-01T03:17:43",
   "weight": 89.0,
   "weight_date": "2026-11-03",
-  "training_days_total": 196,
-  "last_training_day": "2026-11-24",
+  "training_days_total": 197,
+  "last_training_day": "2026-11-26",
   "lifts": {
     "Squat": {
-      "last_date": "2026-11-09",
-      "last_weight": 115.0,
-      "last_volume": 1430.0,
+      "last_date": "2026-11-26",
+      "last_weight": 90.0,
+      "last_volume": 1500.0,
       "pr": false,
       "pr_weight": 120.0
     },

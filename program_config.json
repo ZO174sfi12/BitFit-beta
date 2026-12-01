@@ -1249,6 +1249,158 @@
           "label": "HOTEL",
           "title": "Hotel workout",
           "until": "2026-12-12"
+        },
+        "Y": {
+          "date": "2026-11-29",
+          "dur": 50,
+          "groups": [
+            {
+              "items": [
+                {
+                  "cue": "3 min licht op de bokszak · schouders met het elastiek · 10 goblet squats met de kettlebell.",
+                  "key": "hg_warmup",
+                  "name": "Opwarmen",
+                  "reps": "300",
+                  "rest": 0,
+                  "sets": 1,
+                  "tier": "WU",
+                  "unit": "sec"
+                }
+              ],
+              "label": "Opwarmen",
+              "min": 5,
+              "tag": "cardio"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Stang geschat ±45–50 kg. 3 tellen zakken. Eerst 1×8 goblet met de kettlebell als opwarming. Meer dan 12 met reserve? Tempo 4 tellen zakken.",
+                  "key": "hg_front_squat",
+                  "load": true,
+                  "name": "Front squat betonstang",
+                  "reps": "8–10",
+                  "rest": 0,
+                  "sets": 3,
+                  "w": 47.5,
+                  "why": "Je squat 90×5 → front squat ±70×5. Met ±50 kg zit je op ±70%: 8–10 reps dicht bij falen."
+                },
+                {
+                  "cue": "Gewicht = stapelnummer, geen echte kilo's. Eerst 1×10 op ±⅓ van de stapel; kies het nummer waarbij rep 10 zwaar is.",
+                  "key": "hg_chest_press",
+                  "load": true,
+                  "name": "Chest press multigym",
+                  "reps": "8–10",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset A · 3 rondes · 90 sec na ronde",
+              "min": 12,
+              "ss": "a"
+            },
+            {
+              "items": [
+                {
+                  "cue": "3 tellen zakken, 1 tel stil onderaan. Te makkelijk? Single-leg RDL 3×8 per been.",
+                  "key": "hg_rdl",
+                  "load": true,
+                  "name": "RDL betonstang",
+                  "reps": "12",
+                  "rest": 0,
+                  "sets": 3,
+                  "w": 47.5
+                },
+                {
+                  "cue": "Stapelnummer. Eerst 1×10 licht. Rep 10 is zwaar.",
+                  "key": "hg_lat_pd",
+                  "load": true,
+                  "name": "Latpulldown multigym",
+                  "reps": "8–10",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset B · 3 rondes · 90 sec na ronde",
+              "min": 12,
+              "ss": "b"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Achterste voet met de veters op de houten bank, niet op je tenen. Houten dumbbells (±4–8 kg?).",
+                  "key": "hg_bss",
+                  "load": true,
+                  "name": "Bulgarian split squat",
+                  "perSide": true,
+                  "reps": "8",
+                  "rest": 0,
+                  "sets": 2
+                },
+                {
+                  "cue": "Stapelnummer. 1 tel vasthouden aan je borst.",
+                  "key": "hg_row",
+                  "load": true,
+                  "name": "Seated row lage kabel",
+                  "reps": "10–12",
+                  "rest": 60,
+                  "sets": 2
+                }
+              ],
+              "label": "Superset C · 2 rondes · 60 sec na ronde",
+              "min": 8,
+              "ss": "c"
+            },
+            {
+              "items": [
+                {
+                  "cue": "45 sec stevig, 45 sec rust. Combinaties zoals bij kickboksen, voeten blijven bewegen.",
+                  "key": "hg_bag",
+                  "name": "Bokszak",
+                  "reps": "45",
+                  "rest": 45,
+                  "sets": 4,
+                  "unit": "sec"
+                }
+              ],
+              "label": "Bokszak · 4 rondes",
+              "min": 6,
+              "tag": "cardio"
+            },
+            {
+              "items": [
+                {
+                  "key": "hg_plank",
+                  "name": "Plank",
+                  "reps": "40",
+                  "rest": 30,
+                  "sets": 2,
+                  "unit": "sec"
+                },
+                {
+                  "key": "hg_carry",
+                  "load": true,
+                  "name": "Suitcase carry kettlebell",
+                  "perSide": true,
+                  "reps": "30 m",
+                  "rest": 45,
+                  "sets": 2
+                }
+              ],
+              "label": "Core · afsluiter",
+              "min": 5,
+              "tag": "core"
+            },
+            {
+              "label": "REV · tenen",
+              "min": 5,
+              "note": "Afsluiter voor de tenen · kies een tegel",
+              "optional": true,
+              "rev": true
+            }
+          ],
+          "label": "HOTEL · GYM",
+          "title": "Hotel workout met gym",
+          "until": "2026-12-12"
         }
       },
       "rev": {
