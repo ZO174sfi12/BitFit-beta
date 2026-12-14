@@ -26133,9 +26133,12 @@ const PHASES = [
   {label:"OPBOUW",short:"OPB",start:"2026-09-28",end:"2026-10-11",color:"#00e676",track:0,desc:"<b>28 sep → 11 okt</b><br>Het volledige blok is onbetraind gebleven — geen enkele krachtsessie, alleen kickboksen op 27 sep en 1 okt. Ook de aanloop van 3 t/m 6 okt is uitgevallen. Laatste barbellsessie blijft 25 sep, dus op 7 okt staat de teller op twaalf dagen onbelast. Herzien op 7 okt: nog zes dagen, twee echte sessies (wo 7, za 10) plus een primer (ma 12). Er komt geen kracht meer bij; het doel is de patronen terughalen en veilig kunnen meten."},
   {label:"HERTEST",short:"TST",start:"2026-10-12",end:"2026-10-13",color:"#ffd600",track:0,desc:"<b>12 → 13 okt</b><br>Week 8. Ma 12 okt korte primer, <b>di 13 okt</b> meten bij Lotte. Bench zware single (doel 105) en OHP 3RM (doel 70 → 1RM 77). Squat en deadlift als 3RM op gevoel, bewust zonder doelgetal. Deadlift mag mét straps."},
   {label:"FULLBODY",short:"FB",start:"2026-10-14",end:"2026-11-18",color:"#00e5ff",track:0,desc:"<b>14 okt → 18 nov</b><br>Doel: gewicht verliezen met spierbehoud. Tot het vertrek naar Colombia. Twee keer fullbody: A (di) squat + bench, B (za) deadlift met straps + OHP, 3 × 5–6. Core zonder rugbuiging vooraan, de rest erna. Unipodaal werk en T3 in superset, REV voor de tenen. Ma zone 2, do en zo kickboksen. Doel is behoud: geslaagd = de gewichten van half oktober staan er half november nog, bij ±86,5 kg."},
+   {label:"VAKANTIE",short:"VAK",start:"2026-11-19",end:"2026-12-13",color:"#8888aa",track:0,desc:"<b>19 nov → 13 dec</b><br>Colombia. Hotelworkouts (X/Y) en één squatsessie op 26 nov, verder geen zware belasting."},
+   {label:"FULLBODY II",short:"FB2",start:"2026-12-14",end:"2027-02-07",color:"#00e5ff",track:0,desc:"<b>14 dec → 7 feb</b><br>Verder cutten richting 16 kg vet, kracht behouden. Herstart op ±70% van de e1RM uit de 3RM-test van november: squat 87,5 · bench 72,5 · deadlift 100 · OHP 55. Ma A (squat + bench), za B (deadlift met straps + OHP), 3 × 5–6, ladder +2,5. Di zone 2, wo intervallen 4×4, do en zo kickboksen. 3RM-test ma 9 en za 14 feb."},
   {label:"TAPER",short:"TPR",start:"2026-07-20",end:"2026-07-26",color:"#4dd0e1",track:1,desc:"<b>20 jul \u2192 26 jul</b><br>Tapering week. Ma gym \u00b7 di wandeling \u00b7 wo gym \u00b7 do muay thai \u00b7 za wandeling \u00b7 zo gym/rust.<br>Gym: gewichten aanhouden, volume omlaag \u2014 T1 2\u00d75 (AMRAP niet pushen), T2 2\u00d710, T3 optioneel."},
   {label:"RUG",short:"RUG",start:"2026-09-14",end:"2026-10-11",color:"#ff3d6b",track:1,desc:"<b>14 sep →</b><br>Lage rug, eenzijdig naast de wervelkolom. Twee episodes: 14 sep squat 95, 19 sep squat 100 (2 reps, gestopt). Flexiegevoelig, extensie verlicht. Aanleiding van het hertest-uitstel naar di 13 okt. Protocol: tab BACK."},
-  {label:"CREATINE",short:"CR",start:"2026-03-24",end:"2099-12-31",color:"#00ffb3",track:2,desc:"<b>24 mrt \u2192</b><br>Creatine/dag. Verwacht watergewicht +1-2kg in eerste weken."}
+  {label:"CREATINE",short:"CR",start:"2026-03-24",end:"2026-11-17",color:"#00ffb3",track:2,desc:"<b>24 mrt \u2192</b><br>Creatine/dag. Verwacht watergewicht +1-2kg in eerste weken."},
+   {label:"CREATINE",short:"CR",start:"2026-12-14",end:"2099-12-31",color:"#00ffb3",track:2,desc:"<b>14 dec \u2192</b><br>Creatine herstart na Colombia (gestopt ±18 nov). Verwacht opnieuw +1-2 kg water de eerste weken."}
 ];
 
 </script>
@@ -26729,7 +26732,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // geen Epley-schatting meer. OHP blijft schatting tot de test van 22 aug.
     // ⚠ CANONIEK: program_config.json (ref_1rm). Bij wijzigen: sync config + program.html + build.js,
     //   draai daarna Downloads/check_program_consistency.py.
-    const REF1RM = {Squat:120, Bench:100, Deadlift:140, OHP:74, Row:82.5, Front:76};
+    const REF1RM = {Squat:126, Bench:104, Deadlift:145, OHP:77, Row:82.5, Front:76};   // e1RM 3RM-test nov (Bert, 14 dec)
     const pct = (w,ref) => ref ? ' · ' + Math.round(w/ref*100) + '% 1RM' : '';
     function platesTxt(w){
       let per = (w-20)/2;
