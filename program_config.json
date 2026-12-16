@@ -1720,19 +1720,22 @@
   "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4."
  },
  "doel_bodycomp": {
-  "_comment": "Bert, 26 okt 2026: doel 86 kg, vet kwijt met behoud van spieren, realistisch scenario (±20% van het gewichtsverlies via BIA-lean). Vervangt KG 85–88 / VET% ≤19,5 / VET ≤15,6 / LEAN ≥71 (baseline apr '26) en de tussenversie vet ≤16 / lean ≥69 / kg ≤88. Getoond in bitstats.html → BODY COMP (BC_GOALS).",
-  "vet_kg_max": 17.2,
+  "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 9 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
+  "vet_kg_max": 14.1,
   "tempo_kg_per_week": -0.25,
   "lean_kg_min": 68.8,
   "gewicht_ondergrens": null,
   "vet_pct": "enkel info",
   "bron_metingen": "GYM/health/health_body.csv (iPhone-opdracht via mail), anders Jefit",
-  "gewicht_kg_doel": 86,
-  "vet_pct_bij_doel": 20.0,
-  "verwacht_bereikt": "half december 2026 bij −0,25 kg/week",
-  "daarna": "beslissen of verder richting 16 kg vet",
+  "gewicht_kg_doel": 83,
+  "vet_pct_bij_doel": 17.0,
+  "verwacht_bereikt": "±begin april 2027 bij −0,25 kg/week",
+  "daarna": "evalueren: onderhoud of verder richting 15% (±81 kg)",
   "delta_vet_pct_per_maand": -0.7,
-  "kracht": "geen automatische check; Bert en Lotte evalueren de progressie zelf (26 okt 2026)"
+  "kracht": "geen automatische check; Bert en Lotte evalueren de progressie zelf (26 okt 2026)",
+  "tussendoel_kg": 85,
+  "tussendoel_datum": "2027-02-09",
+  "bron_doel": "ACE body fat categories (fitness 14–17%, men); Bert koos 83 kg op 16 dec 2026"
  },
  "doel_vo2max": {
   "_comment": "Bert, 3 nov 2026 (bijgewerkt 12 nov). VO2max-doelen gelden voor de loop-VO2max (zone2_test.json → looptesten). Fiets-VO2max (Domyos-fietstest, 140 W echt vermogen na de ijking van 11 nov) is een aparte lijn, ±5–6 lager. Doelen 12 nov: niveau behouden door Colombia (44), daarna 46 · 47 · 48.",
