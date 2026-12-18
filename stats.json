@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-16T13:18:23",
+    "generated": "2026-12-16T13:54:01",
     "date": "2026-12-16",
     "weight": {
       "last": 86.5,
@@ -176,8 +176,8 @@
       "avg3": 86.5,
       "avg7": 86.93,
       "delta_7d": null,
-      "fat_pct": null,
-      "fat_date": null,
+      "fat_pct": 20.8,
+      "fat_date": "2026-12-16",
       "spark": [
         {
           "date": "2026-10-25",

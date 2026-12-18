@@ -1,6 +1,6 @@
 {
  "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
- "laatste_update": "2026-12-14",
+ "laatste_update": "2026-12-16",
  "blokken": {
   "TAPER": {
    "start": "2026-07-20",
@@ -1439,6 +1439,89 @@
      "label": "HOTEL · GYM",
      "title": "Hotel workout met gym",
      "until": "2026-12-12"
+    },
+    "Z2": {
+     "title": "Zone 2",
+     "dur": 55,
+     "cardio": true,
+     "groups": [
+      {
+       "label": "Zone 2",
+       "tag": "cardio",
+       "min": 55,
+       "items": [
+        {
+         "key": "cardio_zone2",
+         "name": "Zone 2 · fiets, roeier of lopen",
+         "tier": "Z2",
+         "sets": 1,
+         "reps": "2700",
+         "rest": 0,
+         "unit": "sec",
+         "hr": true,
+         "cue": "HR 120–135, praattempo. 45–60 min: start de timer, tik Stop als je klaar bent en vul je gemiddelde hartslag in."
+        }
+       ]
+      }
+     ]
+    },
+    "INT": {
+     "title": "Intervallen 4×4",
+     "dur": 40,
+     "cardio": true,
+     "groups": [
+      {
+       "label": "Opwarmen",
+       "tag": "cardio",
+       "min": 10,
+       "items": [
+        {
+         "key": "cardio_int_warmup",
+         "name": "Inlopen of inroeien",
+         "tier": "WU",
+         "sets": 1,
+         "reps": "600",
+         "rest": 0,
+         "unit": "sec",
+         "cue": "Rustig opbouwen tot ±140 bpm."
+        }
+       ]
+      },
+      {
+       "label": "Intervallen",
+       "tag": "cardio",
+       "min": 25,
+       "items": [
+        {
+         "key": "cardio_int_4x4",
+         "name": "4 min hard",
+         "tier": "INT",
+         "sets": 4,
+         "reps": "240",
+         "rest": 180,
+         "unit": "sec",
+         "hr": true,
+         "cue": "HR ±165–170 in de laatste 2 minuten · 3 min rustig ertussen · roeier of lopen, niet de dag vóór zware squat of deadlift. Vul na elk blok je gemiddelde of piekhartslag in."
+        }
+       ]
+      },
+      {
+       "label": "Uitlopen",
+       "tag": "cardio",
+       "min": 5,
+       "items": [
+        {
+         "key": "cardio_int_cooldown",
+         "name": "Uitlopen",
+         "tier": "WU",
+         "sets": 1,
+         "reps": "300",
+         "rest": 0,
+         "unit": "sec"
+        }
+       ]
+      }
+     ]
     }
    },
    "rev": {
@@ -1648,7 +1731,9 @@
   "weekdagen": {
    "A": 1,
    "B": 6,
-   "_uitleg": "Python-weekdagnummer niet: JS getDay(), ma=1 … za=6"
+   "_uitleg": "Python-weekdagnummer niet: JS getDay(), ma=1 … za=6",
+   "Z2": 2,
+   "INT": 3
   },
   "bijsturing": {
    "_uitleg": "Per datum en lift een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek).",
@@ -1717,7 +1802,8 @@
     }
    }
   },
-  "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4."
+  "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
+  "cardio_sessies_bron": "Bert, 16 dec 2026: zone 2 (di) en intervallen 4×4 (wo) als eigen sessies in BitFit Log en op PROGRAM; tellen als actieve dag, niet voor de krachtladder (doel_vo2max.aanpak_vanaf_dec)."
  },
  "doel_bodycomp": {
   "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 9 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
