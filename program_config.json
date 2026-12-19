@@ -1,6 +1,6 @@
 {
  "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
- "laatste_update": "2026-12-16",
+ "laatste_update": "2026-12-19",
  "blokken": {
   "TAPER": {
    "start": "2026-07-20",
@@ -1736,7 +1736,7 @@
    "INT": 3
   },
   "bijsturing": {
-   "_uitleg": "Per datum en lift een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek).",
+   "_uitleg": "Per datum en lift een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Sinds 19 dec ook voor opbouw: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft.",
    "2026-12-21": {
     "squat": {
      "sets": 3,
@@ -1749,6 +1749,55 @@
      "reps": "5–6",
      "w": 77.5,
      "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Eerst 3 × 5 hier, dan verder op de ladder."
+    }
+   },
+   "2026-12-26": {
+    "situp": {
+     "sets": 0
+    },
+    "flutter_kick": {
+     "sets": 0
+    },
+    "superman": {
+     "sets": 0
+    },
+    "leg_raise": {
+     "sets": 0
+    },
+    "side_plank": {
+     "sets": 0
+    },
+    "dead_bug": {
+     "sets": 0
+    },
+    "plank": {
+     "sets": 2,
+     "cue": "Opbouw na de vakantie, week 1: enkel plank 2 × 45 s. Dead bug komt terug op 2/1, side plank en core na op 9/1."
+    },
+    "lat_pulldown": {
+     "sets": 2,
+     "cue": "Opbouw week 1: 2 sets. Vanaf 2/1 weer 3."
+    }
+   },
+   "2027-01-02": {
+    "situp": {
+     "sets": 0
+    },
+    "flutter_kick": {
+     "sets": 0
+    },
+    "superman": {
+     "sets": 0
+    },
+    "leg_raise": {
+     "sets": 0
+    },
+    "side_plank": {
+     "sets": 0
+    },
+    "plank": {
+     "sets": 2,
+     "cue": "Opbouw week 2: plank 2 × 45 s + dead bug. Side plank en core na komen terug op 9/1."
     }
    }
   },
@@ -1803,7 +1852,8 @@
    }
   },
   "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
-  "cardio_sessies_bron": "Bert, 16 dec 2026: zone 2 (di) en intervallen 4×4 (wo) als eigen sessies in BitFit Log en op PROGRAM; tellen als actieve dag, niet voor de krachtladder (doel_vo2max.aanpak_vanaf_dec)."
+  "cardio_sessies_bron": "Bert, 16 dec 2026: zone 2 (di) en intervallen 4×4 (wo) als eigen sessies in BitFit Log en op PROGRAM; tellen als actieve dag, niet voor de krachtladder (doel_vo2max.aanpak_vanaf_dec).",
+  "opbouw_bron": "Bert, 19 dec 2026: kracht B duurt te lang (59 min zonder elastiek en core na) → opbouwen in 3 weken: za 26/12 ±50 min, za 2/1 ±55 min, za 9/1 weer volledig (±70 min). Staat in bijsturing."
  },
  "doel_bodycomp": {
   "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 9 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T13:08:23",
-  "weight": 89.0,
-  "weight_date": "2026-11-03",
-  "training_days_total": 199,
-  "last_training_day": "2026-12-14",
+  "updated": "2026-12-19T13:28:39",
+  "weight": 86.4,
+  "weight_date": "2026-12-19",
+  "training_days_total": 200,
+  "last_training_day": "2026-12-19",
   "lifts": {
     "Squat": {
       "last_date": "2026-12-14",
@@ -13,9 +13,9 @@
       "pr_weight": 120.0
     },
     "Deadlift": {
-      "last_date": "2026-11-14",
-      "last_weight": 140.0,
-      "last_volume": 1615.0,
+      "last_date": "2026-12-19",
+      "last_weight": 100.0,
+      "last_volume": 2040.0,
       "pr": false,
       "pr_weight": 140.0
     },
@@ -34,16 +34,16 @@
       "pr_weight": 72.0
     },
     "OHP": {
-      "last_date": "2026-12-14",
-      "last_weight": 50.0,
-      "last_volume": 670.0,
+      "last_date": "2026-12-19",
+      "last_weight": 60.0,
+      "last_volume": 940.0,
       "pr": false,
       "pr_weight": 70.0
     },
     "Lat PD": {
-      "last_date": "2026-11-07",
-      "last_weight": 45.0,
-      "last_volume": 1440.0,
+      "last_date": "2026-12-19",
+      "last_weight": 40.0,
+      "last_volume": 1280.0,
       "pr": false,
       "pr_weight": 70.0
     },
@@ -168,21 +168,17 @@
     }
   },
   "widget": {
-    "generated": "2026-12-18T09:40:00",
-    "date": "2026-12-16",
+    "generated": "2026-12-19T13:29:17",
+    "date": "2026-12-19",
     "weight": {
-      "last": 85.8,
-      "last_date": "2026-12-18",
-      "avg3": 86.13,
-      "avg7": 86.7,
-      "delta_7d": null,
-      "fat_pct": 20.6,
-      "fat_date": "2026-12-18",
+      "last": 86.4,
+      "last_date": "2026-12-19",
+      "avg3": 86.23,
+      "avg7": 86.34,
+      "delta_7d": -2.3,
+      "fat_pct": 20.8,
+      "fat_date": "2026-12-19",
       "spark": [
-        {
-          "date": "2026-10-26",
-          "kg": 88.8
-        },
         {
           "date": "2026-10-27",
           "kg": 88.5
@@ -234,6 +230,10 @@
         {
           "date": "2026-12-18",
           "kg": 85.8
+        },
+        {
+          "date": "2026-12-19",
+          "kg": 86.4
         }
       ],
       "stale_days": 0
@@ -243,7 +243,7 @@
       "end_fat_pct": 17.0,
       "test_kg": 85,
       "test_date": "2027-02-09",
-      "to_go_kg": 3.1
+      "to_go_kg": 3.2
     },
     "block": {
       "name": "FULLBODY II",
@@ -256,7 +256,7 @@
         "A": "2027-02-09",
         "B": "2027-02-14"
       },
-      "days_to_test": 55
+      "days_to_test": 52
     },
     "schedule": {
       "MA": "Kracht A",
@@ -268,26 +268,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2026-12-16",
-      "day": "WO",
-      "plan": "Intervallen 4×4 min · HR ±165–170"
+      "date": "2026-12-19",
+      "day": "ZA",
+      "plan": "Kracht B"
     },
     "next_days": [
-      {
-        "date": "2026-12-17",
-        "day": "DO",
-        "plan": "Kickboksen"
-      },
-      {
-        "date": "2026-12-18",
-        "day": "VR",
-        "plan": "Rust"
-      },
-      {
-        "date": "2026-12-19",
-        "day": "ZA",
-        "plan": "Kracht B"
-      },
       {
         "date": "2026-12-20",
         "day": "ZO",
@@ -302,6 +287,21 @@
         "date": "2026-12-22",
         "day": "DI",
         "plan": "Zone 2 · 45–60′ · HR 120–135"
+      },
+      {
+        "date": "2026-12-23",
+        "day": "WO",
+        "plan": "Intervallen 4×4 min · HR ±165–170"
+      },
+      {
+        "date": "2026-12-24",
+        "day": "DO",
+        "plan": "Kickboksen"
+      },
+      {
+        "date": "2026-12-25",
+        "day": "VR",
+        "plan": "Rust"
       }
     ],
     "next_strength": {
@@ -309,7 +309,7 @@
       "day": "ZA",
       "session": "B",
       "title": "Deadlift + OHP",
-      "today": false,
+      "today": true,
       "lifts": [
         {
           "key": "deadlift",
@@ -335,22 +335,22 @@
       {
         "lift": "SQ",
         "last_date": "2026-12-14",
-        "days": 2
+        "days": 5
       },
       {
         "lift": "DL",
-        "last_date": "2026-11-14",
-        "days": 32
+        "last_date": "2026-12-19",
+        "days": 0
       },
       {
         "lift": "BP",
         "last_date": "2026-12-14",
-        "days": 2
+        "days": 5
       },
       {
         "lift": "OHP",
-        "last_date": "2026-12-14",
-        "days": 2
+        "last_date": "2026-12-19",
+        "days": 0
       }
     ],
     "activity": {
@@ -358,16 +358,16 @@
         false,
         false,
         false,
-        false,
-        false,
-        false,
         true,
         true,
         false,
-        false
+        false,
+        true,
+        false,
+        true
       ],
-      "active_10d": 2,
-      "streak": 0
+      "active_10d": 4,
+      "streak": 1
     }
   }
 }
