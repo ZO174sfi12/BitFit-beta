@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:21:58",
+  "updated": "2026-12-20T12:59:48",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-20T11:21:58",
+    "generated": "2026-12-20T12:59:48",
     "date": "2026-12-20",
     "weight": {
       "last": 85.3,
@@ -318,16 +318,16 @@
           "sets": 3,
           "reps": "5–6",
           "kg": 90,
-          "cue": "Opnieuw 90: op 14/12 lukte maar één werkset (stijve hamstring). Eerst volledig opwarmen — 60 × 5, 75 × 3, 82,5 × 1 — ook als het rack net vrij is."
+          "cue": "Opnieuw 90: op 14/12 lukte maar één werkset (stijve hamstring). Eerst volledig opwarmen — 60 × 5, 75 × 3, 82,5 × 1 — ook als het rack net vrij is. Haal je 3 × 6, dan volgende keer 95; minstens 5 per set: 92,5."
         },
         {
           "key": "bench",
           "name": "Barbell bench press",
           "tier": "T1",
           "sets": 3,
-          "reps": "5–6",
+          "reps": "5–7",
           "kg": 77.5,
-          "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Eerst 3 × 5 hier, dan verder op de ladder."
+          "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Blijf op 77,5 tot je 3 × 7 haalt, dan 80."
         }
       ]
     },
