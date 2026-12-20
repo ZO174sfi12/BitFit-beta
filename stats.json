@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:59:48",
+  "updated": "2026-12-20T14:29:59",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-20T12:59:48",
+    "generated": "2026-12-20T14:30:00",
     "date": "2026-12-20",
     "weight": {
       "last": 85.3,
@@ -242,7 +242,7 @@
       "end_kg": 83,
       "end_fat_pct": 17.0,
       "test_kg": 85,
-      "test_date": "2027-02-09",
+      "test_date": "2027-02-08",
       "to_go_kg": 2.8
     },
     "block": {
@@ -253,10 +253,10 @@
       "week": 1,
       "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
       "test": {
-        "A": "2027-02-09",
-        "B": "2027-02-14"
+        "A": "2027-02-08",
+        "B": "2027-02-13"
       },
-      "days_to_test": 51
+      "days_to_test": 50
     },
     "schedule": {
       "MA": "Kracht A",

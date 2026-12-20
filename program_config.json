@@ -816,11 +816,13 @@
   "open": "Ma 16 nov, twee dagen voor vertrek: lichter houden of laten vallen — nog te beslissen. Voorlopig gelijk aan week 5.",
   "progressie_kort": "twee sessies op rij onder 5",
   "voeding": {
-   "tekort": "300–500 kcal per dag · ±0,4–0,5 kg per week",
+   "tekort": "±250–300 kcal per dag · ±0,25 kg per week",
    "eiwit": "1,6–2,2 g per kg · ±140–195 g per dag",
    "extra_verbruik": "stappen en zone 2, geen extra gymwerk",
    "meten": "Weekgemiddelde van de weegschaal, uit minstens 3 wegingen in die week. Minder dan 3 metingen → geen punt, lijn doortrekken. Nooit op een losse weging sturen.",
-   "_basis": "gewicht 88,5–88,8 kg op 2–10 okt (DATA.weight)"
+   "_basis": "gewicht 88,5–88,8 kg op 2–10 okt (DATA.weight)",
+   "_tempo_bron": "Bert, 20 dec 2026: 0,25 kg per week, zoals het doel van 16 dec (doel_bodycomp.tempo_kg_per_week). Vervangt 300–500 kcal · ±0,4–0,5 kg per week van 13 okt (FULLBODY I).",
+   "_eiwit_noot": "Bert, 20 dec 2026: de richtlijn blijft staan; de bovengrens stemt hij af met zijn arts. Niet zelf aanpassen."
   },
   "weekindeling_bron": "Kracht A stond op maandag, daags na twee uur kickboksen op zondag — squat en bench startten dus structureel vermoeid. Geruild met de zone 2 van dinsdag (Bert, 17 okt). · FULLBODY II (Bert, 14 dec): kracht A naar maandag, di zone 2, wo intervallen volgens doel_vo2max.",
   "core_regel": "Sinds 20 dec 2026 (nazicht, voorstel 2): in de gym één ronde vóór de liften — plank 45 s met de wreef op een bankje · side plank 30 s per kant · dead bug 10. Sit-up, flutter kick, superman, leg raise en ab wheel zijn uit de gym. Het ab wheel verhuist naar de vrijwillige groep Core in de REV-sessie thuis (wiel, bankje, dumbbells, matje), 1× per week, niet op vrijdag of zondag. Reden: squat, deadlift en OHP belasten de romp al zwaar; de extra sets kostten ±10 min per sessie. Eerder (17 okt): anti-flexie vóór de liften, flexie erná.",
@@ -1558,10 +1560,10 @@
   "rev_regel": "REV staat los van de gym: thuis ±3× per week op een vrije dag. Na een gymsessie mag, als hij zin heeft. Altijd te loggen als sessie REV in BitFit Log; de oefeningen komen uit GYM/programma/rev_catalog.json (Bert, 24 okt).",
   "kalibratie_24okt": "Deadlift za 24 okt: oplopende werksets 80-90-100-110 × 5 met straps, bewust als kalibratie (Bert, 24 okt). Gewichtentabel voor deadlift nog te herzien op basis hiervan.",
   "achtergrond_kort": [
-   "FULLBODY II (14 dec – 7 feb): verder cutten, herstart na Colombia op ±70% van de e1RM uit de 3RM-test van november. Ma A · za B · di zone 2 · wo intervallen · do/zo kickboksen. 3RM-test ma 9 en za 14 feb.",
+   "FULLBODY II (14 dec – 7 feb): verder cutten, herstart na Colombia op ±70% van de e1RM uit de 3RM-test van november. Ma A · za B · di zone 2 · wo intervallen · do/zo kickboksen. 3RM-test ma 8 en za 13 feb.",
    "Bij slecht herstel (slechte nacht, rustpols 5 slagen hoger, felle spierpijn) valt eerst de 4×4 weg, daarna een deel van zone 2. De twee krachtsessies blijven.",
    "Conditie volg je op de fietsindex: hartslag op de Domyos bij niveau 8 aan 85 rpm, om de week in de zone 2-sessie. VO2max per kg stijgt mee met gewichtsverlies en is een afgeleide.",
-   "Doel: gewicht verliezen met spierbehoud, richting 16 kg vet. Kracht behouden en waar het kan opbouwen.",
+   "Doel: gewicht verliezen met spierbehoud, richting 16 kg vet. Geslaagd als de 3RM van november er op de test opnieuw staat (squat 115 · bench 95 · deadlift 130 · OHP 70) bij een weekgemiddelde van hoogstens 85 kg.",
    "Superset: A1, meteen A2, dan pas rust — dat is één ronde. In sessie A doe je polsextensie en cable row na elkaar.",
    "Bijwerk: laatste set 1–3 herhalingen van falen. Alle sets bovenaan de range → een stap zwaarder, evenwicht gaat voor. Single-leg RDL contralateraal: 15 → 17,5 → 20 kg.",
    "Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg.",
@@ -1570,7 +1572,7 @@
    "Deadlift met straps. Alleen omhoog als de rug de dag erna rustig is.",
    "Trekwerk: geen barbell row (onderarm). Cable row in A, lat pulldown in B, allebei neutrale greep.",
    "REV staat los van de gym: thuis ±3× per week, na de gym mag als je zin hebt. Core thuis telt apart.",
-   "Voeding: tekort 300–500 kcal per dag, eiwit 1,6–2,2 g per kg, extra verbruik via stappen en zone 2. Stuur op het weekgemiddelde uit minstens 3 wegingen."
+   "Voeding: tekort ±250–300 kcal per dag (±0,25 kg per week), eiwit 1,6–2,2 g per kg, extra verbruik via stappen en zone 2. Stuur op het weekgemiddelde uit minstens 3 wegingen."
   ],
   "cardio_test": "FULLBODY II (Bert, 20 dec 2026): fietsindex is de hoofdmaat voor conditie. Dinsdag, in de zone 2-sessie, om de week: submaximale fietstest thuis op de Domyos EB 500 (Kinomap; hartslag uit OpenCircuit). Zadel 7 gaatjes · 5 min inrijden niveau 4 · 20 min niveau 8 vast aan 85 rpm · meetwaarde = gemiddelde hartslag min 15–25. Daarna vrij in zone 2. De andere week de looptest. Bert stuurt de Kinomap-zip; Claude vult bitfit-data/zone2_test.json. (Vorig blok: maandag, protocol 2 nov.)",
   "rm_test": {
@@ -1742,11 +1744,13 @@
    "weken": 8,
    "label": "14 dec – 7 feb",
    "test": {
-    "A": "2027-02-09",
-    "B": "2027-02-14"
+    "A": "2027-02-08",
+    "B": "2027-02-13"
    },
    "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
-   "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec."
+   "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec.",
+   "test_bron": "Bert, 20 dec 2026: 'ma 9 en za 14 feb' klopte niet (9 feb 2027 is een dinsdag, 14 feb een zondag; de dagnummers kwamen van november). Juist: ma 8 feb (A) en za 13 feb (B). Piekweek: ma 1 feb (A) en za 6 feb (B), 3 × 3. Opwarming, pogingen en piekgewichten legt Claude rond 30 jan voor op basis van de werkgewichten van dan; daarna in piek en rm_test zetten.",
+   "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026)."
   },
   "weekdagen": {
    "A": 1,
@@ -1871,7 +1875,7 @@
   "teen_regel": "Bert, 20 dec 2026 (nazicht, voorstel 4, aangepast): plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft: 4×4 en zone 2 houden 'roeier of lopen'."
  },
  "doel_bodycomp": {
-  "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 9 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
+  "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
   "vet_kg_max": 14.1,
   "tempo_kg_per_week": -0.25,
   "lean_kg_min": 68.8,
@@ -1885,7 +1889,7 @@
   "delta_vet_pct_per_maand": -0.7,
   "kracht": "geen automatische check; Bert en Lotte evalueren de progressie zelf (26 okt 2026)",
   "tussendoel_kg": 85,
-  "tussendoel_datum": "2027-02-09",
+  "tussendoel_datum": "2027-02-08",
   "bron_doel": "ACE body fat categories (fitness 14–17%, men); Bert koos 83 kg op 16 dec 2026"
  },
  "doel_vo2max": {
