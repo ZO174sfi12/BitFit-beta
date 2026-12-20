@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T13:28:39",
-  "weight": 86.4,
-  "weight_date": "2026-12-19",
+  "updated": "2026-12-20T11:07:05",
+  "weight": 85.3,
+  "weight_date": "2026-12-20",
   "training_days_total": 200,
   "last_training_day": "2026-12-19",
   "lifts": {
@@ -168,21 +168,17 @@
     }
   },
   "widget": {
-    "generated": "2026-12-19T13:29:17",
-    "date": "2026-12-19",
+    "generated": "2026-12-20T11:07:06",
+    "date": "2026-12-20",
     "weight": {
-      "last": 86.4,
-      "last_date": "2026-12-19",
-      "avg3": 86.23,
-      "avg7": 86.34,
-      "delta_7d": -2.3,
-      "fat_pct": 20.8,
-      "fat_date": "2026-12-19",
+      "last": 85.3,
+      "last_date": "2026-12-20",
+      "avg3": 85.83,
+      "avg7": 86.17,
+      "delta_7d": -2.7,
+      "fat_pct": 20.2,
+      "fat_date": "2026-12-20",
       "spark": [
-        {
-          "date": "2026-10-27",
-          "kg": 88.5
-        },
         {
           "date": "2026-10-28",
           "kg": 88.5
@@ -234,6 +230,10 @@
         {
           "date": "2026-12-19",
           "kg": 86.4
+        },
+        {
+          "date": "2026-12-20",
+          "kg": 85.3
         }
       ],
       "stale_days": 0
@@ -243,7 +243,7 @@
       "end_fat_pct": 17.0,
       "test_kg": 85,
       "test_date": "2027-02-09",
-      "to_go_kg": 3.2
+      "to_go_kg": 2.8
     },
     "block": {
       "name": "FULLBODY II",
@@ -256,7 +256,7 @@
         "A": "2027-02-09",
         "B": "2027-02-14"
       },
-      "days_to_test": 52
+      "days_to_test": 51
     },
     "schedule": {
       "MA": "Kracht A",
@@ -268,16 +268,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2026-12-19",
-      "day": "ZA",
-      "plan": "Kracht B"
+      "date": "2026-12-20",
+      "day": "ZO",
+      "plan": "Kickboksen"
     },
     "next_days": [
-      {
-        "date": "2026-12-20",
-        "day": "ZO",
-        "plan": "Kickboksen"
-      },
       {
         "date": "2026-12-21",
         "day": "MA",
@@ -302,32 +297,37 @@
         "date": "2026-12-25",
         "day": "VR",
         "plan": "Rust"
+      },
+      {
+        "date": "2026-12-26",
+        "day": "ZA",
+        "plan": "Kracht B"
       }
     ],
     "next_strength": {
-      "date": "2026-12-19",
-      "day": "ZA",
-      "session": "B",
-      "title": "Deadlift + OHP",
-      "today": true,
+      "date": "2026-12-21",
+      "day": "MA",
+      "session": "A",
+      "title": "Squat + bench",
+      "today": false,
       "lifts": [
         {
-          "key": "deadlift",
-          "name": "Deadlift met straps",
+          "key": "squat",
+          "name": "Back squat",
           "tier": "T1",
           "sets": 3,
           "reps": "5–6",
-          "kg": 100,
-          "cue": null
+          "kg": 90,
+          "cue": "Opnieuw 90: op 14/12 lukte maar één werkset (stijve hamstring). Eerst volledig opwarmen — 60 × 5, 75 × 3, 82,5 × 1 — ook als het rack net vrij is."
         },
         {
-          "key": "ohp",
-          "name": "Overhead press",
+          "key": "bench",
+          "name": "Barbell bench press",
           "tier": "T1",
           "sets": 3,
           "reps": "5–6",
-          "kg": 55,
-          "cue": null
+          "kg": 77.5,
+          "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Eerst 3 × 5 hier, dan verder op de ladder."
         }
       ]
     },
@@ -335,39 +335,39 @@
       {
         "lift": "SQ",
         "last_date": "2026-12-14",
-        "days": 5
+        "days": 6
       },
       {
         "lift": "DL",
         "last_date": "2026-12-19",
-        "days": 0
+        "days": 1
       },
       {
         "lift": "BP",
         "last_date": "2026-12-14",
-        "days": 5
+        "days": 6
       },
       {
         "lift": "OHP",
         "last_date": "2026-12-19",
-        "days": 0
+        "days": 1
       }
     ],
     "activity": {
       "days_10d": [
         false,
         false,
-        false,
         true,
         true,
         false,
         false,
         true,
         false,
-        true
+        true,
+        false
       ],
       "active_10d": 4,
-      "streak": 1
+      "streak": 0
     }
   }
 }
