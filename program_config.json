@@ -1750,7 +1750,14 @@
    "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
    "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec.",
    "test_bron": "Bert, 20 dec 2026: 'ma 9 en za 14 feb' klopte niet (9 feb 2027 is een dinsdag, 14 feb een zondag; de dagnummers kwamen van november). Juist: ma 8 feb (A) en za 13 feb (B). Piekweek: ma 1 feb (A) en za 6 feb (B), 3 × 3. Opwarming, pogingen en piekgewichten legt Claude rond 30 jan voor op basis van de werkgewichten van dan; daarna in piek en rm_test zetten.",
-   "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026)."
+   "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026).",
+   "doel_3rm": {
+    "Squat": 115,
+    "Bench": 95,
+    "Deadlift": 130,
+    "OHP": 70,
+    "_bron": "Winconditie (Bert, 20 dec 2026): de 3RM van november evenaren. PROGRAM toont per lift 'startgewicht → 3RM-doel' omdat FULLBODY II na de start geen gepland gewicht per sessie meer heeft (de ladder beslist)."
+   }
   },
   "weekdagen": {
    "A": 1,
