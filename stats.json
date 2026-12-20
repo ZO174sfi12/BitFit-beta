@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:07:05",
+  "updated": "2026-12-20T11:21:58",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-20T11:07:06",
+    "generated": "2026-12-20T11:21:58",
     "date": "2026-12-20",
     "weight": {
       "last": 85.3,
