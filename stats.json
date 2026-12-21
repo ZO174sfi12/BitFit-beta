@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:09:13",
+  "updated": "2026-12-21T13:18:19",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-21T09:22:40",
+    "generated": "2026-12-21T13:18:19",
     "date": "2026-12-21",
     "weight": {
       "last": 85.3,
@@ -370,10 +370,10 @@
         false,
         true,
         false,
-        false
+        true
       ],
-      "active_10d": 4,
-      "streak": 0
+      "active_10d": 5,
+      "streak": 1
     },
     "strength": {
       "haalbaar": 2,
