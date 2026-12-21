@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-21T13:18:19",
+    "generated": "2026-12-21T13:22:34",
     "date": "2026-12-21",
     "weight": {
       "last": 85.3,
@@ -276,18 +276,18 @@
     "today": {
       "date": "2026-12-21",
       "day": "MA",
-      "plan": "Kracht A"
+      "plan": "Thuis: core + REV · loopje"
     },
     "next_days": [
       {
         "date": "2026-12-22",
         "day": "DI",
-        "plan": "Zone 2 · 45–60′ · HR 120–135"
+        "plan": "Kracht A"
       },
       {
         "date": "2026-12-23",
         "day": "WO",
-        "plan": "Intervallen 4×4 min · HR ±165–170"
+        "plan": "Zone 2 · ±45′ · HR ≤135 · fietstest"
       },
       {
         "date": "2026-12-24",
@@ -297,12 +297,12 @@
       {
         "date": "2026-12-25",
         "day": "VR",
-        "plan": "Rust"
+        "plan": "Kracht B"
       },
       {
         "date": "2026-12-26",
         "day": "ZA",
-        "plan": "Kracht B"
+        "plan": "Rust"
       },
       {
         "date": "2026-12-27",
@@ -311,11 +311,11 @@
       }
     ],
     "next_strength": {
-      "date": "2026-12-21",
-      "day": "MA",
+      "date": "2026-12-22",
+      "day": "DI",
       "session": "A",
       "title": "Squat + bench",
-      "today": true,
+      "today": false,
       "lifts": [
         {
           "key": "squat",
@@ -335,7 +335,8 @@
           "kg": 77.5,
           "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Blijf op 77,5 tot je 3 × 7 haalt, dan 80."
         }
-      ]
+      ],
+      "verschoven_van": "2026-12-21"
     },
     "rest_days": [
       {
