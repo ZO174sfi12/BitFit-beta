@@ -1,1979 +1,1979 @@
 {
- "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
- "laatste_update": "2026-12-21",
- "negeer_metingen": [
-  {
-   "datum": "2026-12-12",
-   "reden": "Uitschieter (Bert, 21 dec 2026)"
-  }
- ],
- "negeer_metingen_bron": "Bert, 21 dec 2026: wegingen op deze datums tellen niet mee in het 3-daags gemiddelde, de delta, de sparkline, het plan en de lichaamssamenstelling (widget_stats.py, bitfit-blocks.js). De meting zelf blijft in archief.csv en op BitStats staan.",
- "blokken": {
-  "TAPER": {
-   "start": "2026-07-20",
-   "eind": "2026-07-26",
-   "label": "20 – 26 jul"
+  "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
+  "laatste_update": "2026-12-21",
+  "negeer_metingen": [
+    {
+      "datum": "2026-12-12",
+      "reden": "Uitschieter (Bert, 21 dec 2026)"
+    }
+  ],
+  "negeer_metingen_bron": "Bert, 21 dec 2026: wegingen op deze datums tellen niet mee in het 3-daags gemiddelde, de delta, de sparkline, het plan en de lichaamssamenstelling (widget_stats.py, bitfit-blocks.js). De meting zelf blijft in archief.csv en op BitStats staan.",
+  "blokken": {
+    "TAPER": {
+      "start": "2026-07-20",
+      "eind": "2026-07-26",
+      "label": "20 – 26 jul"
+    },
+    "EXPLOSIVE": {
+      "start": "2026-07-27",
+      "eind": "2026-08-20",
+      "label": "27 jul – 20 aug"
+    },
+    "STRENGTH": {
+      "start": "2026-08-24",
+      "eind": "2026-09-20",
+      "label": "24 aug – 20 sep"
+    },
+    "DELOAD": {
+      "start": "2026-09-21",
+      "eind": "2026-09-27",
+      "label": "21 – 27 sep",
+      "week": 5
+    },
+    "TEST": {
+      "start": "2026-10-12",
+      "eind": "2026-10-13",
+      "label": "di 13 okt",
+      "week": 8
+    },
+    "OPBOUW": {
+      "start": "2026-09-28",
+      "eind": "2026-10-11",
+      "label": "28 sep – 11 okt",
+      "week": "6–7"
+    },
+    "FULLBODY": {
+      "start": "2026-10-14",
+      "eind": "2026-11-18",
+      "label": "14 okt – 18 nov"
+    },
+    "FULLBODY2": {
+      "start": "2026-12-14",
+      "eind": "2027-02-07",
+      "label": "14 dec – 7 feb"
+    }
   },
-  "EXPLOSIVE": {
-   "start": "2026-07-27",
-   "eind": "2026-08-20",
-   "label": "27 jul – 20 aug"
-  },
-  "STRENGTH": {
-   "start": "2026-08-24",
-   "eind": "2026-09-20",
-   "label": "24 aug – 20 sep"
-  },
-  "DELOAD": {
-   "start": "2026-09-21",
-   "eind": "2026-09-27",
-   "label": "21 – 27 sep",
-   "week": 5
-  },
-  "TEST": {
-   "start": "2026-10-12",
-   "eind": "2026-10-13",
-   "label": "di 13 okt",
-   "week": 8
-  },
-  "OPBOUW": {
-   "start": "2026-09-28",
-   "eind": "2026-10-11",
-   "label": "28 sep – 11 okt",
-   "week": "6–7"
-  },
-  "FULLBODY": {
-   "start": "2026-10-14",
-   "eind": "2026-11-18",
-   "label": "14 okt – 18 nov"
-  },
-  "FULLBODY2": {
-   "start": "2026-12-14",
-   "eind": "2027-02-07",
-   "label": "14 dec – 7 feb"
-  }
- },
- "speed": {
-  "pct_1rm": "60–70%",
-  "rust": "90 sec",
-  "rust_regel": "langer als snelheid daalt"
- },
- "ref_1rm": {
-  "Squat": 126,
-  "Bench": 104,
-  "Deadlift": 145,
-  "OHP": 77,
-  "Front": 76,
-  "Row": 82.5
- },
- "ref_1rm_bron": "Bijgewerkt 14 dec 2026 (Bert): e1RM uit de 3RM-test van 9/14 nov, reps-Epley zoals de kruischeck — squat 115×3 → 126 · bench 95×3 (+ single 100) → 104 · deadlift 130×3 (+ single 140) → 145 · OHP 70×3 → 77. Row en Front ongewijzigd (3RM 22 aug). Vorige waarden (geteste 1RM 20 aug) in historiek.ref_1rm.",
- "strength_start": {
-  "Squat": 85,
-  "Bench": 72.5,
-  "Deadlift": 100,
-  "OHP": 52.5,
-  "Row": 60
- },
- "strength_start_bron": "70% van de 1RM, naar boven afgerond op 2,5 kg. Herzien 21 aug na feedback van Lotte: starten op 80% en oplopen tot 94% is te zwaar om 3 sets explosief te houden. Nu 71-73% start.",
- "proces_doel_3x5": {
-  "Squat": 105,
-  "Bench": 87.5,
-  "Deadlift": 125,
-  "OHP": 62.5
- },
- "proces_doel_bron": "Werkgewicht in week 4 (14 sep), 80-83% van de 1RM. Lotte: bouw op tot 80%, max 85% — hoger is niet houdbaar voor 3 explosieve sets.",
- "doel_5rm": {
-  "Squat": "105–115",
-  "Bench": "87,5–90",
-  "Deadlift": "125–130",
-  "OHP": "62,5–67,5"
- },
- "doel_5rm_bron": "ondergrens = proces_doel_3x5 (als je 3×5 haalt op dat gewicht, is je 5RM minstens dat); bovengrens = Lotte's 1RM-plafond × 6/7 (inverse Epley). Deadlift 125–130 is een expliciete keuze van Bert (30 jul) en ligt boven de 120 die uit Lotte's 140 zou volgen — af te stemmen 17 aug.",
- "historiek": {
-  "_comment": "Achterhaalde doelwaarden per veld. De checker faalt als zo'n getal nog binnen ~120 tekens van een doel-label staat. Bij een bijsturing: oude waarde hier bijzetten, niet verwijderen.",
-  "proces_doel_3x5": {
-   "Squat": [
-    115
-   ],
-   "Bench": [
-    95
-   ],
-   "Deadlift": [
-    140
-   ],
-   "OHP": [
-    60,
-    65
-   ],
-   "_vervallen": "vervangen door proces_doel_3x4 op 21 aug 2026"
-  },
-  "strength_start": {
-   "Bench": [
-    80
-   ],
-   "Deadlift": [
-    125
-   ],
-   "OHP": [
-    52.5
-   ]
-  },
-  "ref_1rm_geschat": {
-   "Squat": 117,
-   "Bench": 102,
-   "Deadlift": 134,
-   "OHP": 70
-  },
-  "lotte_1rm_range_schatting": {
-   "Squat": "115–135",
-   "Bench": "95–105",
-   "Deadlift": "130–140",
-   "OHP": "70–80"
-  },
-  "hertest_datum": {
-   "was": [
-    "2026-09-28",
-    "2026-10-15"
-   ],
-   "_vervallen": "28 sep -> 15 okt op 24 sep wegens de rug; 15 okt -> 13 okt op 6 okt, dat is de datum die bij Lotte geboekt staat"
-  },
-  "aanloop_week7_blokgewichten": {
-   "Squat": [
-    92.5
-   ],
-   "Deadlift": [
-    90
-   ],
-   "Bench": [
-    90
-   ],
-   "OHP": [
-    65
-   ],
-   "Row": [
-    60
-   ],
-   "_vervallen": "week 7 als gewone opbouwweek is vervallen op 3 okt 2026. Week 6 (28 sep – 4 okt) is niet getraind: Bert deed die week geen kracht, alleen kickboksen op do 1 okt. Daarmee is er geen opbouwblok meer maar een aanloop van tien dagen naar di 13 okt — zie aanloop_13okt."
-  },
-  "doel_1rm_hertest_squat_dl": {
-   "Squat": [
-    130
-   ],
-   "Deadlift": [
-    150
-   ],
-   "SBD": [
-    385
-   ],
-   "_vervallen": "vervangen door 3RM op gevoel zonder doelgetal op 24 sep 2026"
-  },
-  "opbouw_gewichten": {
-   "week6": {
-    "Squat": [
-     80
-    ],
-    "Bench": [
-     82.5
-    ],
-    "OHP": [
-     60
-    ]
-   },
-   "week7": {
-    "Squat": [
-     87.5
-    ],
-    "Bench": [
-     85
-    ],
-    "OHP": [
-     62.5
-    ]
-   },
-   "_vervallen": "opgetrokken op 27 sep 2026 na de sessie van 25 sep"
-  },
-  "hertest_scope_deadlift": {
-   "was": "deadlift als 3RM op gevoel met straps, start 105",
-   "_vervallen": "geschrapt op 10 okt 2026 — negentien dagen zonder deadlift in de aanloop"
+  "speed": {
+    "pct_1rm": "60–70%",
+    "rust": "90 sec",
+    "rust_regel": "langer als snelheid daalt"
   },
   "ref_1rm": {
-   "waarden": {
+    "Squat": 126,
+    "Bench": 104,
+    "Deadlift": 145,
+    "OHP": 77,
+    "Front": 76,
+    "Row": 82.5
+  },
+  "ref_1rm_bron": "Bijgewerkt 14 dec 2026 (Bert): e1RM uit de 3RM-test van 9/14 nov, reps-Epley zoals de kruischeck — squat 115×3 → 126 · bench 95×3 (+ single 100) → 104 · deadlift 130×3 (+ single 140) → 145 · OHP 70×3 → 77. Row en Front ongewijzigd (3RM 22 aug). Vorige waarden (geteste 1RM 20 aug) in historiek.ref_1rm.",
+  "strength_start": {
+    "Squat": 85,
+    "Bench": 72.5,
+    "Deadlift": 100,
+    "OHP": 52.5,
+    "Row": 60
+  },
+  "strength_start_bron": "70% van de 1RM, naar boven afgerond op 2,5 kg. Herzien 21 aug na feedback van Lotte: starten op 80% en oplopen tot 94% is te zwaar om 3 sets explosief te houden. Nu 71-73% start.",
+  "proces_doel_3x5": {
+    "Squat": 105,
+    "Bench": 87.5,
+    "Deadlift": 125,
+    "OHP": 62.5
+  },
+  "proces_doel_bron": "Werkgewicht in week 4 (14 sep), 80-83% van de 1RM. Lotte: bouw op tot 80%, max 85% — hoger is niet houdbaar voor 3 explosieve sets.",
+  "doel_5rm": {
+    "Squat": "105–115",
+    "Bench": "87,5–90",
+    "Deadlift": "125–130",
+    "OHP": "62,5–67,5"
+  },
+  "doel_5rm_bron": "ondergrens = proces_doel_3x5 (als je 3×5 haalt op dat gewicht, is je 5RM minstens dat); bovengrens = Lotte's 1RM-plafond × 6/7 (inverse Epley). Deadlift 125–130 is een expliciete keuze van Bert (30 jul) en ligt boven de 120 die uit Lotte's 140 zou volgen — af te stemmen 17 aug.",
+  "historiek": {
+    "_comment": "Achterhaalde doelwaarden per veld. De checker faalt als zo'n getal nog binnen ~120 tekens van een doel-label staat. Bij een bijsturing: oude waarde hier bijzetten, niet verwijderen.",
+    "proces_doel_3x5": {
+      "Squat": [
+        115
+      ],
+      "Bench": [
+        95
+      ],
+      "Deadlift": [
+        140
+      ],
+      "OHP": [
+        60,
+        65
+      ],
+      "_vervallen": "vervangen door proces_doel_3x4 op 21 aug 2026"
+    },
+    "strength_start": {
+      "Bench": [
+        80
+      ],
+      "Deadlift": [
+        125
+      ],
+      "OHP": [
+        52.5
+      ]
+    },
+    "ref_1rm_geschat": {
+      "Squat": 117,
+      "Bench": 102,
+      "Deadlift": 134,
+      "OHP": 70
+    },
+    "lotte_1rm_range_schatting": {
+      "Squat": "115–135",
+      "Bench": "95–105",
+      "Deadlift": "130–140",
+      "OHP": "70–80"
+    },
+    "hertest_datum": {
+      "was": [
+        "2026-09-28",
+        "2026-10-15"
+      ],
+      "_vervallen": "28 sep -> 15 okt op 24 sep wegens de rug; 15 okt -> 13 okt op 6 okt, dat is de datum die bij Lotte geboekt staat"
+    },
+    "aanloop_week7_blokgewichten": {
+      "Squat": [
+        92.5
+      ],
+      "Deadlift": [
+        90
+      ],
+      "Bench": [
+        90
+      ],
+      "OHP": [
+        65
+      ],
+      "Row": [
+        60
+      ],
+      "_vervallen": "week 7 als gewone opbouwweek is vervallen op 3 okt 2026. Week 6 (28 sep – 4 okt) is niet getraind: Bert deed die week geen kracht, alleen kickboksen op do 1 okt. Daarmee is er geen opbouwblok meer maar een aanloop van tien dagen naar di 13 okt — zie aanloop_13okt."
+    },
+    "doel_1rm_hertest_squat_dl": {
+      "Squat": [
+        130
+      ],
+      "Deadlift": [
+        150
+      ],
+      "SBD": [
+        385
+      ],
+      "_vervallen": "vervangen door 3RM op gevoel zonder doelgetal op 24 sep 2026"
+    },
+    "opbouw_gewichten": {
+      "week6": {
+        "Squat": [
+          80
+        ],
+        "Bench": [
+          82.5
+        ],
+        "OHP": [
+          60
+        ]
+      },
+      "week7": {
+        "Squat": [
+          87.5
+        ],
+        "Bench": [
+          85
+        ],
+        "OHP": [
+          62.5
+        ]
+      },
+      "_vervallen": "opgetrokken op 27 sep 2026 na de sessie van 25 sep"
+    },
+    "hertest_scope_deadlift": {
+      "was": "deadlift als 3RM op gevoel met straps, start 105",
+      "_vervallen": "geschrapt op 10 okt 2026 — negentien dagen zonder deadlift in de aanloop"
+    },
+    "ref_1rm": {
+      "waarden": {
+        "Squat": 120,
+        "Bench": 100,
+        "Deadlift": 140,
+        "OHP": 74,
+        "Front": 76,
+        "Row": 82.5
+      },
+      "_vervallen": "vervangen op 14 dec 2026 door de e1RM uit de 3RM-test van 9 en 14 nov"
+    }
+  },
+  "vervallen_teksten": {
+    "_comment": "Formuleringen die bij een herziening zijn vervangen en NERGENS meer mogen voorkomen. check_program_consistency.py faalt als het er een vindt. Zo valt prozadrift op — losse getallen checken werkt niet (65 kg is elders legitiem), volledige zinsdelen wel. Vul dit aan bij elke toekomstige bijsturing.",
+    "teksten": [
+      "Doel nu bijgesteld naar 65 kg",
+      "STRENGTH-startweek van 125 kg",
+      "+5 kg (beginweken)",
+      "+5 kg/wk zolang licht",
+      "wekelijkse proces-doel",
+      "115 kg · 3×5",
+      "95 kg · 3×5",
+      "140 kg · 2×5+AMRAP",
+      "65 kg · 3×5",
+      "Bench en deadlift zitten dicht bij de testweek-range",
+      "squat 115 · bench 95 · deadlift 140",
+      "wk 8 · do 15 okt",
+      "do 15 okt meten bij Lotte",
+      "hertest van do 15 okt",
+      "Donderdag 15 oktober: alles in één sessie",
+      "Ma 12 en wo 14 oktober zijn afbouw",
+      "wo 14 okt afbouw op ~60%",
+      "De doelen voor 15 oktober",
+      "ma 28 sep → do 15 okt",
+      "bench 82,5 → 85",
+      "PROCES-DOEL · 3×5",
+      "RECORD NU · JUN–JUL",
+      "Twee lagen.",
+      "Hertest bij Lotte op ma 28 sep",
+      "Ma 28 sep: hertest bij Lotte",
+      "Rest van die week vrij",
+      "sets van 5 → houden · onder 5",
+      "Rug met elastiek 12–15",
+      "Onderarmoefeningen (Lotte) 10–15",
+      "lichter houden of laten vallen",
+      "Core 10 min → T1",
+      "T3 superset (2 rondes)"
+    ]
+  },
+  "kalibratie_lotte": "20 aug",
+  "test_aanpak": "De meting van ma 28 sep is NIET doorgegaan — verschoven op 24 sep na twee rugepisodes (14 en 19 sep), eerst naar donderdag 15 en definitief naar dinsdag 13 oktober (Bert, 3 okt). Aanloop: tien dagen met drie krachtsessies (ma 5, wo 7, za 10 okt), een primer op ma 12 okt en de meting op di 13 okt. Alles in één sessie bij Lotte: bench een zware single op RPE 9 (doel 105) en OHP een 3RM (doel 70 → 1RM 77). Squat en deadlift krijgen expres GEEN doelgetal: klimmen in stappen tot de rep traag wordt of de rug praat — wat het eerst komt — en dat is de 3RM. Deadlift mag mét straps (Lotte, bevestigd 3 okt). Row wordt niet getest.",
+  "getest_1rm": {
     "Squat": 120,
     "Bench": 100,
     "Deadlift": 140,
     "OHP": 74,
-    "Front": 76,
     "Row": 82.5
-   },
-   "_vervallen": "vervangen op 14 dec 2026 door de e1RM uit de 3RM-test van 9 en 14 nov"
-  }
- },
- "vervallen_teksten": {
-  "_comment": "Formuleringen die bij een herziening zijn vervangen en NERGENS meer mogen voorkomen. check_program_consistency.py faalt als het er een vindt. Zo valt prozadrift op — losse getallen checken werkt niet (65 kg is elders legitiem), volledige zinsdelen wel. Vul dit aan bij elke toekomstige bijsturing.",
-  "teksten": [
-   "Doel nu bijgesteld naar 65 kg",
-   "STRENGTH-startweek van 125 kg",
-   "+5 kg (beginweken)",
-   "+5 kg/wk zolang licht",
-   "wekelijkse proces-doel",
-   "115 kg · 3×5",
-   "95 kg · 3×5",
-   "140 kg · 2×5+AMRAP",
-   "65 kg · 3×5",
-   "Bench en deadlift zitten dicht bij de testweek-range",
-   "squat 115 · bench 95 · deadlift 140",
-   "wk 8 · do 15 okt",
-   "do 15 okt meten bij Lotte",
-   "hertest van do 15 okt",
-   "Donderdag 15 oktober: alles in één sessie",
-   "Ma 12 en wo 14 oktober zijn afbouw",
-   "wo 14 okt afbouw op ~60%",
-   "De doelen voor 15 oktober",
-   "ma 28 sep → do 15 okt",
-   "bench 82,5 → 85",
-   "PROCES-DOEL · 3×5",
-   "RECORD NU · JUN–JUL",
-   "Twee lagen.",
-   "Hertest bij Lotte op ma 28 sep",
-   "Ma 28 sep: hertest bij Lotte",
-   "Rest van die week vrij",
-   "sets van 5 → houden · onder 5",
-   "Rug met elastiek 12–15",
-   "Onderarmoefeningen (Lotte) 10–15",
-   "lichter houden of laten vallen",
-   "Core 10 min → T1",
-   "T3 superset (2 rondes)"
-  ]
- },
- "kalibratie_lotte": "20 aug",
- "test_aanpak": "De meting van ma 28 sep is NIET doorgegaan — verschoven op 24 sep na twee rugepisodes (14 en 19 sep), eerst naar donderdag 15 en definitief naar dinsdag 13 oktober (Bert, 3 okt). Aanloop: tien dagen met drie krachtsessies (ma 5, wo 7, za 10 okt), een primer op ma 12 okt en de meting op di 13 okt. Alles in één sessie bij Lotte: bench een zware single op RPE 9 (doel 105) en OHP een 3RM (doel 70 → 1RM 77). Squat en deadlift krijgen expres GEEN doelgetal: klimmen in stappen tot de rep traag wordt of de rug praat — wat het eerst komt — en dat is de 3RM. Deadlift mag mét straps (Lotte, bevestigd 3 okt). Row wordt niet getest.",
- "getest_1rm": {
-  "Squat": 120,
-  "Bench": 100,
-  "Deadlift": 140,
-  "OHP": 74,
-  "Row": 82.5
- },
- "getest_1rm_bron": "Squat 120 · bench 100 · deadlift 140 getest bij Lotte op 20 aug (zware single RPE 9). OHP en Row op 22 aug als 3RM getest (67,5 en 75 kg) — 1RM afgeleid via 3RM x 1,1: 74,25 en 82,5.",
- "progressie_per_week": {
-  "lower": 5.0,
-  "upper": 2.5
- },
- "progressie_bron": "Bert, 21 aug: +5 kg/week op squat en deadlift, +2,5 kg/week op bench, OHP en row. Lineair t/m week 4 (14 sep); daarna deload, want week 5-6 zou boven 95% van de 1RM uitkomen en dat is niet houdbaar op 3×3-4.",
- "rep_schema": {
-  "hoofdliften": "week 1-2: 3 sets x 4 reps · week 3-4: 3 sets x 3 reps, altijd explosief",
-  "t3": "3 sets x 3-5 reps",
-  "deload": "2 sets x 3 op ~60% 1RM"
- },
- "doel_1rm_bron": "Hertest ma 28 sep. Squat/bench/deadlift afgeleid uit het werkgewicht van week 4. OHP en Row hebben nog geen geteste 1RM — hun linkerzijde is de verwachte 1RM uit de 3RM-test van 22 aug (3RM x 1,1), rechterzijde dezelfde relatieve sprong als de andere liften. SBD nu 360 (20 aug).",
- "doel_1rm_range": {
-  "Squat": "120–130",
-  "Bench": "100–105",
-  "Deadlift": "140–150",
-  "OHP": "74–77",
-  "Row": "82,5–90"
- },
- "doel_1rm_range_bron": "Band in de voortgangsband: van de geteste 1RM van 20 aug naar het doel van 4 okt. Vervangt Lotte’s schattingsranges, die nu in historiek staan.",
- "test_22aug": {
-  "OHP": {
-   "3RM": 67.5,
-   "afgeleide_1RM": 74,
-   "doel_was": 67.5
   },
-  "Row": {
-   "3RM": 75,
-   "afgeleide_1RM": 82.5,
-   "doel_was": 72.5
+  "getest_1rm_bron": "Squat 120 · bench 100 · deadlift 140 getest bij Lotte op 20 aug (zware single RPE 9). OHP en Row op 22 aug als 3RM getest (67,5 en 75 kg) — 1RM afgeleid via 3RM x 1,1: 74,25 en 82,5.",
+  "progressie_per_week": {
+    "lower": 5.0,
+    "upper": 2.5
   },
-  "formule": "1RM = 3RM x 1,1 (Epley)"
- },
- "sessieduur": {
-  "MA": 70,
-  "WO": 75,
-  "ZA": 75
- },
- "sessieduur_bron": "Geijkt op werkelijke sessies uit de Jefit-export (WORKOUT SESSIONS -> total_time, 55-73 min), niet op een theoretisch model. Per dagtype een echte sessie als ijkpunt plus de v7-toevoegingen: langere T1-rust, T3-rust van 60 naar 120 sec, core als blok van 10 min. Let op: workout_time uit Jefit is onbruikbaar als noemer — die telt alleen expliciet getimede sets (3-20 min/sessie).",
- "proces_doel_eindblok": {
-  "Squat": 100,
-  "Bench": 80,
-  "Deadlift": 110,
-  "OHP": 60,
-  "Row": 67.5
- },
- "pct_regel": "Start op 70% van de geteste 1RM en push elke week het gewicht omhoog tot 80%, maximaal 85%. Criterium is niet het percentage maar de uitvoering: het gewicht moet in één beweging verplaatst worden, niet hakkelend. Gaat het hoger dan 85% en blijft het explosief, dan mag dat.",
- "deload_core": true,
- "lotte_feedback_21aug": "Startpercentage van 80 naar 70, plafond van 94 naar 80-85%, rep-schema begint op 3x4 en gaat naar 3x3, en core blijft ook tijdens de deloadweek staan (in de opwarming) omdat die sessie toch korter is.",
- "topset_week4": {
-  "Squat": 110,
-  "Bench": 90,
-  "Deadlift": 120,
-  "bron": "Eén zware single op ~90% ná de werksets in week 4 (14-20 sep), negen dagen voor de hertest van 28 sep met de deload ertussen. Doel: de opener ijken en de single-vaardigheid oefenen — geen max-poging. Alleen doen als de werksets explosief aanvoelden. Wijkt af van Lotte's plafond van 85%; Bert koos hiervoor op 21 aug. Herzien 13 sep na de onderarmblessure: deadlift van 125 naar 120 en het werkgewicht van 115 naar 110, want de lift lag negen dagen stil. OHP kreeg een topset van 65 omdat Bert hem mogelijk toch test bij Lotte.",
-  "OHP": 65
- },
- "doel_1rm_hertest": {
-  "Bench": 105,
-  "OHP": 77,
-  "Squat": "geen doelgetal — 3RM op gevoel",
-  "Deadlift": "niet getest — geschrapt op 10 okt 2026",
-  "Row": "niet getest",
-  "SBD": "geen doelgetal"
- },
- "proces_doel_eindblok_bron": "Week 4 stond kort op 57,5 (besluit 13 sep, OHP stond vier weken stil op 52,5). Teruggezet op 60 na 16 sep: Bert draaide 60 kg 3x3 en zette er een single van 70 bovenop — PR en eerste echte OHP-single. De redline in de docx is daarom verworpen (Bert, 17 sep).",
- "doel_3rm_hertest": {
-  "OHP": 70,
-  "bron": "70 × 3 op 28 sep → 1RM 77. Referentie: 67,5 × 3 op 22 aug (1RM 74), 60 kg 3×3 plus single 70 op 16 sep."
- },
- "opbouw_gewichten": {
-  "_bron": "Bert, 24 sep; bijgesteld 27 sep. Op vrijdag 25 sep deed hij buiten plan squat 80-80-90 en bench 85-90-95, met een schone rug zaterdagochtend en zondag — de eerste volledig schone zware blootstelling sinds 14 sep. Squat en bench daarom naar 87,5, OHP naar 62,5. Deadlift blijft op 75: sinds 21 sep niet meer belast, sprak toen op 85, en een schone squat zegt niets over de hinge.",
-  "week6": {
-   "Squat": 87.5,
-   "Deadlift": 75,
-   "Bench": 87.5,
-   "OHP": 62.5,
-   "Row": 55,
-   "reps": "3 × 4"
+  "progressie_bron": "Bert, 21 aug: +5 kg/week op squat en deadlift, +2,5 kg/week op bench, OHP en row. Lineair t/m week 4 (14 sep); daarna deload, want week 5-6 zou boven 95% van de 1RM uitkomen en dat is niet houdbaar op 3×3-4.",
+  "rep_schema": {
+    "hoofdliften": "week 1-2: 3 sets x 4 reps · week 3-4: 3 sets x 3 reps, altijd explosief",
+    "t3": "3 sets x 3-5 reps",
+    "deload": "2 sets x 3 op ~60% 1RM"
   },
-  "_week6_uitvoering": "Niet getraind. Bert deed in de week van 28 sep – 4 okt geen enkele krachtsessie, alleen kickboksen op do 1 okt en opnieuw op zo 4 okt. Week 7 als gewone opbouwweek is daarmee vervallen; zie aanloop_13okt.",
-  "_row": "Row met straps sinds 27 sep: de elleboog reageerde op het plots vastgrijpen van een trapleuning, dus de pees is nog reactief op grijpen. Herzien 3 okt: Lotte laat straps toe op de deadlift, dus de greep hoeft voor die lift niet maximaal getraind te worden. Daarmee is de row de enige plek waar de greep nog getest moet worden, en die test gaat juist zónder straps — zie aanloop_13okt.grijp."
- },
- "aanloop_13okt": {
-  "_bron": "Oorspronkelijk Bert, 3 okt 2026. HERZIEN 7 okt 2026 nadat bleek dat geen enkele dag van de aanloop (3 t/m 6 okt) en geen enkele sessie van opbouwweek 6 is uitgevoerd (opgave Bert 7 okt, bevestigd door JEFIT-export scottygambino_20261006.csv van 6 okt 17:25). Laatste barbellsessie blijft 25 sep; op 7 okt is dat twaalf dagen onbelast met de meting over zes dagen. Twaalf dagen kost weinig echte kracht maar wel de technische groef en de gewenning aan zware belasting; het risico is van nul naar maximaal gaan op een rug die in september twee keer opspeelde. Omdat hij onbelast is en niet vermoeid, weegt hernieuwde blootstelling zwaarder dan taper: twee echte sessies plus een korte primer.",
-  "_grondslag_cijfers": "Werkgewichten handmatig gecorrigeerd voor de set_type-bug in process_jefit.py (zie set_type_bug). Gebruikte uitgangscijfers: bench werkgewicht 16 sep = 80 (niet 90) · deadlift 14 sep = geen werkset (niet 75) · laatste echte deadliftwerk = 85 × 3 × 2 op 21 sep mét straps · laatste deadlift boven 100 = 100 × 4 × 3 op 4 sep · laatste squatwerk = 80 × 4 × 2 plus 90 × 4 op 25 sep · laatste OHP-werk = 60 × 4 × 3 op 24 sep plus single 70 op 16 sep · laatste row = 62,5 × 5-4-5 op 1 sep zónder straps.",
-  "sessies": [
-   {
-    "datum": "2026-10-07",
-    "dag": "WO",
-    "type": "kracht",
-    "titel": "SESSIE 1 · HERSTART + GRIJPTEST",
-    "Squat": 80,
-    "Bench": 82.5,
-    "Deadlift": 95,
-    "OHP": 60,
-    "Row": 55,
-    "reps": "3 × 3 (OHP 2 × 3, row 3 × 6)",
-    "straps": "Deadlift mét straps · row ZONDER straps",
-    "waarom": "Enige herintroductiesessie die overblijft, dus alle vier de te meten liften komen één keer aan bod, allemaal onder wat hij in september schoon deed: squat 80 tegen 90×4 op 25 sep, bench 82,5 is het gewicht van 24 sep, deadlift 95 onder de 100×4×3 van begin september, OHP 60 exact wat hij op 24 sep deed. De row is de grijptest en staat bewust vandaag: do 8 was de laatste zinnige dag, dus een dag eerder laat do 8 vrij als reactiedag."
-   },
-   {
-    "datum": "2026-10-08",
-    "dag": "DO",
-    "type": "rust",
-    "inhoud": "Rust en reactiedag voor de onderarm. Kickboksen alleen als de onderarm woensdag zweeg, en dan uitsluitend voetwerk en shadow: geen zakwerk, geen clinch."
-   },
-   {
-    "datum": "2026-10-09",
-    "dag": "VR",
-    "type": "zone 2",
-    "inhoud": "60 min zone 2, geen grijpcardio (geen roeimachine). Rehab-dagritme."
-   },
-   {
-    "datum": "2026-10-10",
-    "dag": "ZA",
-    "type": "kracht",
-    "titel": "SESSIE 2 · OPENERS · LAATSTE ZWARE SESSIE",
-    "Squat": 90,
-    "Bench": 90,
-    "Deadlift": 110,
-    "OHP": 62.5,
-    "reps": "singles (OHP een dubbel)",
-    "straps": "Deadlift mét straps",
-    "waarom": "Laatste zware sessie, drie dagen voor de meting. Opener ijken, niet maximaal gaan. Squat 90 is bewezen schoon (25 sep); de voorwaardelijke 100 uit het oude plan is geschrapt omdat precies dat gewicht op 19 sep de tweede rugepisode uitlokte en er nu maar één herintroductiesessie aan voorafgaat. Deadlift 110 is 79% van de geteste 140 en de zwaarste strapped blootstelling van de aanloop — die hoort hier te vallen en niet op testdag. Bench 90 ijkt de attempt van dinsdag. Geen row, geen T3."
-   },
-   {
-    "datum": "2026-10-11",
-    "dag": "ZO",
-    "type": "rust",
-    "inhoud": "Volledige rust. Géén muay thai: twee dagen voor een maximale meting voegt impact- en schoudervolume niets toe, en dit is de dag waarop een reactie op zaterdag zich laat zien."
-   },
-   {
-    "datum": "2026-10-12",
-    "dag": "MA",
-    "type": "primer",
-    "titel": "PRIMER",
-    "Squat": 70,
-    "Bench": 65,
-    "Deadlift": 80,
-    "OHP": 45,
-    "reps": "2 × 2",
-    "straps": "Deadlift mét straps",
-    "waarom": "Twintig minuten, snel en licht. Patronen vers houden zonder vermoeidheid toe te voegen."
-   },
-   {
-    "datum": "2026-10-13",
-    "dag": "DI",
-    "type": "meting",
-    "titel": "KRACHTMETING BIJ LOTTE",
-    "inhoud": "Bench zware single (doel op papier 105; realistisch venster 95–100) · OHP 3RM (doel 70 → 1RM 77, blijft haalbaar) · Squat 3RM op gevoel, geen doelgetal · Deadlift 3RM op gevoel mét straps, geen doelgetal · Row niet getest."
-   }
-  ],
-  "laatste_zware_sessie": "2026-10-10",
-  "rustdagen_na_laatste_zware": "zo 11 okt volledige rust, ma 12 okt alleen een korte primer — twee dagen zonder zware belasting voor de meting",
-  "beslismoment_onderarm": "wo 7 okt (strapless row), reactie beoordeeld op do 8 okt, bevestigd op za 10 okt (zware strapped pull)",
-  "grijp": "Lotte laat straps toe op de deadlift (Bert, 3 okt). Daarmee hoeft de greep voor die lift niet tot maximaal getraind te worden en valt de grijpbelasting van de hele aanloop fors lager uit: deadlift op 5, 10 en 12 okt én op testdag mét straps. De row is apart: straps zijn daar minder vanzelfsprekend, want je rowt met een onderhandse of dubbel-overhandse greep en de strap zit in de weg bij het trekken naar de buik. Voorstel: de row is dé lift waar hij zijn greep wél echt test, op wo 7 okt, zónder straps, op 55 kg, 3 × 6, los vasthouden in plaats van knijpen. Reageert set 1, dan straps om voor set 2 en 3 en de grijpvraag staat open. Polsmanchetten zijn hier geen alternatief: die stabiliseren de pols tegen extensie onder een stang en nemen geen grijpwerk over — nuttig op de bench (de doorgeknikte pols was mede-oorzaak op 13 sep), niet op de row.",
-  "wat_als_het_opspeelt": "Rug tijdens wo 7: stoppen op het laatste gewicht dat schoon ging en de sessie afmaken met bench, OHP en row; de openers van za 10 zakken dan naar squat 80 en deadlift 100 en op 13 okt starten squat en deadlift lager. Rug bij de openers van za 10: de deadlift blijft in de meting maar met een lagere start en de rug wordt het stopcriterium; bij echte pijn schrapt hij squat en/of deadlift en houden bench en OHP over — dat besluit valt op zondag of maandag, niet dinsdag in de gym. Onderarm tijdens de row: meer dan 2 op 10 → straps om voor set 2 en 3 en de grijpvraag blijft open; erger de ochtend erna → row eruit tot na 13 okt, hij wordt toch niet gemeten. Omdat Lotte straps toelaat op de deadlift brengt een gevoelige onderarm de meting zelf niet in gevaar. Geen push-ups in deze zes dagen — die waren op 13 sep mede de trigger.",
-  "_herzien": "2026-10-07",
-  "_vervallen": "Oude opzet van 3 okt: tien dagen vanaf za 3 okt met drie krachtsessies (ma 5 fullbody 85/82,5/100, wo 7 upper 87,5/62,5 + rowtest, za 10 openers squat 90-100 / deadlift 110-115). Volledig vervallen: de dagen 3 t/m 6 okt zijn niet uitgevoerd.",
-  "niet_uitgevoerd": {
-   "2026-09-28/2026-10-04": "opbouwweek 6 — geen enkele krachtsessie",
-   "2026-10-03": "rust + elleboog-zelftests als nulmeting — niet afgenomen",
-   "2026-10-04": "kickboksen — niet doorgegaan",
-   "2026-10-05": "fullbody 85/82,5/100 — niet uitgevoerd",
-   "2026-10-06": "zone 2 + hertest zelftests — niet uitgevoerd"
+  "doel_1rm_bron": "Hertest ma 28 sep. Squat/bench/deadlift afgeleid uit het werkgewicht van week 4. OHP en Row hebben nog geen geteste 1RM — hun linkerzijde is de verwachte 1RM uit de 3RM-test van 22 aug (3RM x 1,1), rechterzijde dezelfde relatieve sprong als de andere liften. SBD nu 360 (20 aug).",
+  "doel_1rm_range": {
+    "Squat": "120–130",
+    "Bench": "100–105",
+    "Deadlift": "140–150",
+    "OHP": "74–77",
+    "Row": "82,5–90"
   },
-  "wel_geregistreerd": [
-   "2026-09-27 kickboksen 2 u (JEFIT, ingevoerd 2 okt)",
-   "2026-10-01 kickboksen 2 u (JEFIT, ingevoerd 2 okt)",
-   "2026-10-02 weging 88,5 kg"
-  ],
-  "verwachtingswaarde_meting": "Geen piekprestatie maar een momentopname. Met twaalf dagen onbelast, één herintroductiesessie en één openersessie meet hij zijn huidige staat, niet zijn potentieel. Bench 105 is 105% van de echte single van 20 aug en is met deze aanloop niet realistisch; 95–100 is het eerlijke venster. OHP 3RM 70 blijft haalbaar — die lift heeft nooit iets gemankeerd en stond op 24 sep nog op 60×4×3. Squat en deadlift komen op gevoel ruim onder 120 en 140 uit; dat is geen krachtverlies maar gebrek aan recente blootstelling, en juist dat onderscheid kan deze meting niet maken. Te gebruiken als ijkpunt om het volgende blok mee te bouwen."
- },
- "set_type_bug": {
-  "status": "NIET rechtgezet per 3 okt 2026",
-  "waar": "process_jefit.py — compute_sessions() en merge_lift_points() leiden de warm-upvlag af als 'gewicht < zwaarste set van de dag én vóór de eerste zwaarste set'. De parser leest alleen het logs-veld uit EXERCISE LOGS; de kolom set_type in EXERCISE SET LOGS (met de echte waarden warm-up / default) wordt nooit uitgelezen.",
-  "gevolg": "Een topset ná de werksets maakt die werksets retroactief tot opwarming, en een afgebroken sessie waarin alleen opwarmsets staan levert een vals werkgewicht op.",
-  "vertekende_punten": {
-   "bench_16sep": "DATA zegt 90 kg. JEFIT set_type: 60×5 = warm-up, 80×3 ×3 = default, 90×4 = default. Werkelijk werkgewicht 80 kg (3×3), met 90 als topset erna.",
-   "deadlift_14sep": "DATA zegt 75 kg als werkset. JEFIT set_type: beide sets (60×5 en 75×3) = warm-up. De sessie is afgebroken (eerste rugepisode) — er hoort helemaal geen progressiepunt te staan.",
-   "ohp_16sep": "Zelfde mechanisme, niet eerder gemeld: DATA zegt 70 kg terwijl hij 60×3 ×3 werkte met één single van 70 erna.",
-   "squat_25sep": "Zelfde mechanisme: DATA zegt 90 kg terwijl hij 80×4, 80×4, 90×4 deed."
-  },
-  "aanpak_3okt": "Niet in de pipeline gerepareerd — dat raakt de hele historiek en elke PR-vlag, en hoort een eigen beslissing van Bert te zijn. De uitgangscijfers van het aanloopplan zijn handmatig gecorrigeerd; zie aanloop_13okt._grondslag_cijfers."
- },
- "hertest_scope": "Bench, OHP en squat worden gemeten op di 13 okt. DEADLIFT GESCHRAPT (Bert, 10 okt 2026): laatst getrokken op 24 sep (60 kg), daarvoor 85 kg op 21 sep — negentien dagen zonder hinge. Een 3RM op een bewegingspatroon dat zo lang stilligt meet vooral risico en geen kracht, en de opzet is bij hem het gevoelige moment, niet de trek. Bench: zware single, doel op papier 105 maar realistisch venster 95–100 na deze aanloop. OHP: 3RM, doel 70 → 1RM 77. Squat: 3RM op gevoel zonder doelgetal; 90 × 5 ging schoon op vr 9 okt. Row wordt niet gemeten.",
- "hertest_datum": "2026-10-13",
- "hertest_datum_label": "di 13 okt",
- "blokoverzicht": {
-  "_doel": "Bron voor de blokoverzichtstabel bovenaan program.html. Per week het geplande werkgewicht en wat er werkelijk gedraaid is. NIET automatisch af te leiden uit DATA.lifts: de set_type-bug in process_jefit.py maakt werkgewichten onbetrouwbaar (zie set_type_bug). Deze cijfers zijn handmatig gecorrigeerd en zijn de waarheid.",
-  "_regels": "gepland = wat op schema stond · werkelijk = wat gedraaid is · null = niet gedaan. Wijkt werkelijk af van gepland, dan toont de tabel het geplande getal doorstreept met het werkelijke ernaast. Een week met gemist=true wordt in zijn geheel doorstreept. noot = kort, noot_lang = de volledige toelichting (nu niet getoond).",
-  "weken": [
-   {
-    "wk": "W1",
-    "datum": "24/8",
-    "reps": "3 × 4",
-    "gepland": {
-     "Squat": 85,
-     "Deadlift": 100,
-     "Bench": 72.5,
-     "OHP": 52.5
+  "doel_1rm_range_bron": "Band in de voortgangsband: van de geteste 1RM van 20 aug naar het doel van 4 okt. Vervangt Lotte’s schattingsranges, die nu in historiek staan.",
+  "test_22aug": {
+    "OHP": {
+      "3RM": 67.5,
+      "afgeleide_1RM": 74,
+      "doel_was": 67.5
     },
-    "werkelijk": {
-     "Squat": 85,
-     "Deadlift": 100,
-     "Bench": 72.5,
-     "OHP": 52.5
+    "Row": {
+      "3RM": 75,
+      "afgeleide_1RM": 82.5,
+      "doel_was": 72.5
     },
-    "noot": "volledig",
-    "noot_lang": "volledig gedraaid"
-   },
-   {
-    "wk": "W2",
-    "datum": "31/8",
-    "reps": "3 × 4",
-    "gepland": {
-     "Squat": 90,
-     "Deadlift": 105,
-     "Bench": 75,
-     "OHP": 55
-    },
-    "werkelijk": {
-     "Squat": 90,
-     "Deadlift": 100,
-     "Bench": 72.5,
-     "OHP": 52.5
-    },
-    "noot": "drie liften bleven staan",
-    "noot_lang": "drie liften bleven op het gewicht van week 1"
-   },
-   {
-    "wk": "W3",
-    "datum": "7/9",
-    "reps": "3 × 3",
-    "gepland": {
-     "Squat": 95,
-     "Deadlift": 110,
-     "Bench": 77.5,
-     "OHP": 57.5
-    },
-    "werkelijk": {
-     "Squat": 95,
-     "Deadlift": null,
-     "Bench": 77.5,
-     "OHP": null
-    },
-    "noot": "elleboogweek · DL en row eruit",
-    "noot_lang": "elleboogweek — deadlift en row eruit, geen greepwerk"
-   },
-   {
-    "wk": "W4",
-    "datum": "14/9",
-    "reps": "3 × 3",
-    "gepland": {
-     "Squat": 100,
-     "Deadlift": 110,
-     "Bench": 80,
-     "OHP": 60
-    },
-    "werkelijk": {
-     "Squat": 95,
-     "Deadlift": null,
-     "Bench": 80,
-     "OHP": 60
-    },
-    "noot": "rug · BP 90×4 en OHP 70×1 — PR",
-    "noot_lang": "eerste rugepisode op 14/9, deadliftsessie afgebroken. Wél PR’s: bench 90×4 en OHP single 70"
-   },
-   {
-    "wk": "W5",
-    "datum": "21/9",
-    "reps": "2 × 3",
-    "gepland": {
-     "Squat": 72.5,
-     "Deadlift": 85,
-     "Bench": 60,
-     "OHP": 45
-    },
-    "werkelijk": {
-     "Squat": 75,
-     "Deadlift": 85,
-     "Bench": 82.5,
-     "OHP": 60
-    },
-    "noot": "deload · 25/9 vrij: SQ 90×4, BP 95×3",
-    "noot_lang": "deload. Tweede rugepisode op 19/9 (squat 100, 2 reps). Op 25/9 een vrije sessie: squat 90×4 en bench 95×3, rug schoon — beste sessie van het blok"
-   },
-   {
-    "wk": "W6",
-    "datum": "28/9",
-    "reps": "3 × 4",
-    "gemist": true,
-    "gepland": {
-     "Squat": 87.5,
-     "Deadlift": 75,
-     "Bench": 87.5,
-     "OHP": 62.5
-    },
-    "werkelijk": {
-     "Squat": null,
-     "Deadlift": null,
-     "Bench": null,
-     "OHP": null
-    },
-    "noot": "niet getraind · vaccin",
-    "noot_lang": "niet getraind. Gelekoortsvaccin 29/9, reactie dag 4–7. Alleen kickboksen op 27/9 en 1/10"
-   },
-   {
-    "wk": "W7",
-    "datum": "5/10",
-    "reps": "3 × 3",
-    "gemist_deels": true,
-    "gepland": {
-     "Squat": 92.5,
-     "Deadlift": 90,
-     "Bench": 90,
-     "OHP": 65
-    },
-    "werkelijk": {
-     "Squat": 80,
-     "Deadlift": 95,
-     "Bench": 82.5,
-     "OHP": 60
-    },
-    "noot": "aanloop · 3–6/10 gemist",
-    "noot_lang": "opbouwweek vervallen. 3 t/m 6 okt niet uitgevoerd; vanaf wo 7/10 aanloop naar de meting — cijfers zijn sessie 1, za 10/10 volgen de openers (squat 90 · bench 90 · deadlift 110)"
-   },
-   {
-    "wk": "W8",
-    "datum": "12/10",
-    "reps": "2 × 2",
-    "toekomst": true,
-    "gepland": {
-     "Squat": 70,
-     "Deadlift": 80,
-     "Bench": 65,
-     "OHP": 45
-    },
-    "werkelijk": {
-     "Squat": null,
-     "Deadlift": null,
-     "Bench": null,
-     "OHP": null
-    },
-    "noot": "primer · <b>di 13/10 meting</b>",
-    "noot_lang": "ma 12/10 primer · <b>di 13/10 krachtmeting bij Lotte</b>"
-   }
-  ]
- },
- "lotte_sessies": {
-  "_doel": "Bijhouden hoeveel sessies Bert met Lotte gehad heeft. Stond nergens, waardoor ik op 13 okt niet kon zeggen of het de tweede of de derde was.",
-  "sessies": [
-   {
-    "nr": 1,
-    "datum": "2026-07-16",
-    "wat": "Eerste sessie (Bert, 13 okt). Past bij de data: 16 jul is de enige dag in juli met de vier hoofdliften samen (squat 80 · deadlift 90 · bench 60 · row 50), allemaal ruim onder zijn werkgewicht van die week — deadlift 115 op 13 jul, bench 85 op 14 jul — met weinig sets en geen accessoirewerk. Dat profiel hoort bij een beoordelingssessie. Gevolgtrekking uit het patroon, niet uit een logregel."
-   },
-   {
-    "nr": 2,
-    "datum": "2026-08-20",
-    "wat": "1RM-kalibratie: squat 120 · bench 100 · deadlift 140, zware single op RPE 9. Oorspronkelijk gepland op 17 aug, verschoven naar 20 aug."
-   },
-   {
-    "nr": 3,
-    "datum": "2026-10-13",
-    "wat": "Gepland als krachtmeting (bench single, OHP 3RM, squat 3RM). Werd een gewone sessie van ±60 min (Bert, 13 okt): 15 min core-opwarming · squat 60×6, 80×6, 80×6 (drie werksets) · unipodale RDL met lege stang 20 kg · onderarmoefeningen · schouders en rug met elastiek · hip thrust op één en twee benen. Niet in Jefit gelogd; staat in bitfit-data/t3_log.json. De meting zelf is niet doorgegaan."
-   }
-  ],
-  "_overleg": "21 aug feedback van Lotte (startpercentage 80→70%, plafond 94→80-85%, repschema 3×4→3×3, core blijft in de deloadweek). Niet duidelijk of dat een sessie was of overleg. De 3RM-test van 22 aug (OHP, row) staat niet op haar naam."
- },
- "blok_fullbody": {
-  "_bron": "Bert, 13 okt 2026; herzien 17 okt 2026 na een logica-doorlichting. Vervangt het phase-programma na de krachtmeting die een gewone sessie werd. Loopt tot het vertrek naar Colombia op 18 nov.",
-  "periode": "14 okt – 18 nov",
-  "doel": "Gewicht verliezen met spierbehoud · kracht onderhouden (Bert, 13 okt)",
-  "weekindeling": {
-   "MA": "Kracht A",
-   "DI": "Zone 2 · 45–60′ · HR 120–135",
-   "WO": "Intervallen 4×4 min · HR ±165–170",
-   "DO": "Kickboksen",
-   "VR": "Rust",
-   "ZA": "Kracht B",
-   "ZO": "Kickboksen"
+    "formule": "1RM = 3RM x 1,1 (Epley)"
   },
   "sessieduur": {
-   "A": 55,
-   "B": 60
+    "MA": 70,
+    "WO": 75,
+    "ZA": 75
   },
-  "sessieduur_regel": "60–75 min totaal, van opwarming tot REV",
-  "volgorde": "Opwarmen → core 1 ronde → T1 (2 hoofdliften × 3 sets) → [B: lat pulldown] → T2 superset unipodaal (2 rondes) → T3 (A: na elkaar · B: superset, 3 rondes) → REV optioneel",
-  "sessie_A": {
-   "opwarmen": [
-    "3–5 min roeien of fietsen"
-   ],
-   "core": [
-    "Plank 1 × 45 sec (wreef op een bankje)",
-    "Side Plank 1 × 30 sec per kant",
-    "Dead Bug 1 × 10"
-   ],
-   "T1": [
-    "Back Squat 3 × 5–6",
-    "Barbell Bench Press 3 × 5–7"
-   ],
-   "T2_superset": [
-    "Bulgarian split squat 8–10/been (om de week: step-ups)",
-    "Hip thrust één been 8–10/been (plate-loaded)"
-   ],
-   "T3": [
-    "Excentrische polsextensie 3 × 8–12 · 4 kg · 3–4 tellen zakken · 60 sec rust",
-    "Rug · cable row neutrale greep 3 × 10–12 · 60 sec rust"
-   ]
+  "sessieduur_bron": "Geijkt op werkelijke sessies uit de Jefit-export (WORKOUT SESSIONS -> total_time, 55-73 min), niet op een theoretisch model. Per dagtype een echte sessie als ijkpunt plus de v7-toevoegingen: langere T1-rust, T3-rust van 60 naar 120 sec, core als blok van 10 min. Let op: workout_time uit Jefit is onbruikbaar als noemer — die telt alleen expliciet getimede sets (3-20 min/sessie).",
+  "proces_doel_eindblok": {
+    "Squat": 100,
+    "Bench": 80,
+    "Deadlift": 110,
+    "OHP": 60,
+    "Row": 67.5
   },
-  "sessie_B": {
-   "opwarmen": [
-    "3–5 min roeien of fietsen"
-   ],
-   "core": [
-    "Plank 1 × 45 sec (wreef op een bankje)",
-    "Side Plank 1 × 30 sec per kant",
-    "Dead Bug 1 × 10"
-   ],
-   "T1": [
-    "Deadlift met straps 3 × 5–6",
-    "Overhead Press 3 × 5–7"
-   ],
-   "pull": [
-    "Lat pulldown neutrale greep 3 × 10–12 · rust 90 sec"
-   ],
-   "T2_superset": [
-    "Single-leg RDL contralateraal 8/been · 15 → 17,5 → 20 kg, straps",
-    "Box sit-to-stand één been 8/been"
-   ],
-   "T3_superset": [
-    "Excentrische polsextensie 3 × 8–12 · 4 kg · 3–4 tellen zakken",
-    "Schouders met elastiek 12–15"
-   ]
+  "pct_regel": "Start op 70% van de geteste 1RM en push elke week het gewicht omhoog tot 80%, maximaal 85%. Criterium is niet het percentage maar de uitvoering: het gewicht moet in één beweging verplaatst worden, niet hakkelend. Gaat het hoger dan 85% en blijft het explosief, dan mag dat.",
+  "deload_core": true,
+  "lotte_feedback_21aug": "Startpercentage van 80 naar 70, plafond van 94 naar 80-85%, rep-schema begint op 3x4 en gaat naar 3x3, en core blijft ook tijdens de deloadweek staan (in de opwarming) omdat die sessie toch korter is.",
+  "topset_week4": {
+    "Squat": 110,
+    "Bench": 90,
+    "Deadlift": 120,
+    "bron": "Eén zware single op ~90% ná de werksets in week 4 (14-20 sep), negen dagen voor de hertest van 28 sep met de deload ertussen. Doel: de opener ijken en de single-vaardigheid oefenen — geen max-poging. Alleen doen als de werksets explosief aanvoelden. Wijkt af van Lotte's plafond van 85%; Bert koos hiervoor op 21 aug. Herzien 13 sep na de onderarmblessure: deadlift van 125 naar 120 en het werkgewicht van 115 naar 110, want de lift lag negen dagen stil. OHP kreeg een topset van 65 omdat Bert hem mogelijk toch test bij Lotte.",
+    "OHP": 65
   },
-  "rust": {
-   "T1": "2–3 min (deadlift 3 min)",
-   "pull": "90 sec",
-   "superset": "60–90 sec na elke ronde",
-   "T3": "A: 60 sec tussen de sets, polsextensie en cable row na elkaar · B: superset, 60 sec na elke ronde, 3 rondes"
+  "doel_1rm_hertest": {
+    "Bench": 105,
+    "OHP": 77,
+    "Squat": "geen doelgetal — 3RM op gevoel",
+    "Deadlift": "niet getest — geschrapt op 10 okt 2026",
+    "Row": "niet getest",
+    "SBD": "geen doelgetal"
   },
-  "progressie": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1), geen plafond. Squat en deadlift 3 × 5–6: alle sets 6 → volgende keer +5 kg · alle sets minstens 5 → +2,5 kg. Bench en OHP 3 × 5–7: zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Voor alle liften: een set onder 5 → houden · twee sessies op rij onder 5 → −2,5 kg · na een set 'nipt' geen stap. Deadlift: de rug houdt een veto, alleen omhoog als de rug de dag erna rustig is. Vorige regel (31 okt): alle sets minstens 5 → +2,5 kg voor elke lift.",
-  "gewichten_bron": "Uit de logs, opwarmsets eruit en gecorrigeerd voor de set_type-bug: squat 80×6×3 (13 okt) · bench 82,5×4×3 (24 sep), 90×3×2 (10 okt) · deadlift 85×3×2 met straps (21 sep), 100×4×3 (4 sep), rug sprak in sep twee keer · OHP 52,5×6,6 (2 sep), 60×4×3 (24 sep), 50×6,5 (10 okt).",
-  "sessies": [
-   {
-    "datum": "2026-10-17",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 1,
-    "gewichten": {
-     "Deadlift": 85,
-     "OHP": 52.5
-    }
-   },
-   {
-    "datum": "2026-10-20",
-    "dag": "DI",
-    "sessie": "A",
-    "wk": 2,
-    "gewichten": {
-     "Squat": 82.5,
-     "Bench": 77.5
-    }
-   },
-   {
-    "datum": "2026-10-24",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 2,
-    "gewichten": {
-     "Deadlift": 90,
-     "OHP": 52.5
-    }
-   },
-   {
-    "datum": "2026-10-27",
-    "dag": "DI",
-    "sessie": "A",
-    "wk": 3,
-    "gewichten": {
-     "Squat": 85,
-     "Bench": 80
-    }
-   },
-   {
-    "datum": "2026-10-31",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 3,
-    "gewichten": {
-     "Deadlift": 92.5,
-     "OHP": 55
-    }
-   },
-   {
-    "datum": "2026-11-03",
-    "dag": "DI",
-    "sessie": "A",
-    "wk": 4,
-    "gewichten": {
-     "Squat": 92.5,
-     "Bench": 85
-    }
-   },
-   {
-    "datum": "2026-11-07",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 4,
-    "gewichten": {
-     "Deadlift": 107.5,
-     "OHP": 60
-    }
-   },
-   {
-    "datum": "2026-11-09",
-    "dag": "MA",
-    "sessie": "A",
-    "wk": 5,
-    "gewichten": {
-     "Squat": 87.5,
-     "Bench": 82.5
-    }
-   },
-   {
-    "datum": "2026-11-14",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 5,
-    "gewichten": {
-     "Deadlift": 95,
-     "OHP": 57.5
-    }
-   },
-   {
-    "datum": "2026-12-14",
-    "dag": "MA",
-    "sessie": "A",
-    "wk": 1,
-    "blok": "FULLBODY II",
-    "gewichten": {
-     "Squat": 87.5,
-     "Bench": 72.5
-    }
-   },
-   {
-    "datum": "2026-12-19",
-    "dag": "ZA",
-    "sessie": "B",
-    "wk": 1,
-    "blok": "FULLBODY II",
-    "gewichten": {
-     "Deadlift": 100,
-     "OHP": 55
-    }
-   }
-  ],
-  "unipodaal_start": {
-   "Single-leg RDL": "contralateraal (dumbbell tegenover het standbeen), met straps · trap 15 → 17,5 → 20 kg (19 dec: 15 × 8 en 20 × 6)",
-   "Hip thrust één been": "licht → schijf erbij",
-   "Bulgarian split squat": "lichaamsgewicht → dumbbells",
-   "Step-ups of lunges": "step-ups, lichaamsgewicht → dumbbells · geen lunges meer (teen, 20 dec)",
-   "Box sit-to-stand één been": "lichaamsgewicht · vooruitgang = lagere box"
-  },
-  "buiten_schema": "Row blijft eruit (onderarm); trekwerk voor de rug met elastiek.",
-  "open": "Ma 16 nov, twee dagen voor vertrek: lichter houden of laten vallen — nog te beslissen. Voorlopig gelijk aan week 5.",
-  "progressie_kort": "twee sessies op rij onder 5",
-  "voeding": {
-   "tekort": "±250–300 kcal per dag · ±0,25 kg per week",
-   "eiwit": "1,6–2,2 g per kg · ±140–195 g per dag",
-   "extra_verbruik": "stappen en zone 2, geen extra gymwerk",
-   "meten": "Weekgemiddelde van de weegschaal, uit minstens 3 wegingen in die week. Minder dan 3 metingen → geen punt, lijn doortrekken. Nooit op een losse weging sturen.",
-   "_basis": "gewicht 88,5–88,8 kg op 2–10 okt (DATA.weight)",
-   "_tempo_bron": "Bert, 20 dec 2026: 0,25 kg per week, zoals het doel van 16 dec (doel_bodycomp.tempo_kg_per_week). Vervangt 300–500 kcal · ±0,4–0,5 kg per week van 13 okt (FULLBODY I).",
-   "_eiwit_noot": "Bert, 20 dec 2026: de richtlijn blijft staan; de bovengrens stemt hij af met zijn arts. Niet zelf aanpassen."
-  },
-  "weekindeling_bron": "Kracht A stond op maandag, daags na twee uur kickboksen op zondag — squat en bench startten dus structureel vermoeid. Geruild met de zone 2 van dinsdag (Bert, 17 okt). · FULLBODY II (Bert, 14 dec): kracht A naar maandag, di zone 2, wo intervallen volgens doel_vo2max.",
-  "core_regel": "Sinds 20 dec 2026 (nazicht, voorstel 2): in de gym één ronde vóór de liften — plank 45 s met de wreef op een bankje · side plank 30 s per kant · dead bug 10. Sit-up, flutter kick, superman, leg raise en ab wheel zijn uit de gym. Het ab wheel verhuist naar de vrijwillige groep Core in de REV-sessie thuis (wiel, bankje, dumbbells, matje), 1× per week, niet op vrijdag of zondag. Reden: squat, deadlift en OHP belasten de romp al zwaar; de extra sets kostten ±10 min per sessie. Eerder (17 okt): anti-flexie vóór de liften, flexie erná.",
-  "trekwerk_bron": "Row stond niet in v8 en al het horizontale trekwerk was 2 × 12–15 met elastiek, één dag per week, terwijl drukken bench én OHP zwaar kreeg. In een blok dat over spierbehoud gaat is dat de dunst belaste grote spiergroep. Nu een echte trek per dag, neutrale greep zodat de laterale elleboogaanhechting gespaard blijft; cables mogen (Bert, 17 okt).",
-  "onderarm_bron": "Huisarts wil excentrisch herstel. Dosis zoals Bert ze op 17 okt deed: 3 × 8 met 3 kg en 3–4 tellen laten zakken. Blijft in de T3-superset, die daarom naar 3 rondes gaat. Op 20 okt ging Bert naar 4 kg; vanaf 23 okt staat 4 kg in het plan (Bert, 23 okt).",
-  "winconditie": {
-   "geslaagd_op_2026-11-14": "Squat 82,5 · bench 77,5 · deadlift 85 · OHP 52,5 staan er nog met minstens 5 reps per set, bij een weekgemiddelde rond 86,5 kg.",
-   "waarom": "Spierbehoud is niet te meten met de weegschaal en de vetpercentages uit Apple Health kloppen niet. Het bewijs is dus de werkgewichten: die moeten blijven staan terwijl het lichaamsgewicht zakt. Niet +10 kg deadlift — dat zou progressie meten, geen behoud.",
-   "rekensom": "88,7 kg op 17 okt · 0,4–0,5 kg per week · 5 weken → ±86,3–86,7 kg bij vertrek."
-  },
-  "sessies_bron": "Kracht A verschoven van maandag naar dinsdag. De laatste A-sessie (di 17 nov) geschrapt: een zware squat 24 uur voor een langeafstandsvlucht levert niets op in de laatste week van een behoudsblok (Bert, 17 okt).",
-  "wijziging_23okt": "Na sessie A van 20 okt (Bert, 23 okt): unipodaal 8 in plaats van 6 (box sit-to-stand 8 in plaats van 5) · polsextensie 4 kg · in A doet hij polsextensie en cable row na elkaar, niet als superset · single-leg RDL 15 kg, één hand, straps · leg raise in B optioneel · sit-ups in A op een eigen regel, omdat hij ze op 20 okt niet zag op de dagkaart.",
-  "dagplan": {
-   "_bron": "Structuur van de A- en B-sessie zoals op de kaarten van 23 okt (Bert). Hiervan leidt build_plan.py het BitFit Log-plan, de kaarten voor Lotte en de Jefit-lijst af.",
-   "budget_min": 75,
-   "sessies": {
-    "A": {
-     "title": "Squat + bench",
-     "dur": 55,
-     "groups": [
-      {
-       "label": "Opwarmen",
-       "tag": "cardio",
-       "min": 4,
-       "items": [
-        {
-         "key": "gym_warmup",
-         "name": "Opwarmen",
-         "tier": "WU",
-         "sets": 1,
-         "reps": "240",
-         "rest": 0,
-         "unit": "sec",
-         "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang."
-        }
-       ]
-      },
-      {
-       "label": "Core · 1 ronde",
-       "tag": "core",
-       "min": 4,
-       "items": [
-        {
-         "key": "plank",
-         "name": "Plank",
-         "sets": 1,
-         "reps": "45",
-         "rest": 20,
-         "unit": "sec",
-         "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand."
-        },
-        {
-         "key": "side_plank",
-         "name": "Side plank",
-         "sets": 1,
-         "reps": "30",
-         "rest": 20,
-         "unit": "sec",
-         "sides": true
-        },
-        {
-         "key": "dead_bug",
-         "name": "Dead bug",
-         "sets": 1,
-         "reps": "10",
-         "rest": 0,
-         "unit": "reps",
-         "hint": "10 per kant, traag"
-        }
-       ]
-      },
-      {
-       "label": "T1",
-       "items": [
-        {
-         "key": "squat",
-         "name": "Back squat",
-         "tier": "T1",
-         "color": "var(--sq)",
-         "sets": 3,
-         "reps": "5–6",
-         "rest": 150,
-         "load": true,
-         "main": true,
-         "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht."
-        }
-       ],
-       "min": 15
-      },
-      {
-       "label": "T1",
-       "items": [
-        {
-         "key": "bench",
-         "name": "Barbell bench press",
-         "tier": "T1",
-         "color": "var(--bp)",
-         "sets": 3,
-         "reps": "5–7",
-         "rest": 150,
-         "load": true,
-         "main": true,
-         "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog."
-        }
-       ],
-       "min": 11
-      },
-      {
-       "label": "Superset A · 2 rondes · 60–90 sec na ronde",
-       "ss": "a",
-       "items": [
-        {
-         "key": "bulgarian_split_squat",
-         "name": "Bulgarian split squat",
-         "hint": "Om de week step-ups",
-         "sets": 2,
-         "reps": "8–10",
-         "perSide": true,
-         "rest": 0,
-         "load": true,
-         "top": 10,
-         "nudge": "als je evenwicht het toelaat",
-         "cue": "Achterste voet met de wreef op de bank. Haal je 10 per been in beide rondes, dan mag er gewicht bij. Om de week step-ups, geen lunges."
-        },
-        {
-         "key": "hip_thrust_single",
-         "name": "Hip thrust één been",
-         "hint": "Plate-loaded",
-         "sets": 2,
-         "reps": "8–10",
-         "perSide": true,
-         "rest": 75,
-         "load": true,
-         "top": 10,
-         "cue": "8–10 per been, bovenaan één tel knijpen. Haal je 10 in beide rondes, dan volgende keer zwaarder."
-        }
-       ],
-       "min": 10
-      },
-      {
-       "label": "T3 · na elkaar",
-       "items": [
-        {
-         "key": "wrist_ext_ecc",
-         "name": "Excentrische polsextensie",
-         "tier": "T3",
-         "hint": "3–4 tellen laten zakken",
-         "sets": 3,
-         "reps": "8–12",
-         "rest": 60,
-         "load": true,
-         "w": 4,
-         "repStep": {
-          "top": 12,
-          "kg": 1
-         },
-         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
-        },
-        {
-         "key": "cable_row",
-         "name": "Cable row",
-         "tier": "T3",
-         "hint": "Neutrale greep · trek met de ellebogen",
-         "sets": 3,
-         "reps": "10–12",
-         "rest": 60,
-         "load": true,
-         "top": 12,
-         "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder."
-        }
-       ],
-       "min": 10
-      },
-      {
-       "label": "REV · optioneel",
-       "rev": true,
-       "optional": true,
-       "min": 0
-      }
-     ]
-    },
-    "B": {
-     "title": "Deadlift + OHP",
-     "dur": 60,
-     "groups": [
-      {
-       "label": "Opwarmen",
-       "tag": "cardio",
-       "min": 4,
-       "items": [
-        {
-         "key": "gym_warmup",
-         "name": "Opwarmen",
-         "tier": "WU",
-         "sets": 1,
-         "reps": "240",
-         "rest": 0,
-         "unit": "sec",
-         "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang."
-        }
-       ]
-      },
-      {
-       "label": "Core · 1 ronde",
-       "tag": "core",
-       "min": 4,
-       "items": [
-        {
-         "key": "plank",
-         "name": "Plank",
-         "sets": 1,
-         "reps": "45",
-         "rest": 20,
-         "unit": "sec",
-         "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand."
-        },
-        {
-         "key": "side_plank",
-         "name": "Side plank",
-         "sets": 1,
-         "reps": "30",
-         "rest": 20,
-         "unit": "sec",
-         "sides": true
-        },
-        {
-         "key": "dead_bug",
-         "name": "Dead bug",
-         "sets": 1,
-         "reps": "10",
-         "rest": 0,
-         "unit": "reps",
-         "hint": "10 per kant, traag"
-        }
-       ]
-      },
-      {
-       "label": "T1",
-       "items": [
-        {
-         "key": "deadlift",
-         "name": "Deadlift met straps",
-         "tier": "T1",
-         "color": "var(--dl)",
-         "sets": 3,
-         "reps": "5–6",
-         "rest": 180,
-         "load": true,
-         "main": true,
-         "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht. Alleen omhoog als de rug de dag erna rustig is."
-        }
-       ],
-       "min": 16
-      },
-      {
-       "label": "T1",
-       "items": [
-        {
-         "key": "ohp",
-         "name": "Overhead press",
-         "tier": "T1",
-         "color": "var(--ohp)",
-         "sets": 3,
-         "reps": "5–7",
-         "rest": 150,
-         "load": true,
-         "main": true,
-         "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog."
-        }
-       ],
-       "min": 10
-      },
-      {
-       "label": "T2",
-       "items": [
-        {
-         "key": "lat_pulldown",
-         "name": "Lat pulldown",
-         "tier": "T2",
-         "hint": "Neutrale greep · straps · ellebogen naar heupen",
-         "sets": 3,
-         "reps": "10–12",
-         "rest": 90,
-         "load": true,
-         "top": 12,
-         "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder."
-        }
-       ],
-       "min": 6
-      },
-      {
-       "label": "Superset A · 2 rondes · 60–90 sec na ronde",
-       "ss": "a",
-       "items": [
-        {
-         "key": "sl_rdl",
-         "name": "Single-leg RDL · contralateraal",
-         "hint": "Gewicht in de hand tegenover het standbeen · straps",
-         "sets": 2,
-         "reps": "8",
-         "perSide": true,
-         "rest": 0,
-         "load": true,
-         "w": 15,
-         "top": 8,
-         "nudge": "als je evenwicht het toelaat",
-         "cue": "Contralateraal: dumbbell in de hand tegenover het standbeen. Trap 15 → 17,5 → 20 kg: een stap hoger zodra 2 × 8 per been lukt zonder wankelen."
-        },
-        {
-         "key": "box_sit_stand_single",
-         "name": "Box sit-to-stand één been",
-         "hint": "Lagere box = vooruitgang",
-         "sets": 2,
-         "reps": "8",
-         "perSide": true,
-         "rest": 75,
-         "load": false
-        }
-       ],
-       "min": 8
-      },
-      {
-       "label": "Superset B · 3 rondes · 60 sec na ronde",
-       "ss": "b",
-       "items": [
-        {
-         "key": "wrist_ext_ecc",
-         "name": "Excentrische polsextensie",
-         "hint": "3–4 tellen laten zakken",
-         "sets": 3,
-         "reps": "8–12",
-         "rest": 0,
-         "load": true,
-         "w": 4,
-         "repStep": {
-          "top": 12,
-          "kg": 1
-         },
-         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
-        },
-        {
-         "key": "band_shoulders",
-         "name": "Schouders met elastiek",
-         "sets": 3,
-         "reps": "12–15",
-         "rest": 60,
-         "load": false,
-         "hint": "Pull-apart · of face pull",
-         "cue": "Pull-apart: elastiek op schouderhoogte, armen gestrekt. Trek uit elkaar tot het elastiek je borst raakt, schouderbladen naar elkaar, 2 tellen terug. Alternatief: face pull naar het voorhoofd, duimen naar achter."
-        }
-       ],
-       "min": 10
-      },
-      {
-       "label": "REV · optioneel",
-       "rev": true,
-       "optional": true,
-       "min": 0
-      }
-     ]
-    },
-    "X": {
-     "date": "2026-11-24",
-     "dur": 45,
-     "groups": [
-      {
-       "items": [
-        {
-         "cue": "Jumping jacks of ter plaatse lopen · heupcirkels · 10 squats · 10 glute bridges · 5 rustige push-ups.",
-         "key": "bw_warmup",
-         "name": "Opwarmen",
-         "reps": "300",
-         "rest": 0,
-         "sets": 1,
-         "tier": "WU",
-         "unit": "sec"
-        }
-       ],
-       "label": "Opwarmen",
-       "min": 5,
-       "tag": "cardio"
-      },
-      {
-       "items": [
-        {
-         "cue": "3 tellen zakken. Achterste voet met de veters op het bed, niet op je tenen: dat spaart je grote teen.",
-         "key": "bw_bss",
-         "load": false,
-         "name": "Bulgarian split squat",
-         "perSide": true,
-         "reps": "8–10",
-         "rest": 0,
-         "sets": 3
-        },
-        {
-         "cue": "Stop 1–2 reps voor falen. Te makkelijk? Voeten op het bed.",
-         "key": "bw_pushup",
-         "load": false,
-         "name": "Push-ups",
-         "reps": "12",
-         "rest": 90,
-         "sets": 3
-        }
-       ],
-       "label": "Superset A · 3 rondes · 90 sec na ronde",
-       "min": 15,
-       "ss": "a"
-      },
-      {
-       "items": [
-        {
-         "cue": "Traag en gecontroleerd. Een rugzak in de hand maakt het zwaarder.",
-         "key": "bw_sl_rdl",
-         "load": false,
-         "name": "Single-leg RDL",
-         "perSide": true,
-         "reps": "8–10",
-         "rest": 0,
-         "sets": 3
-        },
-        {
-         "cue": "Schouders tegen de rand van het bed. 1 tel pauze bovenaan.",
-         "key": "bw_hip_thrust",
-         "load": false,
-         "name": "Hip thrust één been",
-         "perSide": true,
-         "reps": "10–12",
-         "rest": 90,
-         "sets": 3
-        }
-       ],
-       "label": "Superset B · 3 rondes · 90 sec na ronde",
-       "min": 12,
-       "ss": "b"
-      },
-      {
-       "items": [
-        {
-         "cue": "Van een stoel, op één been. Traag gaan zitten, zonder ploffen.",
-         "key": "bw_chair_stand",
-         "load": false,
-         "name": "Sit-to-stand één been",
-         "perSide": true,
-         "reps": "5–6",
-         "rest": 0,
-         "sets": 2
-        },
-        {
-         "key": "bw_plank",
-         "load": false,
-         "name": "Plank",
-         "reps": "40",
-         "rest": 0,
-         "sets": 2,
-         "unit": "sec"
-        },
-        {
-         "key": "bw_side_plank",
-         "load": false,
-         "name": "Side plank",
-         "reps": "30",
-         "rest": 90,
-         "sets": 2,
-         "sides": true,
-         "unit": "sec"
-        }
-       ],
-       "label": "Circuit C · 2 rondes · 90 sec na ronde",
-       "min": 8,
-       "ss": "c"
-      },
-      {
-       "label": "REV · tenen",
-       "min": 5,
-       "note": "Afsluiter voor de tenen · kies een tegel",
-       "optional": true,
-       "rev": true
-      }
-     ],
-     "label": "HOTEL",
-     "title": "Hotel workout",
-     "until": "2026-12-12"
-    },
-    "Y": {
-     "date": "2026-11-29",
-     "dur": 50,
-     "groups": [
-      {
-       "items": [
-        {
-         "cue": "3 min licht op de bokszak · schouders met het elastiek · 10 goblet squats met de kettlebell.",
-         "key": "hg_warmup",
-         "name": "Opwarmen",
-         "reps": "300",
-         "rest": 0,
-         "sets": 1,
-         "tier": "WU",
-         "unit": "sec"
-        }
-       ],
-       "label": "Opwarmen",
-       "min": 5,
-       "tag": "cardio"
-      },
-      {
-       "items": [
-        {
-         "cue": "Stang geschat ±45–50 kg. 3 tellen zakken. Eerst 1×8 goblet met de kettlebell als opwarming. Meer dan 12 met reserve? Tempo 4 tellen zakken.",
-         "key": "hg_front_squat",
-         "load": true,
-         "name": "Front squat betonstang",
-         "reps": "8–10",
-         "rest": 0,
-         "sets": 3,
-         "w": 47.5,
-         "why": "Je squat 90×5 → front squat ±70×5. Met ±50 kg zit je op ±70%: 8–10 reps dicht bij falen."
-        },
-        {
-         "cue": "Gewicht = stapelnummer, geen echte kilo's. Eerst 1×10 op ±⅓ van de stapel; kies het nummer waarbij rep 10 zwaar is.",
-         "key": "hg_chest_press",
-         "load": true,
-         "name": "Chest press multigym",
-         "reps": "8–10",
-         "rest": 90,
-         "sets": 3
-        }
-       ],
-       "label": "Superset A · 3 rondes · 90 sec na ronde",
-       "min": 12,
-       "ss": "a"
-      },
-      {
-       "items": [
-        {
-         "cue": "3 tellen zakken, 1 tel stil onderaan. Te makkelijk? Single-leg RDL 3×8 per been.",
-         "key": "hg_rdl",
-         "load": true,
-         "name": "RDL betonstang",
-         "reps": "12",
-         "rest": 0,
-         "sets": 3,
-         "w": 47.5
-        },
-        {
-         "cue": "Stapelnummer. Eerst 1×10 licht. Rep 10 is zwaar.",
-         "key": "hg_lat_pd",
-         "load": true,
-         "name": "Latpulldown multigym",
-         "reps": "8–10",
-         "rest": 90,
-         "sets": 3
-        }
-       ],
-       "label": "Superset B · 3 rondes · 90 sec na ronde",
-       "min": 12,
-       "ss": "b"
-      },
-      {
-       "items": [
-        {
-         "cue": "Achterste voet met de veters op de houten bank, niet op je tenen. Houten dumbbells (±4–8 kg?).",
-         "key": "hg_bss",
-         "load": true,
-         "name": "Bulgarian split squat",
-         "perSide": true,
-         "reps": "8",
-         "rest": 0,
-         "sets": 2
-        },
-        {
-         "cue": "Stapelnummer. 1 tel vasthouden aan je borst.",
-         "key": "hg_row",
-         "load": true,
-         "name": "Seated row lage kabel",
-         "reps": "10–12",
-         "rest": 60,
-         "sets": 2
-        }
-       ],
-       "label": "Superset C · 2 rondes · 60 sec na ronde",
-       "min": 8,
-       "ss": "c"
-      },
-      {
-       "items": [
-        {
-         "cue": "45 sec stevig, 45 sec rust. Combinaties zoals bij kickboksen, voeten blijven bewegen.",
-         "key": "hg_bag",
-         "name": "Bokszak",
-         "reps": "45",
-         "rest": 45,
-         "sets": 4,
-         "unit": "sec"
-        }
-       ],
-       "label": "Bokszak · 4 rondes",
-       "min": 6,
-       "tag": "cardio"
-      },
-      {
-       "items": [
-        {
-         "key": "hg_plank",
-         "name": "Plank",
-         "reps": "40",
-         "rest": 30,
-         "sets": 2,
-         "unit": "sec"
-        },
-        {
-         "key": "hg_carry",
-         "load": true,
-         "name": "Suitcase carry kettlebell",
-         "perSide": true,
-         "reps": "30 m",
-         "rest": 45,
-         "sets": 2
-        }
-       ],
-       "label": "Core · afsluiter",
-       "min": 5,
-       "tag": "core"
-      },
-      {
-       "label": "REV · tenen",
-       "min": 5,
-       "note": "Afsluiter voor de tenen · kies een tegel",
-       "optional": true,
-       "rev": true
-      }
-     ],
-     "label": "HOTEL · GYM",
-     "title": "Hotel workout met gym",
-     "until": "2026-12-12"
-    },
-    "Z2": {
-     "title": "Zone 2",
-     "dur": 55,
-     "cardio": true,
-     "groups": [
-      {
-       "label": "Zone 2",
-       "tag": "cardio",
-       "min": 55,
-       "items": [
-        {
-         "key": "cardio_zone2",
-         "name": "Zone 2 · fiets, roeier of lopen",
-         "tier": "Z2",
-         "sets": 1,
-         "reps": "2700",
-         "rest": 0,
-         "unit": "sec",
-         "hr": true,
-         "cue": "HR 120–135, praattempo. 45–60 min: start de timer, tik Stop als je klaar bent en vul je gemiddelde hartslag in. Om de week start je met de fietstest (Domyos: 5 min niveau 4, dan 20 min niveau 8 aan 85 rpm), de andere week met de looptest."
-        }
-       ]
-      }
-     ]
-    },
-    "INT": {
-     "title": "Intervallen 4×4",
-     "dur": 40,
-     "cardio": true,
-     "groups": [
-      {
-       "label": "Opwarmen",
-       "tag": "cardio",
-       "min": 10,
-       "items": [
-        {
-         "key": "cardio_int_warmup",
-         "name": "Inlopen of inroeien",
-         "tier": "WU",
-         "sets": 1,
-         "reps": "600",
-         "rest": 0,
-         "unit": "sec",
-         "cue": "Rustig opbouwen tot ±140 bpm."
-        }
-       ]
-      },
-      {
-       "label": "Intervallen",
-       "tag": "cardio",
-       "min": 25,
-       "items": [
-        {
-         "key": "cardio_int_4x4",
-         "name": "4 min hard",
-         "tier": "INT",
-         "sets": 4,
-         "reps": "240",
-         "rest": 180,
-         "unit": "sec",
-         "hr": true,
-         "cue": "HR ±165–170 in de laatste 2 minuten · 3 min rustig ertussen · roeier of lopen, niet de dag vóór zware squat of deadlift. Vul na elk blok je gemiddelde of piekhartslag in. Bij slecht herstel valt deze sessie als eerste weg."
-        }
-       ]
-      },
-      {
-       "label": "Uitlopen",
-       "tag": "cardio",
-       "min": 5,
-       "items": [
-        {
-         "key": "cardio_int_cooldown",
-         "name": "Uitlopen",
-         "tier": "WU",
-         "sets": 1,
-         "reps": "300",
-         "rest": 0,
-         "unit": "sec"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   "rev": {
-    "mobilisatie": [
-     "Toe dorsiflex lunge",
-     "RDL banded mediaal",
-     "Rathleff heel raise"
-    ],
-    "voetboog": [
-     "Y balans",
-     "Twee platen",
-     "Unipodale RDL",
-     "Hip bridge op bankje"
-    ]
-   },
-   "min_bron": "Geplande minuten per stap voor het schema-kader in BitFit Log (groen = totaal ≤ gepland tot en met de huidige stap + 5 min). Gebaseerd op de tijdstippen per set van za 24 okt (core 8 · deadlift 18 · OHP 6 · pulldown 6 · superset A 5 · superset B tot einde ±20) en de begroting van 13 okt."
-  },
-  "rev_regel": "REV staat los van de gym: thuis ±3× per week op een vrije dag. Na een gymsessie mag, als hij zin heeft. Altijd te loggen als sessie REV in BitFit Log; de oefeningen komen uit GYM/programma/rev_catalog.json (Bert, 24 okt).",
-  "kalibratie_24okt": "Deadlift za 24 okt: oplopende werksets 80-90-100-110 × 5 met straps, bewust als kalibratie (Bert, 24 okt). Gewichtentabel voor deadlift nog te herzien op basis hiervan.",
-  "achtergrond_kort": [
-   "FULLBODY II (14 dec – 7 feb): verder cutten, herstart na Colombia op ±70% van de e1RM uit de 3RM-test van november. Ma A · za B · di zone 2 · wo intervallen · do/zo kickboksen. 3RM-test ma 8 en za 13 feb.",
-   "Bij slecht herstel (slechte nacht, rustpols 5 slagen hoger, felle spierpijn) valt eerst de 4×4 weg, daarna een deel van zone 2. De twee krachtsessies blijven.",
-   "Conditie volg je op de fietsindex: hartslag op de Domyos bij niveau 8 aan 85 rpm, om de week in de zone 2-sessie. VO2max per kg stijgt mee met gewichtsverlies en is een afgeleide.",
-   "Doel: gewicht verliezen met spierbehoud, richting 16 kg vet. Geslaagd als de 3RM van november er op de test opnieuw staat (squat 115 · bench 95 · deadlift 130 · OHP 70) bij een weekgemiddelde van hoogstens 85 kg.",
-   "Superset: A1, meteen A2, dan pas rust — dat is één ronde. In sessie A doe je polsextensie en cable row na elkaar.",
-   "Bijwerk: laatste set 1–3 herhalingen van falen. Alle sets bovenaan de range → een stap zwaarder, evenwicht gaat voor. Single-leg RDL contralateraal: 15 → 17,5 → 20 kg.",
-   "Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg.",
-   "Teen: plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft.",
-   "Core in de gym: één ronde vóór de liften (plank met de wreef op een bankje · side plank · dead bug). Ab wheel en extra core doe je thuis, vrijwillig, 1× per week: groep Core in REV.",
-   "Deadlift met straps. Alleen omhoog als de rug de dag erna rustig is.",
-   "Trekwerk: geen barbell row (onderarm). Cable row in A, lat pulldown in B, allebei neutrale greep.",
-   "REV staat los van de gym: thuis ±3× per week, na de gym mag als je zin hebt. Core thuis telt apart.",
-   "Voeding: tekort ±250–300 kcal per dag (±0,25 kg per week), eiwit 1,6–2,2 g per kg, extra verbruik via stappen en zone 2. Stuur op het weekgemiddelde uit minstens 3 wegingen."
-  ],
-  "cardio_test": "FULLBODY II (Bert, 20 dec 2026): fietsindex is de hoofdmaat voor conditie. Dinsdag, in de zone 2-sessie, om de week: submaximale fietstest thuis op de Domyos EB 500 (Kinomap; hartslag uit OpenCircuit). Zadel 7 gaatjes · 5 min inrijden niveau 4 · 20 min niveau 8 vast aan 85 rpm · meetwaarde = gemiddelde hartslag min 15–25. Daarna vrij in zone 2. De andere week de looptest. Bert stuurt de Kinomap-zip; Claude vult bitfit-data/zone2_test.json. (Vorig blok: maandag, protocol 2 nov.)",
-  "rm_test": {
-   "_uitleg": "3RM-test op het einde van het blok (Bert, 28 okt). Sinds 8 nov: 3 pogingen per lift, doel boven het niveau van 20 aug, geen aparte bonuspogingen meer; opwarming 2 sets + 1 lichte single, geen lege stang. Pogingen van 3 reps, 3 à 4 min rust, stoppen op snelheid. Bijwerk en core van die sessie blijven zoals ze zijn. rec3 = huidig 3RM-record, niveau = 3RM dat hoort bij de 1RM van 20 aug (OHP: 16 sep); daaruit volgen de labels per poging (= record · 🏆 record · ≙/> 20/8) op PROGRAM en in BitFit Log (Bert, 8 nov).",
-   "2026-11-09": {
-    "squat": {
-     "wu": [
-      {
-       "w": 60,
-       "reps": 5
-      },
-      {
-       "w": 80,
-       "reps": 1
-      },
-      {
-       "w": 90,
-       "reps": 1
-      }
-     ],
-     "ramp": [
-      100,
-      105,
-      110
-     ],
-     "rest": 240,
-     "basis": "95×3×3 (3/11) → 3RM ±102,5–107,5; niveau 20 aug ≙ 3RM ±102,5–109",
-     "hint": "Doel: boven 20 aug → 110 × 3. Pogingen 100 → 105 → 110, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
-     "record": "3RM 100 (5 jun) · 1RM 120 (20 aug)",
-     "extra": [],
-     "rec3": 100,
-     "niveau": [
-      102.5,
-      109
-     ],
-     "niveau_dat": "20/8"
-    },
-    "bench": {
-     "wu": [
-      {
-       "w": 60,
-       "reps": 5
-      },
-      {
-       "w": 75,
-       "reps": 2
-      },
-      {
-       "w": 82.5,
-       "reps": 1
-      }
-     ],
-     "ramp": [
-      90,
-      95,
-      97.5
-     ],
-     "rest": 210,
-     "basis": "80×5×3 (27/10), 85 · 87,5 · 90 × 3 (3/11), 95×3 (25/9); niveau 20 aug ≙ 3RM ±91–95",
-     "hint": "Doel: boven 20 aug → 97,5 × 3. Pogingen 90 → 95 → 97,5, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
-     "record": "3RM 95 (25 sep) · 1RM 100 (20 aug)",
-     "extra": [],
-     "rec3": 95,
-     "niveau": [
-      91,
-      95
-     ],
-     "niveau_dat": "20/8"
-    }
-   },
-   "2026-11-14": {
-    "deadlift": {
-     "wu": [
-      {
-       "w": 60,
-       "reps": 5
-      },
-      {
-       "w": 90,
-       "reps": 3
-      },
-      {
-       "w": 105,
-       "reps": 1
-      }
-     ],
-     "ramp": [
-      120,
-      125,
-      130
-     ],
-     "rest": 240,
-     "basis": "110×3×3 en 120×3 (7/11) → 3RM ±122,5–127,5; niveau 20 aug ≙ 3RM ±120–127,5",
-     "hint": "Doel: boven 20 aug → 130 × 3. Pogingen 120 → 125 → 130, elke stap enkel als de vorige snel ging. Straps mogen. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
-     "record": "3RM 120 (7 nov) · 1RM 140 (20 aug)",
-     "extra": [],
-     "rec3": 120,
-     "niveau": [
-      120,
-      127.5
-     ],
-     "niveau_dat": "20/8"
-    },
-    "ohp": {
-     "wu": [
-      {
-       "w": 40,
-       "reps": 5
-      },
-      {
-       "w": 50,
-       "reps": 2
-      },
-      {
-       "w": 57.5,
-       "reps": 1
-      }
-     ],
-     "ramp": [
-      62.5,
-      67.5,
-      70
-     ],
-     "rest": 180,
-     "basis": "62,5×5 (7/11) → e1RM ±73, 3RM ±65–67,5; niveau 16 sep ≙ 3RM ±63,5–65",
-     "hint": "Doel: boven 16 sep → 70 × 3. Pogingen 62,5 → 67,5 → 70, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
-     "record": "3RM 67,5 (22 aug) · 1RM 70 (16 sep)",
-     "extra": [],
-     "rec3": 67.5,
-     "niveau": [
-      63.5,
-      65
-     ],
-     "niveau_dat": "16/9"
-    }
-   }
-  },
-  "piek": {
-   "_uitleg": "Piekweek voor de 3RM-test (Bert, 31 okt): laatste gewone sessie per lift 3×3 op ±90 % van het 3RM-doel. Bijwerk en core blijven zoals ze zijn.",
-   "2026-11-03": {
-    "squat": {
-     "sets": 3,
-     "reps": "3",
-     "w": 92.5
-    },
-    "bench": {
-     "sets": 3,
-     "reps": "3",
-     "w": 85
-    }
-   },
-   "2026-11-07": {
-    "deadlift": {
-     "sets": 3,
-     "reps": "3",
-     "w": 107.5
-    },
-    "ohp": {
-     "sets": 3,
-     "reps": "3",
-     "w": 60
-    }
-   }
-  },
-  "blok": {
-   "naam": "FULLBODY II",
-   "start": "2026-12-14",
-   "eind": "2027-02-07",
-   "weken": 8,
-   "label": "14 dec – 7 feb",
-   "test": {
-    "A": "2027-02-08",
-    "B": "2027-02-13"
-   },
-   "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
-   "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec.",
-   "test_bron": "Bert, 20 dec 2026: 'ma 9 en za 14 feb' klopte niet (9 feb 2027 is een dinsdag, 14 feb een zondag; de dagnummers kwamen van november). Juist: ma 8 feb (A) en za 13 feb (B). Piekweek: ma 1 feb (A) en za 6 feb (B), 3 × 3. Opwarming, pogingen en piekgewichten legt Claude rond 30 jan voor op basis van de werkgewichten van dan; daarna in piek en rm_test zetten.",
-   "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026).",
-   "doel_3rm": {
-    "Squat": 115,
-    "Bench": 95,
-    "Deadlift": 130,
+  "proces_doel_eindblok_bron": "Week 4 stond kort op 57,5 (besluit 13 sep, OHP stond vier weken stil op 52,5). Teruggezet op 60 na 16 sep: Bert draaide 60 kg 3x3 en zette er een single van 70 bovenop — PR en eerste echte OHP-single. De redline in de docx is daarom verworpen (Bert, 17 sep).",
+  "doel_3rm_hertest": {
     "OHP": 70,
-    "_bron": "Winconditie (Bert, 20 dec 2026): de 3RM van november evenaren. PROGRAM toont per lift 'startgewicht → 3RM-doel' omdat FULLBODY II na de start geen gepland gewicht per sessie meer heeft (de ladder beslist)."
-   }
+    "bron": "70 × 3 op 28 sep → 1RM 77. Referentie: 67,5 × 3 op 22 aug (1RM 74), 60 kg 3×3 plus single 70 op 16 sep."
   },
-  "weekdagen": {
-   "A": 1,
-   "B": 6,
-   "_uitleg": "Python-weekdagnummer niet: JS getDay(), ma=1 … za=6",
-   "Z2": 2,
-   "INT": 3
-  },
-  "bijsturing": {
-   "_uitleg": "Per datum en oefening een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Kan ook: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft.",
-   "2026-12-21": {
-    "squat": {
-     "sets": 3,
-     "reps": "5–6",
-     "w": 90,
-     "cue": "Opnieuw 90: op 14/12 lukte maar één werkset (stijve hamstring). Eerst volledig opwarmen — 60 × 5, 75 × 3, 82,5 × 1 — ook als het rack net vrij is. Haal je 3 × 6, dan volgende keer 95; minstens 5 per set: 92,5."
+  "opbouw_gewichten": {
+    "_bron": "Bert, 24 sep; bijgesteld 27 sep. Op vrijdag 25 sep deed hij buiten plan squat 80-80-90 en bench 85-90-95, met een schone rug zaterdagochtend en zondag — de eerste volledig schone zware blootstelling sinds 14 sep. Squat en bench daarom naar 87,5, OHP naar 62,5. Deadlift blijft op 75: sinds 21 sep niet meer belast, sprak toen op 85, en een schone squat zegt niets over de hinge.",
+    "week6": {
+      "Squat": 87.5,
+      "Deadlift": 75,
+      "Bench": 87.5,
+      "OHP": 62.5,
+      "Row": 55,
+      "reps": "3 × 4"
     },
-    "bench": {
-     "sets": 3,
-     "reps": "5–7",
-     "w": 77.5,
-     "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Blijf op 77,5 tot je 3 × 7 haalt, dan 80."
-    }
-   },
-   "2026-12-26": {
-    "ohp": {
-     "sets": 3,
-     "reps": "5–7",
-     "w": 57.5,
-     "cue": "57,5: op 19/12 kalibreerde je met een piramide (40 × 6 · 50 × 8 · 60 × 5). Drie vlotte sets; haal je 3 × 7, dan volgende keer 60."
-    },
-    "sl_rdl": {
-     "sets": 2,
-     "reps": "8",
-     "w": 17.5,
-     "cue": "17,5 als tussenstap: op 19/12 ging 15 × 8 vlot en 20 × 6 net niet. Dumbbell in de hand tegenover het standbeen. Lukt 2 × 8 per been zonder wankelen, dan volgende keer 20."
-    }
-   }
+    "_week6_uitvoering": "Niet getraind. Bert deed in de week van 28 sep – 4 okt geen enkele krachtsessie, alleen kickboksen op do 1 okt en opnieuw op zo 4 okt. Week 7 als gewone opbouwweek is daarmee vervallen; zie aanloop_13okt.",
+    "_row": "Row met straps sinds 27 sep: de elleboog reageerde op het plots vastgrijpen van een trapleuning, dus de pees is nog reactief op grijpen. Herzien 3 okt: Lotte laat straps toe op de deadlift, dus de greep hoeft voor die lift niet maximaal getraind te worden. Daarmee is de row de enige plek waar de greep nog getest moet worden, en die test gaat juist zónder straps — zie aanloop_13okt.grijp."
   },
-  "extra": {
-   "_uitleg": "Extra oefeningen in een sessie op één dag (adds in BitFit Log). noProg = telt niet mee voor de ladder.",
-   "2026-12-14": {
-    "A": {
-     "after": "bench",
-     "groups": [
+  "aanloop_13okt": {
+    "_bron": "Oorspronkelijk Bert, 3 okt 2026. HERZIEN 7 okt 2026 nadat bleek dat geen enkele dag van de aanloop (3 t/m 6 okt) en geen enkele sessie van opbouwweek 6 is uitgevoerd (opgave Bert 7 okt, bevestigd door JEFIT-export scottygambino_20261006.csv van 6 okt 17:25). Laatste barbellsessie blijft 25 sep; op 7 okt is dat twaalf dagen onbelast met de meting over zes dagen. Twaalf dagen kost weinig echte kracht maar wel de technische groef en de gewenning aan zware belasting; het risico is van nul naar maximaal gaan op een rug die in september twee keer opspeelde. Omdat hij onbelast is en niet vermoeid, weegt hernieuwde blootstelling zwaarder dan taper: twee echte sessies plus een korte primer.",
+    "_grondslag_cijfers": "Werkgewichten handmatig gecorrigeerd voor de set_type-bug in process_jefit.py (zie set_type_bug). Gebruikte uitgangscijfers: bench werkgewicht 16 sep = 80 (niet 90) · deadlift 14 sep = geen werkset (niet 75) · laatste echte deadliftwerk = 85 × 3 × 2 op 21 sep mét straps · laatste deadlift boven 100 = 100 × 4 × 3 op 4 sep · laatste squatwerk = 80 × 4 × 2 plus 90 × 4 op 25 sep · laatste OHP-werk = 60 × 4 × 3 op 24 sep plus single 70 op 16 sep · laatste row = 62,5 × 5-4-5 op 1 sep zónder straps.",
+    "sessies": [
       {
-       "label": "Extra · licht",
-       "min": 10,
-       "items": [
-        {
-         "key": "ohp",
-         "name": "Overhead press",
-         "tier": "T1",
-         "color": "var(--ohp)",
-         "sets": 3,
-         "reps": "5",
-         "rest": 150,
-         "load": true,
-         "main": true,
-         "fixedW": 50,
-         "noProg": true,
-         "cue": "Na bench zijn schouders en triceps al vermoeid: 50 kg, stop met 2 reps in reserve. Eerst 1 set 40 × 5. Telt niet mee voor de ladder; zaterdag staat 55."
-        }
-       ]
+        "datum": "2026-10-07",
+        "dag": "WO",
+        "type": "kracht",
+        "titel": "SESSIE 1 · HERSTART + GRIJPTEST",
+        "Squat": 80,
+        "Bench": 82.5,
+        "Deadlift": 95,
+        "OHP": 60,
+        "Row": 55,
+        "reps": "3 × 3 (OHP 2 × 3, row 3 × 6)",
+        "straps": "Deadlift mét straps · row ZONDER straps",
+        "waarom": "Enige herintroductiesessie die overblijft, dus alle vier de te meten liften komen één keer aan bod, allemaal onder wat hij in september schoon deed: squat 80 tegen 90×4 op 25 sep, bench 82,5 is het gewicht van 24 sep, deadlift 95 onder de 100×4×3 van begin september, OHP 60 exact wat hij op 24 sep deed. De row is de grijptest en staat bewust vandaag: do 8 was de laatste zinnige dag, dus een dag eerder laat do 8 vrij als reactiedag."
       },
       {
-       "label": "Extra · licht",
-       "min": 12,
-       "items": [
-        {
-         "key": "deadlift",
-         "name": "Deadlift met straps · licht",
-         "tier": "T1",
-         "color": "var(--dl)",
-         "sets": 3,
-         "reps": "5",
-         "rest": 120,
-         "load": true,
-         "main": true,
-         "fixedW": 80,
-         "noProg": true,
-         "cue": "Techniek en opzet, geen kracht: bracen vóór elke rep, rug neutraal, elke rep snel. Telt niet mee voor de ladder; zaterdag staat 100."
-        }
-       ]
+        "datum": "2026-10-08",
+        "dag": "DO",
+        "type": "rust",
+        "inhoud": "Rust en reactiedag voor de onderarm. Kickboksen alleen als de onderarm woensdag zweeg, en dan uitsluitend voetwerk en shadow: geen zakwerk, geen clinch."
+      },
+      {
+        "datum": "2026-10-09",
+        "dag": "VR",
+        "type": "zone 2",
+        "inhoud": "60 min zone 2, geen grijpcardio (geen roeimachine). Rehab-dagritme."
+      },
+      {
+        "datum": "2026-10-10",
+        "dag": "ZA",
+        "type": "kracht",
+        "titel": "SESSIE 2 · OPENERS · LAATSTE ZWARE SESSIE",
+        "Squat": 90,
+        "Bench": 90,
+        "Deadlift": 110,
+        "OHP": 62.5,
+        "reps": "singles (OHP een dubbel)",
+        "straps": "Deadlift mét straps",
+        "waarom": "Laatste zware sessie, drie dagen voor de meting. Opener ijken, niet maximaal gaan. Squat 90 is bewezen schoon (25 sep); de voorwaardelijke 100 uit het oude plan is geschrapt omdat precies dat gewicht op 19 sep de tweede rugepisode uitlokte en er nu maar één herintroductiesessie aan voorafgaat. Deadlift 110 is 79% van de geteste 140 en de zwaarste strapped blootstelling van de aanloop — die hoort hier te vallen en niet op testdag. Bench 90 ijkt de attempt van dinsdag. Geen row, geen T3."
+      },
+      {
+        "datum": "2026-10-11",
+        "dag": "ZO",
+        "type": "rust",
+        "inhoud": "Volledige rust. Géén muay thai: twee dagen voor een maximale meting voegt impact- en schoudervolume niets toe, en dit is de dag waarop een reactie op zaterdag zich laat zien."
+      },
+      {
+        "datum": "2026-10-12",
+        "dag": "MA",
+        "type": "primer",
+        "titel": "PRIMER",
+        "Squat": 70,
+        "Bench": 65,
+        "Deadlift": 80,
+        "OHP": 45,
+        "reps": "2 × 2",
+        "straps": "Deadlift mét straps",
+        "waarom": "Twintig minuten, snel en licht. Patronen vers houden zonder vermoeidheid toe te voegen."
+      },
+      {
+        "datum": "2026-10-13",
+        "dag": "DI",
+        "type": "meting",
+        "titel": "KRACHTMETING BIJ LOTTE",
+        "inhoud": "Bench zware single (doel op papier 105; realistisch venster 95–100) · OHP 3RM (doel 70 → 1RM 77, blijft haalbaar) · Squat 3RM op gevoel, geen doelgetal · Deadlift 3RM op gevoel mét straps, geen doelgetal · Row niet getest."
       }
-     ]
+    ],
+    "laatste_zware_sessie": "2026-10-10",
+    "rustdagen_na_laatste_zware": "zo 11 okt volledige rust, ma 12 okt alleen een korte primer — twee dagen zonder zware belasting voor de meting",
+    "beslismoment_onderarm": "wo 7 okt (strapless row), reactie beoordeeld op do 8 okt, bevestigd op za 10 okt (zware strapped pull)",
+    "grijp": "Lotte laat straps toe op de deadlift (Bert, 3 okt). Daarmee hoeft de greep voor die lift niet tot maximaal getraind te worden en valt de grijpbelasting van de hele aanloop fors lager uit: deadlift op 5, 10 en 12 okt én op testdag mét straps. De row is apart: straps zijn daar minder vanzelfsprekend, want je rowt met een onderhandse of dubbel-overhandse greep en de strap zit in de weg bij het trekken naar de buik. Voorstel: de row is dé lift waar hij zijn greep wél echt test, op wo 7 okt, zónder straps, op 55 kg, 3 × 6, los vasthouden in plaats van knijpen. Reageert set 1, dan straps om voor set 2 en 3 en de grijpvraag staat open. Polsmanchetten zijn hier geen alternatief: die stabiliseren de pols tegen extensie onder een stang en nemen geen grijpwerk over — nuttig op de bench (de doorgeknikte pols was mede-oorzaak op 13 sep), niet op de row.",
+    "wat_als_het_opspeelt": "Rug tijdens wo 7: stoppen op het laatste gewicht dat schoon ging en de sessie afmaken met bench, OHP en row; de openers van za 10 zakken dan naar squat 80 en deadlift 100 en op 13 okt starten squat en deadlift lager. Rug bij de openers van za 10: de deadlift blijft in de meting maar met een lagere start en de rug wordt het stopcriterium; bij echte pijn schrapt hij squat en/of deadlift en houden bench en OHP over — dat besluit valt op zondag of maandag, niet dinsdag in de gym. Onderarm tijdens de row: meer dan 2 op 10 → straps om voor set 2 en 3 en de grijpvraag blijft open; erger de ochtend erna → row eruit tot na 13 okt, hij wordt toch niet gemeten. Omdat Lotte straps toelaat op de deadlift brengt een gevoelige onderarm de meting zelf niet in gevaar. Geen push-ups in deze zes dagen — die waren op 13 sep mede de trigger.",
+    "_herzien": "2026-10-07",
+    "_vervallen": "Oude opzet van 3 okt: tien dagen vanaf za 3 okt met drie krachtsessies (ma 5 fullbody 85/82,5/100, wo 7 upper 87,5/62,5 + rowtest, za 10 openers squat 90-100 / deadlift 110-115). Volledig vervallen: de dagen 3 t/m 6 okt zijn niet uitgevoerd.",
+    "niet_uitgevoerd": {
+      "2026-09-28/2026-10-04": "opbouwweek 6 — geen enkele krachtsessie",
+      "2026-10-03": "rust + elleboog-zelftests als nulmeting — niet afgenomen",
+      "2026-10-04": "kickboksen — niet doorgegaan",
+      "2026-10-05": "fullbody 85/82,5/100 — niet uitgevoerd",
+      "2026-10-06": "zone 2 + hertest zelftests — niet uitgevoerd"
+    },
+    "wel_geregistreerd": [
+      "2026-09-27 kickboksen 2 u (JEFIT, ingevoerd 2 okt)",
+      "2026-10-01 kickboksen 2 u (JEFIT, ingevoerd 2 okt)",
+      "2026-10-02 weging 88,5 kg"
+    ],
+    "verwachtingswaarde_meting": "Geen piekprestatie maar een momentopname. Met twaalf dagen onbelast, één herintroductiesessie en één openersessie meet hij zijn huidige staat, niet zijn potentieel. Bench 105 is 105% van de echte single van 20 aug en is met deze aanloop niet realistisch; 95–100 is het eerlijke venster. OHP 3RM 70 blijft haalbaar — die lift heeft nooit iets gemankeerd en stond op 24 sep nog op 60×4×3. Squat en deadlift komen op gevoel ruim onder 120 en 140 uit; dat is geen krachtverlies maar gebrek aan recente blootstelling, en juist dat onderscheid kan deze meting niet maken. Te gebruiken als ijkpunt om het volgende blok mee te bouwen."
+  },
+  "set_type_bug": {
+    "status": "NIET rechtgezet per 3 okt 2026",
+    "waar": "process_jefit.py — compute_sessions() en merge_lift_points() leiden de warm-upvlag af als 'gewicht < zwaarste set van de dag én vóór de eerste zwaarste set'. De parser leest alleen het logs-veld uit EXERCISE LOGS; de kolom set_type in EXERCISE SET LOGS (met de echte waarden warm-up / default) wordt nooit uitgelezen.",
+    "gevolg": "Een topset ná de werksets maakt die werksets retroactief tot opwarming, en een afgebroken sessie waarin alleen opwarmsets staan levert een vals werkgewicht op.",
+    "vertekende_punten": {
+      "bench_16sep": "DATA zegt 90 kg. JEFIT set_type: 60×5 = warm-up, 80×3 ×3 = default, 90×4 = default. Werkelijk werkgewicht 80 kg (3×3), met 90 als topset erna.",
+      "deadlift_14sep": "DATA zegt 75 kg als werkset. JEFIT set_type: beide sets (60×5 en 75×3) = warm-up. De sessie is afgebroken (eerste rugepisode) — er hoort helemaal geen progressiepunt te staan.",
+      "ohp_16sep": "Zelfde mechanisme, niet eerder gemeld: DATA zegt 70 kg terwijl hij 60×3 ×3 werkte met één single van 70 erna.",
+      "squat_25sep": "Zelfde mechanisme: DATA zegt 90 kg terwijl hij 80×4, 80×4, 90×4 deed."
+    },
+    "aanpak_3okt": "Niet in de pipeline gerepareerd — dat raakt de hele historiek en elke PR-vlag, en hoort een eigen beslissing van Bert te zijn. De uitgangscijfers van het aanloopplan zijn handmatig gecorrigeerd; zie aanloop_13okt._grondslag_cijfers."
+  },
+  "hertest_scope": "Bench, OHP en squat worden gemeten op di 13 okt. DEADLIFT GESCHRAPT (Bert, 10 okt 2026): laatst getrokken op 24 sep (60 kg), daarvoor 85 kg op 21 sep — negentien dagen zonder hinge. Een 3RM op een bewegingspatroon dat zo lang stilligt meet vooral risico en geen kracht, en de opzet is bij hem het gevoelige moment, niet de trek. Bench: zware single, doel op papier 105 maar realistisch venster 95–100 na deze aanloop. OHP: 3RM, doel 70 → 1RM 77. Squat: 3RM op gevoel zonder doelgetal; 90 × 5 ging schoon op vr 9 okt. Row wordt niet gemeten.",
+  "hertest_datum": "2026-10-13",
+  "hertest_datum_label": "di 13 okt",
+  "blokoverzicht": {
+    "_doel": "Bron voor de blokoverzichtstabel bovenaan program.html. Per week het geplande werkgewicht en wat er werkelijk gedraaid is. NIET automatisch af te leiden uit DATA.lifts: de set_type-bug in process_jefit.py maakt werkgewichten onbetrouwbaar (zie set_type_bug). Deze cijfers zijn handmatig gecorrigeerd en zijn de waarheid.",
+    "_regels": "gepland = wat op schema stond · werkelijk = wat gedraaid is · null = niet gedaan. Wijkt werkelijk af van gepland, dan toont de tabel het geplande getal doorstreept met het werkelijke ernaast. Een week met gemist=true wordt in zijn geheel doorstreept. noot = kort, noot_lang = de volledige toelichting (nu niet getoond).",
+    "weken": [
+      {
+        "wk": "W1",
+        "datum": "24/8",
+        "reps": "3 × 4",
+        "gepland": {
+          "Squat": 85,
+          "Deadlift": 100,
+          "Bench": 72.5,
+          "OHP": 52.5
+        },
+        "werkelijk": {
+          "Squat": 85,
+          "Deadlift": 100,
+          "Bench": 72.5,
+          "OHP": 52.5
+        },
+        "noot": "volledig",
+        "noot_lang": "volledig gedraaid"
+      },
+      {
+        "wk": "W2",
+        "datum": "31/8",
+        "reps": "3 × 4",
+        "gepland": {
+          "Squat": 90,
+          "Deadlift": 105,
+          "Bench": 75,
+          "OHP": 55
+        },
+        "werkelijk": {
+          "Squat": 90,
+          "Deadlift": 100,
+          "Bench": 72.5,
+          "OHP": 52.5
+        },
+        "noot": "drie liften bleven staan",
+        "noot_lang": "drie liften bleven op het gewicht van week 1"
+      },
+      {
+        "wk": "W3",
+        "datum": "7/9",
+        "reps": "3 × 3",
+        "gepland": {
+          "Squat": 95,
+          "Deadlift": 110,
+          "Bench": 77.5,
+          "OHP": 57.5
+        },
+        "werkelijk": {
+          "Squat": 95,
+          "Deadlift": null,
+          "Bench": 77.5,
+          "OHP": null
+        },
+        "noot": "elleboogweek · DL en row eruit",
+        "noot_lang": "elleboogweek — deadlift en row eruit, geen greepwerk"
+      },
+      {
+        "wk": "W4",
+        "datum": "14/9",
+        "reps": "3 × 3",
+        "gepland": {
+          "Squat": 100,
+          "Deadlift": 110,
+          "Bench": 80,
+          "OHP": 60
+        },
+        "werkelijk": {
+          "Squat": 95,
+          "Deadlift": null,
+          "Bench": 80,
+          "OHP": 60
+        },
+        "noot": "rug · BP 90×4 en OHP 70×1 — PR",
+        "noot_lang": "eerste rugepisode op 14/9, deadliftsessie afgebroken. Wél PR’s: bench 90×4 en OHP single 70"
+      },
+      {
+        "wk": "W5",
+        "datum": "21/9",
+        "reps": "2 × 3",
+        "gepland": {
+          "Squat": 72.5,
+          "Deadlift": 85,
+          "Bench": 60,
+          "OHP": 45
+        },
+        "werkelijk": {
+          "Squat": 75,
+          "Deadlift": 85,
+          "Bench": 82.5,
+          "OHP": 60
+        },
+        "noot": "deload · 25/9 vrij: SQ 90×4, BP 95×3",
+        "noot_lang": "deload. Tweede rugepisode op 19/9 (squat 100, 2 reps). Op 25/9 een vrije sessie: squat 90×4 en bench 95×3, rug schoon — beste sessie van het blok"
+      },
+      {
+        "wk": "W6",
+        "datum": "28/9",
+        "reps": "3 × 4",
+        "gemist": true,
+        "gepland": {
+          "Squat": 87.5,
+          "Deadlift": 75,
+          "Bench": 87.5,
+          "OHP": 62.5
+        },
+        "werkelijk": {
+          "Squat": null,
+          "Deadlift": null,
+          "Bench": null,
+          "OHP": null
+        },
+        "noot": "niet getraind · vaccin",
+        "noot_lang": "niet getraind. Gelekoortsvaccin 29/9, reactie dag 4–7. Alleen kickboksen op 27/9 en 1/10"
+      },
+      {
+        "wk": "W7",
+        "datum": "5/10",
+        "reps": "3 × 3",
+        "gemist_deels": true,
+        "gepland": {
+          "Squat": 92.5,
+          "Deadlift": 90,
+          "Bench": 90,
+          "OHP": 65
+        },
+        "werkelijk": {
+          "Squat": 80,
+          "Deadlift": 95,
+          "Bench": 82.5,
+          "OHP": 60
+        },
+        "noot": "aanloop · 3–6/10 gemist",
+        "noot_lang": "opbouwweek vervallen. 3 t/m 6 okt niet uitgevoerd; vanaf wo 7/10 aanloop naar de meting — cijfers zijn sessie 1, za 10/10 volgen de openers (squat 90 · bench 90 · deadlift 110)"
+      },
+      {
+        "wk": "W8",
+        "datum": "12/10",
+        "reps": "2 × 2",
+        "toekomst": true,
+        "gepland": {
+          "Squat": 70,
+          "Deadlift": 80,
+          "Bench": 65,
+          "OHP": 45
+        },
+        "werkelijk": {
+          "Squat": null,
+          "Deadlift": null,
+          "Bench": null,
+          "OHP": null
+        },
+        "noot": "primer · <b>di 13/10 meting</b>",
+        "noot_lang": "ma 12/10 primer · <b>di 13/10 krachtmeting bij Lotte</b>"
+      }
+    ]
+  },
+  "lotte_sessies": {
+    "_doel": "Bijhouden hoeveel sessies Bert met Lotte gehad heeft. Stond nergens, waardoor ik op 13 okt niet kon zeggen of het de tweede of de derde was.",
+    "sessies": [
+      {
+        "nr": 1,
+        "datum": "2026-07-16",
+        "wat": "Eerste sessie (Bert, 13 okt). Past bij de data: 16 jul is de enige dag in juli met de vier hoofdliften samen (squat 80 · deadlift 90 · bench 60 · row 50), allemaal ruim onder zijn werkgewicht van die week — deadlift 115 op 13 jul, bench 85 op 14 jul — met weinig sets en geen accessoirewerk. Dat profiel hoort bij een beoordelingssessie. Gevolgtrekking uit het patroon, niet uit een logregel."
+      },
+      {
+        "nr": 2,
+        "datum": "2026-08-20",
+        "wat": "1RM-kalibratie: squat 120 · bench 100 · deadlift 140, zware single op RPE 9. Oorspronkelijk gepland op 17 aug, verschoven naar 20 aug."
+      },
+      {
+        "nr": 3,
+        "datum": "2026-10-13",
+        "wat": "Gepland als krachtmeting (bench single, OHP 3RM, squat 3RM). Werd een gewone sessie van ±60 min (Bert, 13 okt): 15 min core-opwarming · squat 60×6, 80×6, 80×6 (drie werksets) · unipodale RDL met lege stang 20 kg · onderarmoefeningen · schouders en rug met elastiek · hip thrust op één en twee benen. Niet in Jefit gelogd; staat in bitfit-data/t3_log.json. De meting zelf is niet doorgegaan."
+      }
+    ],
+    "_overleg": "21 aug feedback van Lotte (startpercentage 80→70%, plafond 94→80-85%, repschema 3×4→3×3, core blijft in de deloadweek). Niet duidelijk of dat een sessie was of overleg. De 3RM-test van 22 aug (OHP, row) staat niet op haar naam."
+  },
+  "blok_fullbody": {
+    "_bron": "Bert, 13 okt 2026; herzien 17 okt 2026 na een logica-doorlichting. Vervangt het phase-programma na de krachtmeting die een gewone sessie werd. Loopt tot het vertrek naar Colombia op 18 nov.",
+    "periode": "14 okt – 18 nov",
+    "doel": "Gewicht verliezen met spierbehoud · kracht onderhouden (Bert, 13 okt)",
+    "weekindeling": {
+      "MA": "Kracht A",
+      "DI": "Zone 2 · 45–60′ · HR 120–135",
+      "WO": "Intervallen 4×4 min · HR ±165–170",
+      "DO": "Kickboksen",
+      "VR": "Rust",
+      "ZA": "Kracht B",
+      "ZO": "Kickboksen"
+    },
+    "sessieduur": {
+      "A": 55,
+      "B": 60
+    },
+    "sessieduur_regel": "60–75 min totaal, van opwarming tot REV",
+    "volgorde": "Opwarmen → core 1 ronde → T1 (2 hoofdliften × 3 sets) → [B: lat pulldown] → T2 superset unipodaal (2 rondes) → T3 (A: na elkaar · B: superset, 3 rondes) → REV optioneel",
+    "sessie_A": {
+      "opwarmen": [
+        "3–5 min roeien of fietsen"
+      ],
+      "core": [
+        "Plank 1 × 45 sec (wreef op een bankje)",
+        "Side Plank 1 × 30 sec per kant",
+        "Dead Bug 1 × 10"
+      ],
+      "T1": [
+        "Back Squat 3 × 5–6",
+        "Barbell Bench Press 3 × 5–7"
+      ],
+      "T2_superset": [
+        "Bulgarian split squat 8–10/been (om de week: step-ups)",
+        "Hip thrust één been 8–10/been (plate-loaded)"
+      ],
+      "T3": [
+        "Excentrische polsextensie 3 × 8–12 · 4 kg · 3–4 tellen zakken · 60 sec rust",
+        "Rug · cable row neutrale greep 3 × 10–12 · 60 sec rust"
+      ]
+    },
+    "sessie_B": {
+      "opwarmen": [
+        "3–5 min roeien of fietsen"
+      ],
+      "core": [
+        "Plank 1 × 45 sec (wreef op een bankje)",
+        "Side Plank 1 × 30 sec per kant",
+        "Dead Bug 1 × 10"
+      ],
+      "T1": [
+        "Deadlift met straps 3 × 5–6",
+        "Overhead Press 3 × 5–7"
+      ],
+      "pull": [
+        "Lat pulldown neutrale greep 3 × 10–12 · rust 90 sec"
+      ],
+      "T2_superset": [
+        "Single-leg RDL contralateraal 8/been · 15 → 17,5 → 20 kg, straps",
+        "Box sit-to-stand één been 8/been"
+      ],
+      "T3_superset": [
+        "Excentrische polsextensie 3 × 8–12 · 4 kg · 3–4 tellen zakken",
+        "Schouders met elastiek 12–15"
+      ]
+    },
+    "rust": {
+      "T1": "2–3 min (deadlift 3 min)",
+      "pull": "90 sec",
+      "superset": "60–90 sec na elke ronde",
+      "T3": "A: 60 sec tussen de sets, polsextensie en cable row na elkaar · B: superset, 60 sec na elke ronde, 3 rondes"
+    },
+    "progressie": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1), geen plafond. Squat en deadlift 3 × 5–6: alle sets 6 → volgende keer +5 kg · alle sets minstens 5 → +2,5 kg. Bench en OHP 3 × 5–7: zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Voor alle liften: een set onder 5 → houden · twee sessies op rij onder 5 → −2,5 kg · na een set 'nipt' geen stap. Deadlift: de rug houdt een veto, alleen omhoog als de rug de dag erna rustig is. Vorige regel (31 okt): alle sets minstens 5 → +2,5 kg voor elke lift.",
+    "gewichten_bron": "Uit de logs, opwarmsets eruit en gecorrigeerd voor de set_type-bug: squat 80×6×3 (13 okt) · bench 82,5×4×3 (24 sep), 90×3×2 (10 okt) · deadlift 85×3×2 met straps (21 sep), 100×4×3 (4 sep), rug sprak in sep twee keer · OHP 52,5×6,6 (2 sep), 60×4×3 (24 sep), 50×6,5 (10 okt).",
+    "sessies": [
+      {
+        "datum": "2026-10-17",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 1,
+        "gewichten": {
+          "Deadlift": 85,
+          "OHP": 52.5
+        }
+      },
+      {
+        "datum": "2026-10-20",
+        "dag": "DI",
+        "sessie": "A",
+        "wk": 2,
+        "gewichten": {
+          "Squat": 82.5,
+          "Bench": 77.5
+        }
+      },
+      {
+        "datum": "2026-10-24",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 2,
+        "gewichten": {
+          "Deadlift": 90,
+          "OHP": 52.5
+        }
+      },
+      {
+        "datum": "2026-10-27",
+        "dag": "DI",
+        "sessie": "A",
+        "wk": 3,
+        "gewichten": {
+          "Squat": 85,
+          "Bench": 80
+        }
+      },
+      {
+        "datum": "2026-10-31",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 3,
+        "gewichten": {
+          "Deadlift": 92.5,
+          "OHP": 55
+        }
+      },
+      {
+        "datum": "2026-11-03",
+        "dag": "DI",
+        "sessie": "A",
+        "wk": 4,
+        "gewichten": {
+          "Squat": 92.5,
+          "Bench": 85
+        }
+      },
+      {
+        "datum": "2026-11-07",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 4,
+        "gewichten": {
+          "Deadlift": 107.5,
+          "OHP": 60
+        }
+      },
+      {
+        "datum": "2026-11-09",
+        "dag": "MA",
+        "sessie": "A",
+        "wk": 5,
+        "gewichten": {
+          "Squat": 87.5,
+          "Bench": 82.5
+        }
+      },
+      {
+        "datum": "2026-11-14",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 5,
+        "gewichten": {
+          "Deadlift": 95,
+          "OHP": 57.5
+        }
+      },
+      {
+        "datum": "2026-12-14",
+        "dag": "MA",
+        "sessie": "A",
+        "wk": 1,
+        "blok": "FULLBODY II",
+        "gewichten": {
+          "Squat": 87.5,
+          "Bench": 72.5
+        }
+      },
+      {
+        "datum": "2026-12-19",
+        "dag": "ZA",
+        "sessie": "B",
+        "wk": 1,
+        "blok": "FULLBODY II",
+        "gewichten": {
+          "Deadlift": 100,
+          "OHP": 55
+        }
+      }
+    ],
+    "unipodaal_start": {
+      "Single-leg RDL": "contralateraal (dumbbell tegenover het standbeen), met straps · trap 15 → 17,5 → 20 kg (19 dec: 15 × 8 en 20 × 6)",
+      "Hip thrust één been": "licht → schijf erbij",
+      "Bulgarian split squat": "lichaamsgewicht → dumbbells",
+      "Step-ups of lunges": "step-ups, lichaamsgewicht → dumbbells · geen lunges meer (teen, 20 dec)",
+      "Box sit-to-stand één been": "lichaamsgewicht · vooruitgang = lagere box"
+    },
+    "buiten_schema": "Row blijft eruit (onderarm); trekwerk voor de rug met elastiek.",
+    "open": "Ma 16 nov, twee dagen voor vertrek: lichter houden of laten vallen — nog te beslissen. Voorlopig gelijk aan week 5.",
+    "progressie_kort": "twee sessies op rij onder 5",
+    "voeding": {
+      "tekort": "±250–300 kcal per dag · ±0,25 kg per week",
+      "eiwit": "1,6–2,2 g per kg · ±140–195 g per dag",
+      "extra_verbruik": "stappen en zone 2, geen extra gymwerk",
+      "meten": "Weekgemiddelde van de weegschaal, uit minstens 3 wegingen in die week. Minder dan 3 metingen → geen punt, lijn doortrekken. Nooit op een losse weging sturen.",
+      "_basis": "gewicht 88,5–88,8 kg op 2–10 okt (DATA.weight)",
+      "_tempo_bron": "Bert, 20 dec 2026: 0,25 kg per week, zoals het doel van 16 dec (doel_bodycomp.tempo_kg_per_week). Vervangt 300–500 kcal · ±0,4–0,5 kg per week van 13 okt (FULLBODY I).",
+      "_eiwit_noot": "Bert, 20 dec 2026: de richtlijn blijft staan; de bovengrens stemt hij af met zijn arts. Niet zelf aanpassen."
+    },
+    "weekindeling_bron": "Kracht A stond op maandag, daags na twee uur kickboksen op zondag — squat en bench startten dus structureel vermoeid. Geruild met de zone 2 van dinsdag (Bert, 17 okt). · FULLBODY II (Bert, 14 dec): kracht A naar maandag, di zone 2, wo intervallen volgens doel_vo2max.",
+    "core_regel": "Sinds 20 dec 2026 (nazicht, voorstel 2): in de gym één ronde vóór de liften — plank 45 s met de wreef op een bankje · side plank 30 s per kant · dead bug 10. Sit-up, flutter kick, superman, leg raise en ab wheel zijn uit de gym. Het ab wheel verhuist naar de vrijwillige groep Core in de REV-sessie thuis (wiel, bankje, dumbbells, matje), 1× per week, niet op vrijdag of zondag. Reden: squat, deadlift en OHP belasten de romp al zwaar; de extra sets kostten ±10 min per sessie. Eerder (17 okt): anti-flexie vóór de liften, flexie erná.",
+    "trekwerk_bron": "Row stond niet in v8 en al het horizontale trekwerk was 2 × 12–15 met elastiek, één dag per week, terwijl drukken bench én OHP zwaar kreeg. In een blok dat over spierbehoud gaat is dat de dunst belaste grote spiergroep. Nu een echte trek per dag, neutrale greep zodat de laterale elleboogaanhechting gespaard blijft; cables mogen (Bert, 17 okt).",
+    "onderarm_bron": "Huisarts wil excentrisch herstel. Dosis zoals Bert ze op 17 okt deed: 3 × 8 met 3 kg en 3–4 tellen laten zakken. Blijft in de T3-superset, die daarom naar 3 rondes gaat. Op 20 okt ging Bert naar 4 kg; vanaf 23 okt staat 4 kg in het plan (Bert, 23 okt).",
+    "winconditie": {
+      "geslaagd_op_2026-11-14": "Squat 82,5 · bench 77,5 · deadlift 85 · OHP 52,5 staan er nog met minstens 5 reps per set, bij een weekgemiddelde rond 86,5 kg.",
+      "waarom": "Spierbehoud is niet te meten met de weegschaal en de vetpercentages uit Apple Health kloppen niet. Het bewijs is dus de werkgewichten: die moeten blijven staan terwijl het lichaamsgewicht zakt. Niet +10 kg deadlift — dat zou progressie meten, geen behoud.",
+      "rekensom": "88,7 kg op 17 okt · 0,4–0,5 kg per week · 5 weken → ±86,3–86,7 kg bij vertrek."
+    },
+    "sessies_bron": "Kracht A verschoven van maandag naar dinsdag. De laatste A-sessie (di 17 nov) geschrapt: een zware squat 24 uur voor een langeafstandsvlucht levert niets op in de laatste week van een behoudsblok (Bert, 17 okt).",
+    "wijziging_23okt": "Na sessie A van 20 okt (Bert, 23 okt): unipodaal 8 in plaats van 6 (box sit-to-stand 8 in plaats van 5) · polsextensie 4 kg · in A doet hij polsextensie en cable row na elkaar, niet als superset · single-leg RDL 15 kg, één hand, straps · leg raise in B optioneel · sit-ups in A op een eigen regel, omdat hij ze op 20 okt niet zag op de dagkaart.",
+    "dagplan": {
+      "_bron": "Structuur van de A- en B-sessie zoals op de kaarten van 23 okt (Bert). Hiervan leidt build_plan.py het BitFit Log-plan, de kaarten voor Lotte en de Jefit-lijst af.",
+      "budget_min": 75,
+      "sessies": {
+        "A": {
+          "title": "Squat + bench",
+          "dur": 55,
+          "groups": [
+            {
+              "label": "Opwarmen",
+              "tag": "cardio",
+              "min": 4,
+              "items": [
+                {
+                  "key": "gym_warmup",
+                  "name": "Opwarmen",
+                  "tier": "WU",
+                  "sets": 1,
+                  "reps": "240",
+                  "rest": 0,
+                  "unit": "sec",
+                  "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang."
+                }
+              ]
+            },
+            {
+              "label": "Core · 1 ronde",
+              "tag": "core",
+              "min": 4,
+              "items": [
+                {
+                  "key": "plank",
+                  "name": "Plank",
+                  "sets": 1,
+                  "reps": "45",
+                  "rest": 20,
+                  "unit": "sec",
+                  "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand."
+                },
+                {
+                  "key": "side_plank",
+                  "name": "Side plank",
+                  "sets": 1,
+                  "reps": "30",
+                  "rest": 20,
+                  "unit": "sec",
+                  "sides": true
+                },
+                {
+                  "key": "dead_bug",
+                  "name": "Dead bug",
+                  "sets": 1,
+                  "reps": "10",
+                  "rest": 0,
+                  "unit": "reps",
+                  "hint": "10 per kant, traag"
+                }
+              ]
+            },
+            {
+              "label": "T1",
+              "items": [
+                {
+                  "key": "squat",
+                  "name": "Back squat",
+                  "tier": "T1",
+                  "color": "var(--sq)",
+                  "sets": 3,
+                  "reps": "5–6",
+                  "rest": 150,
+                  "load": true,
+                  "main": true,
+                  "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht."
+                }
+              ],
+              "min": 15
+            },
+            {
+              "label": "T1",
+              "items": [
+                {
+                  "key": "bench",
+                  "name": "Barbell bench press",
+                  "tier": "T1",
+                  "color": "var(--bp)",
+                  "sets": 3,
+                  "reps": "5–7",
+                  "rest": 150,
+                  "load": true,
+                  "main": true,
+                  "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog."
+                }
+              ],
+              "min": 11
+            },
+            {
+              "label": "Superset A · 2 rondes · 60–90 sec na ronde",
+              "ss": "a",
+              "items": [
+                {
+                  "key": "bulgarian_split_squat",
+                  "name": "Bulgarian split squat",
+                  "hint": "Om de week step-ups",
+                  "sets": 2,
+                  "reps": "8–10",
+                  "perSide": true,
+                  "rest": 0,
+                  "load": true,
+                  "top": 10,
+                  "nudge": "als je evenwicht het toelaat",
+                  "cue": "Achterste voet met de wreef op de bank. Haal je 10 per been in beide rondes, dan mag er gewicht bij. Om de week step-ups, geen lunges."
+                },
+                {
+                  "key": "hip_thrust_single",
+                  "name": "Hip thrust één been",
+                  "hint": "Plate-loaded",
+                  "sets": 2,
+                  "reps": "8–10",
+                  "perSide": true,
+                  "rest": 75,
+                  "load": true,
+                  "top": 10,
+                  "cue": "8–10 per been, bovenaan één tel knijpen. Haal je 10 in beide rondes, dan volgende keer zwaarder."
+                }
+              ],
+              "min": 10
+            },
+            {
+              "label": "T3 · na elkaar",
+              "items": [
+                {
+                  "key": "wrist_ext_ecc",
+                  "name": "Excentrische polsextensie",
+                  "tier": "T3",
+                  "hint": "3–4 tellen laten zakken",
+                  "sets": 3,
+                  "reps": "8–12",
+                  "rest": 60,
+                  "load": true,
+                  "w": 4,
+                  "repStep": {
+                    "top": 12,
+                    "kg": 1
+                  },
+                  "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
+                },
+                {
+                  "key": "cable_row",
+                  "name": "Cable row",
+                  "tier": "T3",
+                  "hint": "Neutrale greep · trek met de ellebogen",
+                  "sets": 3,
+                  "reps": "10–12",
+                  "rest": 60,
+                  "load": true,
+                  "top": 12,
+                  "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder."
+                }
+              ],
+              "min": 10
+            },
+            {
+              "label": "REV · optioneel",
+              "rev": true,
+              "optional": true,
+              "min": 0
+            }
+          ]
+        },
+        "B": {
+          "title": "Deadlift + OHP",
+          "dur": 60,
+          "groups": [
+            {
+              "label": "Opwarmen",
+              "tag": "cardio",
+              "min": 4,
+              "items": [
+                {
+                  "key": "gym_warmup",
+                  "name": "Opwarmen",
+                  "tier": "WU",
+                  "sets": 1,
+                  "reps": "240",
+                  "rest": 0,
+                  "unit": "sec",
+                  "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang."
+                }
+              ]
+            },
+            {
+              "label": "Core · 1 ronde",
+              "tag": "core",
+              "min": 4,
+              "items": [
+                {
+                  "key": "plank",
+                  "name": "Plank",
+                  "sets": 1,
+                  "reps": "45",
+                  "rest": 20,
+                  "unit": "sec",
+                  "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand."
+                },
+                {
+                  "key": "side_plank",
+                  "name": "Side plank",
+                  "sets": 1,
+                  "reps": "30",
+                  "rest": 20,
+                  "unit": "sec",
+                  "sides": true
+                },
+                {
+                  "key": "dead_bug",
+                  "name": "Dead bug",
+                  "sets": 1,
+                  "reps": "10",
+                  "rest": 0,
+                  "unit": "reps",
+                  "hint": "10 per kant, traag"
+                }
+              ]
+            },
+            {
+              "label": "T1",
+              "items": [
+                {
+                  "key": "deadlift",
+                  "name": "Deadlift met straps",
+                  "tier": "T1",
+                  "color": "var(--dl)",
+                  "sets": 3,
+                  "reps": "5–6",
+                  "rest": 180,
+                  "load": true,
+                  "main": true,
+                  "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht. Alleen omhoog als de rug de dag erna rustig is."
+                }
+              ],
+              "min": 16
+            },
+            {
+              "label": "T1",
+              "items": [
+                {
+                  "key": "ohp",
+                  "name": "Overhead press",
+                  "tier": "T1",
+                  "color": "var(--ohp)",
+                  "sets": 3,
+                  "reps": "5–7",
+                  "rest": 150,
+                  "load": true,
+                  "main": true,
+                  "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog."
+                }
+              ],
+              "min": 10
+            },
+            {
+              "label": "T2",
+              "items": [
+                {
+                  "key": "lat_pulldown",
+                  "name": "Lat pulldown",
+                  "tier": "T2",
+                  "hint": "Neutrale greep · straps · ellebogen naar heupen",
+                  "sets": 3,
+                  "reps": "10–12",
+                  "rest": 90,
+                  "load": true,
+                  "top": 12,
+                  "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder."
+                }
+              ],
+              "min": 6
+            },
+            {
+              "label": "Superset A · 2 rondes · 60–90 sec na ronde",
+              "ss": "a",
+              "items": [
+                {
+                  "key": "sl_rdl",
+                  "name": "Single-leg RDL · contralateraal",
+                  "hint": "Gewicht in de hand tegenover het standbeen · straps",
+                  "sets": 2,
+                  "reps": "8",
+                  "perSide": true,
+                  "rest": 0,
+                  "load": true,
+                  "w": 15,
+                  "top": 8,
+                  "nudge": "als je evenwicht het toelaat",
+                  "cue": "Contralateraal: dumbbell in de hand tegenover het standbeen. Trap 15 → 17,5 → 20 kg: een stap hoger zodra 2 × 8 per been lukt zonder wankelen."
+                },
+                {
+                  "key": "box_sit_stand_single",
+                  "name": "Box sit-to-stand één been",
+                  "hint": "Lagere box = vooruitgang",
+                  "sets": 2,
+                  "reps": "8",
+                  "perSide": true,
+                  "rest": 75,
+                  "load": false
+                }
+              ],
+              "min": 8
+            },
+            {
+              "label": "Superset B · 3 rondes · 60 sec na ronde",
+              "ss": "b",
+              "items": [
+                {
+                  "key": "wrist_ext_ecc",
+                  "name": "Excentrische polsextensie",
+                  "hint": "3–4 tellen laten zakken",
+                  "sets": 3,
+                  "reps": "8–12",
+                  "rest": 0,
+                  "load": true,
+                  "w": 4,
+                  "repStep": {
+                    "top": 12,
+                    "kg": 1
+                  },
+                  "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
+                },
+                {
+                  "key": "band_shoulders",
+                  "name": "Schouders met elastiek",
+                  "sets": 3,
+                  "reps": "12–15",
+                  "rest": 60,
+                  "load": false,
+                  "hint": "Pull-apart · of face pull",
+                  "cue": "Pull-apart: elastiek op schouderhoogte, armen gestrekt. Trek uit elkaar tot het elastiek je borst raakt, schouderbladen naar elkaar, 2 tellen terug. Alternatief: face pull naar het voorhoofd, duimen naar achter."
+                }
+              ],
+              "min": 10
+            },
+            {
+              "label": "REV · optioneel",
+              "rev": true,
+              "optional": true,
+              "min": 0
+            }
+          ]
+        },
+        "X": {
+          "date": "2026-11-24",
+          "dur": 45,
+          "groups": [
+            {
+              "items": [
+                {
+                  "cue": "Jumping jacks of ter plaatse lopen · heupcirkels · 10 squats · 10 glute bridges · 5 rustige push-ups.",
+                  "key": "bw_warmup",
+                  "name": "Opwarmen",
+                  "reps": "300",
+                  "rest": 0,
+                  "sets": 1,
+                  "tier": "WU",
+                  "unit": "sec"
+                }
+              ],
+              "label": "Opwarmen",
+              "min": 5,
+              "tag": "cardio"
+            },
+            {
+              "items": [
+                {
+                  "cue": "3 tellen zakken. Achterste voet met de veters op het bed, niet op je tenen: dat spaart je grote teen.",
+                  "key": "bw_bss",
+                  "load": false,
+                  "name": "Bulgarian split squat",
+                  "perSide": true,
+                  "reps": "8–10",
+                  "rest": 0,
+                  "sets": 3
+                },
+                {
+                  "cue": "Stop 1–2 reps voor falen. Te makkelijk? Voeten op het bed.",
+                  "key": "bw_pushup",
+                  "load": false,
+                  "name": "Push-ups",
+                  "reps": "12",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset A · 3 rondes · 90 sec na ronde",
+              "min": 15,
+              "ss": "a"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Traag en gecontroleerd. Een rugzak in de hand maakt het zwaarder.",
+                  "key": "bw_sl_rdl",
+                  "load": false,
+                  "name": "Single-leg RDL",
+                  "perSide": true,
+                  "reps": "8–10",
+                  "rest": 0,
+                  "sets": 3
+                },
+                {
+                  "cue": "Schouders tegen de rand van het bed. 1 tel pauze bovenaan.",
+                  "key": "bw_hip_thrust",
+                  "load": false,
+                  "name": "Hip thrust één been",
+                  "perSide": true,
+                  "reps": "10–12",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset B · 3 rondes · 90 sec na ronde",
+              "min": 12,
+              "ss": "b"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Van een stoel, op één been. Traag gaan zitten, zonder ploffen.",
+                  "key": "bw_chair_stand",
+                  "load": false,
+                  "name": "Sit-to-stand één been",
+                  "perSide": true,
+                  "reps": "5–6",
+                  "rest": 0,
+                  "sets": 2
+                },
+                {
+                  "key": "bw_plank",
+                  "load": false,
+                  "name": "Plank",
+                  "reps": "40",
+                  "rest": 0,
+                  "sets": 2,
+                  "unit": "sec"
+                },
+                {
+                  "key": "bw_side_plank",
+                  "load": false,
+                  "name": "Side plank",
+                  "reps": "30",
+                  "rest": 90,
+                  "sets": 2,
+                  "sides": true,
+                  "unit": "sec"
+                }
+              ],
+              "label": "Circuit C · 2 rondes · 90 sec na ronde",
+              "min": 8,
+              "ss": "c"
+            },
+            {
+              "label": "REV · tenen",
+              "min": 5,
+              "note": "Afsluiter voor de tenen · kies een tegel",
+              "optional": true,
+              "rev": true
+            }
+          ],
+          "label": "HOTEL",
+          "title": "Hotel workout",
+          "until": "2026-12-12"
+        },
+        "Y": {
+          "date": "2026-11-29",
+          "dur": 50,
+          "groups": [
+            {
+              "items": [
+                {
+                  "cue": "3 min licht op de bokszak · schouders met het elastiek · 10 goblet squats met de kettlebell.",
+                  "key": "hg_warmup",
+                  "name": "Opwarmen",
+                  "reps": "300",
+                  "rest": 0,
+                  "sets": 1,
+                  "tier": "WU",
+                  "unit": "sec"
+                }
+              ],
+              "label": "Opwarmen",
+              "min": 5,
+              "tag": "cardio"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Stang geschat ±45–50 kg. 3 tellen zakken. Eerst 1×8 goblet met de kettlebell als opwarming. Meer dan 12 met reserve? Tempo 4 tellen zakken.",
+                  "key": "hg_front_squat",
+                  "load": true,
+                  "name": "Front squat betonstang",
+                  "reps": "8–10",
+                  "rest": 0,
+                  "sets": 3,
+                  "w": 47.5,
+                  "why": "Je squat 90×5 → front squat ±70×5. Met ±50 kg zit je op ±70%: 8–10 reps dicht bij falen."
+                },
+                {
+                  "cue": "Gewicht = stapelnummer, geen echte kilo's. Eerst 1×10 op ±⅓ van de stapel; kies het nummer waarbij rep 10 zwaar is.",
+                  "key": "hg_chest_press",
+                  "load": true,
+                  "name": "Chest press multigym",
+                  "reps": "8–10",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset A · 3 rondes · 90 sec na ronde",
+              "min": 12,
+              "ss": "a"
+            },
+            {
+              "items": [
+                {
+                  "cue": "3 tellen zakken, 1 tel stil onderaan. Te makkelijk? Single-leg RDL 3×8 per been.",
+                  "key": "hg_rdl",
+                  "load": true,
+                  "name": "RDL betonstang",
+                  "reps": "12",
+                  "rest": 0,
+                  "sets": 3,
+                  "w": 47.5
+                },
+                {
+                  "cue": "Stapelnummer. Eerst 1×10 licht. Rep 10 is zwaar.",
+                  "key": "hg_lat_pd",
+                  "load": true,
+                  "name": "Latpulldown multigym",
+                  "reps": "8–10",
+                  "rest": 90,
+                  "sets": 3
+                }
+              ],
+              "label": "Superset B · 3 rondes · 90 sec na ronde",
+              "min": 12,
+              "ss": "b"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Achterste voet met de veters op de houten bank, niet op je tenen. Houten dumbbells (±4–8 kg?).",
+                  "key": "hg_bss",
+                  "load": true,
+                  "name": "Bulgarian split squat",
+                  "perSide": true,
+                  "reps": "8",
+                  "rest": 0,
+                  "sets": 2
+                },
+                {
+                  "cue": "Stapelnummer. 1 tel vasthouden aan je borst.",
+                  "key": "hg_row",
+                  "load": true,
+                  "name": "Seated row lage kabel",
+                  "reps": "10–12",
+                  "rest": 60,
+                  "sets": 2
+                }
+              ],
+              "label": "Superset C · 2 rondes · 60 sec na ronde",
+              "min": 8,
+              "ss": "c"
+            },
+            {
+              "items": [
+                {
+                  "cue": "45 sec stevig, 45 sec rust. Combinaties zoals bij kickboksen, voeten blijven bewegen.",
+                  "key": "hg_bag",
+                  "name": "Bokszak",
+                  "reps": "45",
+                  "rest": 45,
+                  "sets": 4,
+                  "unit": "sec"
+                }
+              ],
+              "label": "Bokszak · 4 rondes",
+              "min": 6,
+              "tag": "cardio"
+            },
+            {
+              "items": [
+                {
+                  "key": "hg_plank",
+                  "name": "Plank",
+                  "reps": "40",
+                  "rest": 30,
+                  "sets": 2,
+                  "unit": "sec"
+                },
+                {
+                  "key": "hg_carry",
+                  "load": true,
+                  "name": "Suitcase carry kettlebell",
+                  "perSide": true,
+                  "reps": "30 m",
+                  "rest": 45,
+                  "sets": 2
+                }
+              ],
+              "label": "Core · afsluiter",
+              "min": 5,
+              "tag": "core"
+            },
+            {
+              "label": "REV · tenen",
+              "min": 5,
+              "note": "Afsluiter voor de tenen · kies een tegel",
+              "optional": true,
+              "rev": true
+            }
+          ],
+          "label": "HOTEL · GYM",
+          "title": "Hotel workout met gym",
+          "until": "2026-12-12"
+        },
+        "Z2": {
+          "title": "Zone 2",
+          "dur": 55,
+          "cardio": true,
+          "groups": [
+            {
+              "label": "Zone 2",
+              "tag": "cardio",
+              "min": 55,
+              "items": [
+                {
+                  "key": "cardio_zone2",
+                  "name": "Zone 2 · fiets, roeier of lopen",
+                  "tier": "Z2",
+                  "sets": 1,
+                  "reps": "2700",
+                  "rest": 0,
+                  "unit": "sec",
+                  "hr": true,
+                  "cue": "HR 120–135, praattempo. 45–60 min: start de timer, tik Stop als je klaar bent en vul je gemiddelde hartslag in. Om de week start je met de fietstest (Domyos: 5 min niveau 4, dan 20 min niveau 8 aan 85 rpm), de andere week met de looptest."
+                }
+              ]
+            }
+          ]
+        },
+        "INT": {
+          "title": "Intervallen 4×4",
+          "dur": 40,
+          "cardio": true,
+          "groups": [
+            {
+              "label": "Opwarmen",
+              "tag": "cardio",
+              "min": 10,
+              "items": [
+                {
+                  "key": "cardio_int_warmup",
+                  "name": "Inlopen of inroeien",
+                  "tier": "WU",
+                  "sets": 1,
+                  "reps": "600",
+                  "rest": 0,
+                  "unit": "sec",
+                  "cue": "Rustig opbouwen tot ±140 bpm."
+                }
+              ]
+            },
+            {
+              "label": "Intervallen",
+              "tag": "cardio",
+              "min": 25,
+              "items": [
+                {
+                  "key": "cardio_int_4x4",
+                  "name": "4 min hard",
+                  "tier": "INT",
+                  "sets": 4,
+                  "reps": "240",
+                  "rest": 180,
+                  "unit": "sec",
+                  "hr": true,
+                  "cue": "HR ±165–170 in de laatste 2 minuten · 3 min rustig ertussen · roeier of lopen, niet de dag vóór zware squat of deadlift. Vul na elk blok je gemiddelde of piekhartslag in. Bij slecht herstel valt deze sessie als eerste weg."
+                }
+              ]
+            },
+            {
+              "label": "Uitlopen",
+              "tag": "cardio",
+              "min": 5,
+              "items": [
+                {
+                  "key": "cardio_int_cooldown",
+                  "name": "Uitlopen",
+                  "tier": "WU",
+                  "sets": 1,
+                  "reps": "300",
+                  "rest": 0,
+                  "unit": "sec"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rev": {
+        "mobilisatie": [
+          "Toe dorsiflex lunge",
+          "RDL banded mediaal",
+          "Rathleff heel raise"
+        ],
+        "voetboog": [
+          "Y balans",
+          "Twee platen",
+          "Unipodale RDL",
+          "Hip bridge op bankje"
+        ]
+      },
+      "min_bron": "Geplande minuten per stap voor het schema-kader in BitFit Log (groen = totaal ≤ gepland tot en met de huidige stap + 5 min). Gebaseerd op de tijdstippen per set van za 24 okt (core 8 · deadlift 18 · OHP 6 · pulldown 6 · superset A 5 · superset B tot einde ±20) en de begroting van 13 okt."
+    },
+    "rev_regel": "REV staat los van de gym: thuis ±3× per week op een vrije dag. Na een gymsessie mag, als hij zin heeft. Altijd te loggen als sessie REV in BitFit Log; de oefeningen komen uit GYM/programma/rev_catalog.json (Bert, 24 okt).",
+    "kalibratie_24okt": "Deadlift za 24 okt: oplopende werksets 80-90-100-110 × 5 met straps, bewust als kalibratie (Bert, 24 okt). Gewichtentabel voor deadlift nog te herzien op basis hiervan.",
+    "achtergrond_kort": [
+      "FULLBODY II (14 dec – 7 feb): verder cutten, herstart na Colombia op ±70% van de e1RM uit de 3RM-test van november. Ma A · za B · di zone 2 · wo intervallen · do/zo kickboksen. 3RM-test ma 8 en za 13 feb.",
+      "Bij slecht herstel (slechte nacht, rustpols 5 slagen hoger, felle spierpijn) valt eerst de 4×4 weg, daarna een deel van zone 2. De twee krachtsessies blijven.",
+      "Conditie volg je op de fietsindex: hartslag op de Domyos bij niveau 8 aan 85 rpm, om de week in de zone 2-sessie. VO2max per kg stijgt mee met gewichtsverlies en is een afgeleide.",
+      "Doel: gewicht verliezen met spierbehoud, richting 16 kg vet. Geslaagd als de 3RM van november er op de test opnieuw staat (squat 115 · bench 95 · deadlift 130 · OHP 70) bij een weekgemiddelde van hoogstens 85 kg.",
+      "Superset: A1, meteen A2, dan pas rust — dat is één ronde. In sessie A doe je polsextensie en cable row na elkaar.",
+      "Bijwerk: laatste set 1–3 herhalingen van falen. Alle sets bovenaan de range → een stap zwaarder, evenwicht gaat voor. Single-leg RDL contralateraal: 15 → 17,5 → 20 kg.",
+      "Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg.",
+      "Teen: plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft.",
+      "Core in de gym: één ronde vóór de liften (plank met de wreef op een bankje · side plank · dead bug). Ab wheel en extra core doe je thuis, vrijwillig, 1× per week: groep Core in REV.",
+      "Deadlift met straps. Alleen omhoog als de rug de dag erna rustig is.",
+      "Trekwerk: geen barbell row (onderarm). Cable row in A, lat pulldown in B, allebei neutrale greep.",
+      "REV staat los van de gym: thuis ±3× per week, na de gym mag als je zin hebt. Core thuis telt apart.",
+      "Voeding: tekort ±250–300 kcal per dag (±0,25 kg per week), eiwit 1,6–2,2 g per kg, extra verbruik via stappen en zone 2. Stuur op het weekgemiddelde uit minstens 3 wegingen."
+    ],
+    "cardio_test": "FULLBODY II (Bert, 20 dec 2026): fietsindex is de hoofdmaat voor conditie. Dinsdag, in de zone 2-sessie, om de week: submaximale fietstest thuis op de Domyos EB 500 (Kinomap; hartslag uit OpenCircuit). Zadel 7 gaatjes · 5 min inrijden niveau 4 · 20 min niveau 8 vast aan 85 rpm · meetwaarde = gemiddelde hartslag min 15–25. Daarna vrij in zone 2. De andere week de looptest. Bert stuurt de Kinomap-zip; Claude vult bitfit-data/zone2_test.json. (Vorig blok: maandag, protocol 2 nov.)",
+    "rm_test": {
+      "_uitleg": "3RM-test op het einde van het blok (Bert, 28 okt). Sinds 8 nov: 3 pogingen per lift, doel boven het niveau van 20 aug, geen aparte bonuspogingen meer; opwarming 2 sets + 1 lichte single, geen lege stang. Pogingen van 3 reps, 3 à 4 min rust, stoppen op snelheid. Bijwerk en core van die sessie blijven zoals ze zijn. rec3 = huidig 3RM-record, niveau = 3RM dat hoort bij de 1RM van 20 aug (OHP: 16 sep); daaruit volgen de labels per poging (= record · 🏆 record · ≙/> 20/8) op PROGRAM en in BitFit Log (Bert, 8 nov).",
+      "2026-11-09": {
+        "squat": {
+          "wu": [
+            {
+              "w": 60,
+              "reps": 5
+            },
+            {
+              "w": 80,
+              "reps": 1
+            },
+            {
+              "w": 90,
+              "reps": 1
+            }
+          ],
+          "ramp": [
+            100,
+            105,
+            110
+          ],
+          "rest": 240,
+          "basis": "95×3×3 (3/11) → 3RM ±102,5–107,5; niveau 20 aug ≙ 3RM ±102,5–109",
+          "hint": "Doel: boven 20 aug → 110 × 3. Pogingen 100 → 105 → 110, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
+          "record": "3RM 100 (5 jun) · 1RM 120 (20 aug)",
+          "extra": [],
+          "rec3": 100,
+          "niveau": [
+            102.5,
+            109
+          ],
+          "niveau_dat": "20/8"
+        },
+        "bench": {
+          "wu": [
+            {
+              "w": 60,
+              "reps": 5
+            },
+            {
+              "w": 75,
+              "reps": 2
+            },
+            {
+              "w": 82.5,
+              "reps": 1
+            }
+          ],
+          "ramp": [
+            90,
+            95,
+            97.5
+          ],
+          "rest": 210,
+          "basis": "80×5×3 (27/10), 85 · 87,5 · 90 × 3 (3/11), 95×3 (25/9); niveau 20 aug ≙ 3RM ±91–95",
+          "hint": "Doel: boven 20 aug → 97,5 × 3. Pogingen 90 → 95 → 97,5, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
+          "record": "3RM 95 (25 sep) · 1RM 100 (20 aug)",
+          "extra": [],
+          "rec3": 95,
+          "niveau": [
+            91,
+            95
+          ],
+          "niveau_dat": "20/8"
+        }
+      },
+      "2026-11-14": {
+        "deadlift": {
+          "wu": [
+            {
+              "w": 60,
+              "reps": 5
+            },
+            {
+              "w": 90,
+              "reps": 3
+            },
+            {
+              "w": 105,
+              "reps": 1
+            }
+          ],
+          "ramp": [
+            120,
+            125,
+            130
+          ],
+          "rest": 240,
+          "basis": "110×3×3 en 120×3 (7/11) → 3RM ±122,5–127,5; niveau 20 aug ≙ 3RM ±120–127,5",
+          "hint": "Doel: boven 20 aug → 130 × 3. Pogingen 120 → 125 → 130, elke stap enkel als de vorige snel ging. Straps mogen. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
+          "record": "3RM 120 (7 nov) · 1RM 140 (20 aug)",
+          "extra": [],
+          "rec3": 120,
+          "niveau": [
+            120,
+            127.5
+          ],
+          "niveau_dat": "20/8"
+        },
+        "ohp": {
+          "wu": [
+            {
+              "w": 40,
+              "reps": 5
+            },
+            {
+              "w": 50,
+              "reps": 2
+            },
+            {
+              "w": 57.5,
+              "reps": 1
+            }
+          ],
+          "ramp": [
+            62.5,
+            67.5,
+            70
+          ],
+          "rest": 180,
+          "basis": "62,5×5 (7/11) → e1RM ±73, 3RM ±65–67,5; niveau 16 sep ≙ 3RM ±63,5–65",
+          "hint": "Doel: boven 16 sep → 70 × 3. Pogingen 62,5 → 67,5 → 70, elke stap enkel als de vorige snel ging. Stop zodra de 3e rep merkbaar trager gaat: dat gewicht is je 3RM. Mislukt een rep, dan telt de laatste geslaagde poging.",
+          "record": "3RM 67,5 (22 aug) · 1RM 70 (16 sep)",
+          "extra": [],
+          "rec3": 67.5,
+          "niveau": [
+            63.5,
+            65
+          ],
+          "niveau_dat": "16/9"
+        }
+      }
+    },
+    "piek": {
+      "_uitleg": "Piekweek voor de 3RM-test (Bert, 31 okt): laatste gewone sessie per lift 3×3 op ±90 % van het 3RM-doel. Bijwerk en core blijven zoals ze zijn.",
+      "2026-11-03": {
+        "squat": {
+          "sets": 3,
+          "reps": "3",
+          "w": 92.5
+        },
+        "bench": {
+          "sets": 3,
+          "reps": "3",
+          "w": 85
+        }
+      },
+      "2026-11-07": {
+        "deadlift": {
+          "sets": 3,
+          "reps": "3",
+          "w": 107.5
+        },
+        "ohp": {
+          "sets": 3,
+          "reps": "3",
+          "w": 60
+        }
+      }
+    },
+    "blok": {
+      "naam": "FULLBODY II",
+      "start": "2026-12-14",
+      "eind": "2027-02-07",
+      "weken": 8,
+      "label": "14 dec – 7 feb",
+      "test": {
+        "A": "2027-02-08",
+        "B": "2027-02-13"
+      },
+      "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
+      "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec.",
+      "test_bron": "Bert, 20 dec 2026: 'ma 9 en za 14 feb' klopte niet (9 feb 2027 is een dinsdag, 14 feb een zondag; de dagnummers kwamen van november). Juist: ma 8 feb (A) en za 13 feb (B). Piekweek: ma 1 feb (A) en za 6 feb (B), 3 × 3. Opwarming, pogingen en piekgewichten legt Claude rond 30 jan voor op basis van de werkgewichten van dan; daarna in piek en rm_test zetten.",
+      "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026).",
+      "doel_3rm": {
+        "Squat": 115,
+        "Bench": 95,
+        "Deadlift": 130,
+        "OHP": 70,
+        "_bron": "Winconditie (Bert, 20 dec 2026): de 3RM van november evenaren. PROGRAM toont per lift 'startgewicht → 3RM-doel' omdat FULLBODY II na de start geen gepland gewicht per sessie meer heeft (de ladder beslist)."
+      }
+    },
+    "weekdagen": {
+      "A": 1,
+      "B": 6,
+      "_uitleg": "Python-weekdagnummer niet: JS getDay(), ma=1 … za=6",
+      "Z2": 2,
+      "INT": 3
+    },
+    "bijsturing": {
+      "2026-12-22": {
+        "squat": {
+          "sets": 3,
+          "reps": "5–6",
+          "w": 90,
+          "cue": "Opnieuw 90: op 14/12 lukte maar één werkset (stijve hamstring). Eerst volledig opwarmen — 60 × 5, 75 × 3, 82,5 × 1 — ook als het rack net vrij is. Haal je 3 × 6, dan volgende keer 95; minstens 5 per set: 92,5."
+        },
+        "bench": {
+          "sets": 3,
+          "reps": "5–7",
+          "w": 77.5,
+          "cue": "77,5: op 14/12 ging 80 maar tot 3 en 4 reps. Blijf op 77,5 tot je 3 × 7 haalt, dan 80."
+        }
+      },
+      "2026-12-25": {
+        "ohp": {
+          "sets": 3,
+          "reps": "5–7",
+          "w": 57.5,
+          "cue": "57,5: op 19/12 kalibreerde je met een piramide (40 × 6 · 50 × 8 · 60 × 5). Drie vlotte sets; haal je 3 × 7, dan volgende keer 60."
+        },
+        "sl_rdl": {
+          "sets": 2,
+          "reps": "8",
+          "w": 17.5,
+          "cue": "17,5 als tussenstap: op 19/12 ging 15 × 8 vlot en 20 × 6 net niet. Dumbbell in de hand tegenover het standbeen. Lukt 2 × 8 per been zonder wankelen, dan volgende keer 20."
+        }
+      },
+      "_uitleg": "Per datum en oefening een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Kan ook: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft."
+    },
+    "extra": {
+      "_uitleg": "Extra oefeningen in een sessie op één dag (adds in BitFit Log). noProg = telt niet mee voor de ladder.",
+      "2026-12-14": {
+        "A": {
+          "after": "bench",
+          "groups": [
+            {
+              "label": "Extra · licht",
+              "min": 10,
+              "items": [
+                {
+                  "key": "ohp",
+                  "name": "Overhead press",
+                  "tier": "T1",
+                  "color": "var(--ohp)",
+                  "sets": 3,
+                  "reps": "5",
+                  "rest": 150,
+                  "load": true,
+                  "main": true,
+                  "fixedW": 50,
+                  "noProg": true,
+                  "cue": "Na bench zijn schouders en triceps al vermoeid: 50 kg, stop met 2 reps in reserve. Eerst 1 set 40 × 5. Telt niet mee voor de ladder; zaterdag staat 55."
+                }
+              ]
+            },
+            {
+              "label": "Extra · licht",
+              "min": 12,
+              "items": [
+                {
+                  "key": "deadlift",
+                  "name": "Deadlift met straps · licht",
+                  "tier": "T1",
+                  "color": "var(--dl)",
+                  "sets": 3,
+                  "reps": "5",
+                  "rest": 120,
+                  "load": true,
+                  "main": true,
+                  "fixedW": 80,
+                  "noProg": true,
+                  "cue": "Techniek en opzet, geen kracht: bracen vóór elke rep, rug neutraal, elke rep snel. Telt niet mee voor de ladder; zaterdag staat 100."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
+    "cardio_sessies_bron": "Bert, 16 dec 2026: zone 2 (di) en intervallen 4×4 (wo) als eigen sessies in BitFit Log en op PROGRAM; tellen als actieve dag, niet voor de krachtladder (doel_vo2max.aanpak_vanaf_dec).",
+    "opbouw_bron": "Bert, 19 dec 2026: kracht B duurde te lang → opbouw in 3 weken (26/12, 2/1, 9/1). Vervallen op 20 dec 2026: de core is ingekort tot één ronde (nazicht, voorstel 2), B duurt nu ±60 min en A ±55 min.",
+    "herstelregel": "Bij slecht herstel (slechte nacht, rustpols 5 slagen hoger, felle spierpijn, sets die vroeger traag worden) valt eerst de 4×4 weg, daarna een deel van zone 2. De twee krachtsessies blijven. Squat op maandag komt na kickboksen: stuur op de snelheid van de sets. (Bert, 20 dec 2026 · nazicht, voorstel 9)",
+    "opwarm_bron": "Bert, 20 dec 2026 (nazicht, voorstel 10): 3–5 min algemeen opwarmen vóór de eerste stang in A en B (sleutel gym_warmup); 'Schouders met elastiek' kreeg een omschrijving.",
+    "ladder": {
+      "_uitleg": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1). stap = squat en deadlift: alle sets op het werkgewicht 'top' herhalingen → +big kg, alle sets minstens 5 → +step kg. dubbel = bench en OHP: zelfde gewicht tot alle sets 'top' herhalingen halen, dan +step kg en terug naar 5. Voor allemaal: een set onder 5 → houden, twee sessies op rij onder 5 → −2,5 kg; een set 'nipt' of minder dan 3 sets op het werkgewicht → geen stap. De trigger is het aantal herhalingen, niet de snelheid: die wordt maar af en toe gelogd. BitFit Log rekent dit uit in suggest().",
+      "squat": {
+        "type": "stap",
+        "top": 6,
+        "big": 5,
+        "step": 2.5
+      },
+      "deadlift": {
+        "type": "stap",
+        "top": 6,
+        "big": 5,
+        "step": 2.5
+      },
+      "bench": {
+        "type": "dubbel",
+        "top": 7,
+        "step": 2.5
+      },
+      "ohp": {
+        "type": "dubbel",
+        "top": 7,
+        "step": 2.5
+      }
+    },
+    "progressie_tekst": "squat en deadlift: alle sets 6 → +5 · alle sets ≥5 → +2,5 · bench en OHP: zelfde gewicht tot 3 × 7, dan +2,5 · een set onder 5 of nipt → zelfde",
+    "bijwerk_regel": "Bert, 20 dec 2026 (nazicht, voorstel 3 en 5): split squat en hip thrust 8–10 per been, cable row en lat pulldown 10–12, laatste set 1–3 herhalingen van falen. BitFit Log geeft een duwtje als alle sets bovenaan de range zaten, maar schrijft zelf geen zwaarder gewicht voor: Bert beslist, evenwicht gaat voor. Single-leg RDL contralateraal (gewicht tegenover het standbeen), trap 15 → 17,5 → 20 kg. Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8.",
+    "teen_regel": "Bert, 20 dec 2026 (nazicht, voorstel 4, aangepast): plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft: 4×4 en zone 2 houden 'roeier of lopen'.",
+    "verschuiving": {
+      "_uitleg": "Krachtsessie naar een andere dag (Bert, 21 dec): {oude datum: {sessie, naar}}. widget_stats.py toont de sessie op de nieuwe dag, met de gewichten (overrides) van de oude datum.",
+      "2026-12-21": {
+        "sessie": "A",
+        "naar": "2026-12-22"
+      },
+      "2026-12-26": {
+        "sessie": "B",
+        "naar": "2026-12-25"
+      }
+    },
+    "dagplan_per_datum": {
+      "_uitleg": "Dagplan dat voor één datum afwijkt van weekindeling (Bert, 21 dec). Widget: today en next_days.",
+      "2026-12-21": "Thuis: core + REV · loopje",
+      "2026-12-22": "Kracht A",
+      "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
+      "2026-12-25": "Kracht B",
+      "2026-12-26": "Rust"
     }
-   }
   },
-  "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
-  "cardio_sessies_bron": "Bert, 16 dec 2026: zone 2 (di) en intervallen 4×4 (wo) als eigen sessies in BitFit Log en op PROGRAM; tellen als actieve dag, niet voor de krachtladder (doel_vo2max.aanpak_vanaf_dec).",
-  "opbouw_bron": "Bert, 19 dec 2026: kracht B duurde te lang → opbouw in 3 weken (26/12, 2/1, 9/1). Vervallen op 20 dec 2026: de core is ingekort tot één ronde (nazicht, voorstel 2), B duurt nu ±60 min en A ±55 min.",
-  "herstelregel": "Bij slecht herstel (slechte nacht, rustpols 5 slagen hoger, felle spierpijn, sets die vroeger traag worden) valt eerst de 4×4 weg, daarna een deel van zone 2. De twee krachtsessies blijven. Squat op maandag komt na kickboksen: stuur op de snelheid van de sets. (Bert, 20 dec 2026 · nazicht, voorstel 9)",
-  "opwarm_bron": "Bert, 20 dec 2026 (nazicht, voorstel 10): 3–5 min algemeen opwarmen vóór de eerste stang in A en B (sleutel gym_warmup); 'Schouders met elastiek' kreeg een omschrijving.",
-  "ladder": {
-   "_uitleg": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1). stap = squat en deadlift: alle sets op het werkgewicht 'top' herhalingen → +big kg, alle sets minstens 5 → +step kg. dubbel = bench en OHP: zelfde gewicht tot alle sets 'top' herhalingen halen, dan +step kg en terug naar 5. Voor allemaal: een set onder 5 → houden, twee sessies op rij onder 5 → −2,5 kg; een set 'nipt' of minder dan 3 sets op het werkgewicht → geen stap. De trigger is het aantal herhalingen, niet de snelheid: die wordt maar af en toe gelogd. BitFit Log rekent dit uit in suggest().",
-   "squat": {
-    "type": "stap",
-    "top": 6,
-    "big": 5,
-    "step": 2.5
-   },
-   "deadlift": {
-    "type": "stap",
-    "top": 6,
-    "big": 5,
-    "step": 2.5
-   },
-   "bench": {
-    "type": "dubbel",
-    "top": 7,
-    "step": 2.5
-   },
-   "ohp": {
-    "type": "dubbel",
-    "top": 7,
-    "step": 2.5
-   }
+  "doel_bodycomp": {
+    "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
+    "vet_kg_max": 14.1,
+    "tempo_kg_per_week": -0.25,
+    "lean_kg_min": 68.8,
+    "gewicht_ondergrens": null,
+    "vet_pct": "enkel info",
+    "bron_metingen": "GYM/health/health_body.csv (iPhone-opdracht via mail), anders Jefit",
+    "gewicht_kg_doel": 83,
+    "vet_pct_bij_doel": 17.0,
+    "verwacht_bereikt": "±begin april 2027 bij −0,25 kg/week",
+    "daarna": "evalueren: onderhoud of verder richting 15% (±81 kg)",
+    "delta_vet_pct_per_maand": -0.7,
+    "kracht": "geen automatische check; Bert en Lotte evalueren de progressie zelf (26 okt 2026)",
+    "tussendoel_kg": 85,
+    "tussendoel_datum": "2027-02-08",
+    "bron_doel": "ACE body fat categories (fitness 14–17%, men); Bert koos 83 kg op 16 dec 2026"
   },
-  "progressie_tekst": "squat en deadlift: alle sets 6 → +5 · alle sets ≥5 → +2,5 · bench en OHP: zelfde gewicht tot 3 × 7, dan +2,5 · een set onder 5 of nipt → zelfde",
-  "bijwerk_regel": "Bert, 20 dec 2026 (nazicht, voorstel 3 en 5): split squat en hip thrust 8–10 per been, cable row en lat pulldown 10–12, laatste set 1–3 herhalingen van falen. BitFit Log geeft een duwtje als alle sets bovenaan de range zaten, maar schrijft zelf geen zwaarder gewicht voor: Bert beslist, evenwicht gaat voor. Single-leg RDL contralateraal (gewicht tegenover het standbeen), trap 15 → 17,5 → 20 kg. Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8.",
-  "teen_regel": "Bert, 20 dec 2026 (nazicht, voorstel 4, aangepast): plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft: 4×4 en zone 2 houden 'roeier of lopen'.",
-  "verschuiving": {
-   "_uitleg": "Krachtsessie naar een andere dag (Bert, 21 dec): {oude datum: {sessie, naar}}. widget_stats.py toont de sessie op de nieuwe dag, met de gewichten (overrides) van de oude datum.",
-   "2026-12-21": {
-    "sessie": "A",
-    "naar": "2026-12-22"
-   },
-   "2026-12-26": {
-    "sessie": "B",
-    "naar": "2026-12-25"
-   }
-  },
-  "dagplan_per_datum": {
-   "_uitleg": "Dagplan dat voor één datum afwijkt van weekindeling (Bert, 21 dec). Widget: today en next_days.",
-   "2026-12-21": "Thuis: core + REV · loopje",
-   "2026-12-22": "Kracht A",
-   "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
-   "2026-12-25": "Kracht B",
-   "2026-12-26": "Rust"
+  "doel_vo2max": {
+    "_comment": "Bert, 3 nov 2026 (bijgewerkt 12 nov). VO2max-doelen gelden voor de loop-VO2max (zone2_test.json → looptesten). Fiets-VO2max (Domyos-fietstest, 140 W echt vermogen na de ijking van 11 nov) is een aparte lijn, ±5–6 lager. Doelen 12 nov: niveau behouden door Colombia (44), daarna 46 · 47 · 48.",
+    "basis": {
+      "datum": "2026-11-16",
+      "verwacht": "43–44",
+      "referentie": "loop 26 okt: ±44 · Zepp 25 mei: 44"
+    },
+    "doelen": [
+      {
+        "datum": "2026-12-31",
+        "vo2max_min": 44,
+        "label": "behouden door Colombia"
+      },
+      {
+        "datum": "2027-02-28",
+        "vo2max": 46,
+        "label": "70e percentiel mannen 30–39 (FRIEND)"
+      },
+      {
+        "datum": "2027-04-30",
+        "vo2max": 47,
+        "label": "tussenstap"
+      },
+      {
+        "datum": "2027-06-30",
+        "vo2max": 48,
+        "label": "±75e percentiel"
+      }
+    ],
+    "nevendoelen": {
+      "fietsindex": "hartslag op Domyos niveau 8 / 85 rpm −5 bpm tegen eind feb 2027 (±127 i.p.v. 132)",
+      "rustpols": "≤ 52 (nu ±55, OpenCircuit)"
+    },
+    "aanpak_vanaf_dec": "1× zone 2 45–60 min (HR 120–135) · 1× intervallen 4×4 min HR ±165–170, 3 min rustig ertussen (roeier of lopen, niet de dag vóór zware squat/deadlift) · kickboksen blijft de derde prikkel",
+    "looptest": "wekelijks, afwisselend met de fietstest · zelfde parcours als 26 okt · Helio Strap + OpenCircuit · rustig beginnen (inlopen vrij) · daarna minstens 15–20 min aan ±140 bpm, sturen op hartslag, niet op tempo · Claude knipt het langste stabiele stuk rond 140 bpm uit de data · loopindex = tempo (min/km) in dat stuk, sneller = fitter · loop-VO2max = ACSM-loopformule + hartslagreserve (rust 55, max 185)",
+    "hoofdmaat": {
+      "maat": "fietsindex",
+      "wat": "gemiddelde hartslag min 15–25 op de Domyos, niveau 8 aan 85 rpm (≈140 W) — lager = fitter, hangt niet af van het lichaamsgewicht",
+      "basis": {
+        "datum": "2026-11-02",
+        "hartslag": 132
+      },
+      "doel": {
+        "datum": "2027-02-28",
+        "hartslag": 127
+      },
+      "ritme": "om de week in de zone 2-sessie van dinsdag, afwisselend met de looptest",
+      "bron": "Bert, 20 dec 2026 (nazicht, voorstel 8)"
+    },
+    "vo2max_afgeleide": "VO2max per kg stijgt mee met gewichtsverlies: 44 bij 88,7 kg = 3,90 L/min = 45,9 bij 85 kg = 47,0 bij 83 kg. De doelen 46 en 47 worden dus ook zonder conditiewinst gehaald; 48 vraagt ±2% echte winst. De doelen blijven staan als afgeleide."
   }
- },
- "doel_bodycomp": {
-  "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
-  "vet_kg_max": 14.1,
-  "tempo_kg_per_week": -0.25,
-  "lean_kg_min": 68.8,
-  "gewicht_ondergrens": null,
-  "vet_pct": "enkel info",
-  "bron_metingen": "GYM/health/health_body.csv (iPhone-opdracht via mail), anders Jefit",
-  "gewicht_kg_doel": 83,
-  "vet_pct_bij_doel": 17.0,
-  "verwacht_bereikt": "±begin april 2027 bij −0,25 kg/week",
-  "daarna": "evalueren: onderhoud of verder richting 15% (±81 kg)",
-  "delta_vet_pct_per_maand": -0.7,
-  "kracht": "geen automatische check; Bert en Lotte evalueren de progressie zelf (26 okt 2026)",
-  "tussendoel_kg": 85,
-  "tussendoel_datum": "2027-02-08",
-  "bron_doel": "ACE body fat categories (fitness 14–17%, men); Bert koos 83 kg op 16 dec 2026"
- },
- "doel_vo2max": {
-  "_comment": "Bert, 3 nov 2026 (bijgewerkt 12 nov). VO2max-doelen gelden voor de loop-VO2max (zone2_test.json → looptesten). Fiets-VO2max (Domyos-fietstest, 140 W echt vermogen na de ijking van 11 nov) is een aparte lijn, ±5–6 lager. Doelen 12 nov: niveau behouden door Colombia (44), daarna 46 · 47 · 48.",
-  "basis": {
-   "datum": "2026-11-16",
-   "verwacht": "43–44",
-   "referentie": "loop 26 okt: ±44 · Zepp 25 mei: 44"
-  },
-  "doelen": [
-   {
-    "datum": "2026-12-31",
-    "vo2max_min": 44,
-    "label": "behouden door Colombia"
-   },
-   {
-    "datum": "2027-02-28",
-    "vo2max": 46,
-    "label": "70e percentiel mannen 30–39 (FRIEND)"
-   },
-   {
-    "datum": "2027-04-30",
-    "vo2max": 47,
-    "label": "tussenstap"
-   },
-   {
-    "datum": "2027-06-30",
-    "vo2max": 48,
-    "label": "±75e percentiel"
-   }
-  ],
-  "nevendoelen": {
-   "fietsindex": "hartslag op Domyos niveau 8 / 85 rpm −5 bpm tegen eind feb 2027 (±127 i.p.v. 132)",
-   "rustpols": "≤ 52 (nu ±55, OpenCircuit)"
-  },
-  "aanpak_vanaf_dec": "1× zone 2 45–60 min (HR 120–135) · 1× intervallen 4×4 min HR ±165–170, 3 min rustig ertussen (roeier of lopen, niet de dag vóór zware squat/deadlift) · kickboksen blijft de derde prikkel",
-  "looptest": "wekelijks, afwisselend met de fietstest · zelfde parcours als 26 okt · Helio Strap + OpenCircuit · rustig beginnen (inlopen vrij) · daarna minstens 15–20 min aan ±140 bpm, sturen op hartslag, niet op tempo · Claude knipt het langste stabiele stuk rond 140 bpm uit de data · loopindex = tempo (min/km) in dat stuk, sneller = fitter · loop-VO2max = ACSM-loopformule + hartslagreserve (rust 55, max 185)",
-  "hoofdmaat": {
-   "maat": "fietsindex",
-   "wat": "gemiddelde hartslag min 15–25 op de Domyos, niveau 8 aan 85 rpm (≈140 W) — lager = fitter, hangt niet af van het lichaamsgewicht",
-   "basis": {
-    "datum": "2026-11-02",
-    "hartslag": 132
-   },
-   "doel": {
-    "datum": "2027-02-28",
-    "hartslag": 127
-   },
-   "ritme": "om de week in de zone 2-sessie van dinsdag, afwisselend met de looptest",
-   "bron": "Bert, 20 dec 2026 (nazicht, voorstel 8)"
-  },
-  "vo2max_afgeleide": "VO2max per kg stijgt mee met gewichtsverlies: 44 bij 88,7 kg = 3,90 L/min = 45,9 bij 85 kg = 47,0 bij 83 kg. De doelen 46 en 47 worden dus ook zonder conditiewinst gehaald; 48 vraagt ±2% echte winst. De doelen blijven staan als afgeleide."
- }
 }
