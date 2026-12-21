@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:29:59",
+  "updated": "2026-12-21T08:09:13",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,8 +168,8 @@
     }
   },
   "widget": {
-    "generated": "2026-12-20T14:30:00",
-    "date": "2026-12-20",
+    "generated": "2026-12-21T08:09:13",
+    "date": "2026-12-21",
     "weight": {
       "last": 85.3,
       "last_date": "2026-12-20",
@@ -236,7 +236,7 @@
           "kg": 85.3
         }
       ],
-      "stale_days": 0
+      "stale_days": 1
     },
     "goal": {
       "end_kg": 83,
@@ -250,13 +250,13 @@
       "start": "2026-12-14",
       "end": "2027-02-07",
       "weeks": 8,
-      "week": 1,
+      "week": 2,
       "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
       "test": {
         "A": "2027-02-08",
         "B": "2027-02-13"
       },
-      "days_to_test": 50
+      "days_to_test": 49
     },
     "schedule": {
       "MA": "Kracht A",
@@ -268,16 +268,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2026-12-20",
-      "day": "ZO",
-      "plan": "Kickboksen"
+      "date": "2026-12-21",
+      "day": "MA",
+      "plan": "Kracht A"
     },
     "next_days": [
-      {
-        "date": "2026-12-21",
-        "day": "MA",
-        "plan": "Kracht A"
-      },
       {
         "date": "2026-12-22",
         "day": "DI",
@@ -302,6 +297,11 @@
         "date": "2026-12-26",
         "day": "ZA",
         "plan": "Kracht B"
+      },
+      {
+        "date": "2026-12-27",
+        "day": "ZO",
+        "plan": "Kickboksen"
       }
     ],
     "next_strength": {
@@ -309,7 +309,7 @@
       "day": "MA",
       "session": "A",
       "title": "Squat + bench",
-      "today": false,
+      "today": true,
       "lifts": [
         {
           "key": "squat",
@@ -335,28 +335,27 @@
       {
         "lift": "SQ",
         "last_date": "2026-12-14",
-        "days": 6
+        "days": 7
       },
       {
         "lift": "DL",
         "last_date": "2026-12-19",
-        "days": 1
+        "days": 2
       },
       {
         "lift": "BP",
         "last_date": "2026-12-14",
-        "days": 6
+        "days": 7
       },
       {
         "lift": "OHP",
         "last_date": "2026-12-19",
-        "days": 1
+        "days": 2
       }
     ],
     "activity": {
       "days_10d": [
         false,
-        false,
         true,
         true,
         false,
@@ -364,6 +363,7 @@
         true,
         false,
         true,
+        false,
         false
       ],
       "active_10d": 4,
