@@ -1,6 +1,13 @@
 {
  "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
- "laatste_update": "2026-12-20",
+ "laatste_update": "2026-12-21",
+ "negeer_metingen": [
+  {
+   "datum": "2026-12-12",
+   "reden": "Uitschieter (Bert, 21 dec 2026)"
+  }
+ ],
+ "negeer_metingen_bron": "Bert, 21 dec 2026: wegingen op deze datums tellen niet mee in het 3-daags gemiddelde, de delta, de sparkline, het plan en de lichaamssamenstelling (widget_stats.py, bitfit-blocks.js). De meting zelf blijft in archief.csv en op BitStats staan.",
  "blokken": {
   "TAPER": {
    "start": "2026-07-20",

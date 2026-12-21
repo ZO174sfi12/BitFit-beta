@@ -168,17 +168,21 @@
     }
   },
   "widget": {
-    "generated": "2026-12-21T08:09:13",
+    "generated": "2026-12-21T09:22:40",
     "date": "2026-12-21",
     "weight": {
       "last": 85.3,
       "last_date": "2026-12-20",
       "avg3": 85.83,
       "avg7": 86.17,
-      "delta_7d": -2.7,
+      "delta_7d": null,
       "fat_pct": 20.2,
       "fat_date": "2026-12-20",
       "spark": [
+        {
+          "date": "2026-10-27",
+          "kg": 88.5
+        },
         {
           "date": "2026-10-28",
           "kg": 88.5
@@ -208,10 +212,6 @@
           "kg": 89.0
         },
         {
-          "date": "2026-12-12",
-          "kg": 88.2
-        },
-        {
           "date": "2026-12-14",
           "kg": 86.9
         },
@@ -236,7 +236,13 @@
           "kg": 85.3
         }
       ],
-      "stale_days": 1
+      "stale_days": 1,
+      "ignored": [
+        "2026-12-12"
+      ],
+      "plan_kg": 86.31,
+      "plan_start_kg": 86.5,
+      "vs_plan_kg": -0.48
     },
     "goal": {
       "end_kg": 83,
@@ -368,6 +374,100 @@
       ],
       "active_10d": 4,
       "streak": 0
+    },
+    "strength": {
+      "haalbaar": 2,
+      "totaal": 4,
+      "tekst": "kracht 2/4 haalbaar",
+      "lifts": [
+        {
+          "lift": "Squat",
+          "date": "2026-12-14",
+          "set": "90 × 5",
+          "e1rm": 105.0,
+          "ref": 126,
+          "pct": 83,
+          "nodig_per_week": 3.0,
+          "test": "2027-02-08",
+          "status": "haalbaar"
+        },
+        {
+          "lift": "Deadlift",
+          "date": "2026-12-19",
+          "set": "100 × 5",
+          "e1rm": 116.7,
+          "ref": 145,
+          "pct": 80,
+          "nodig_per_week": 3.67,
+          "test": "2027-02-13",
+          "status": "krap"
+        },
+        {
+          "lift": "Bench",
+          "date": "2026-12-14",
+          "set": "80 × 4",
+          "e1rm": 90.7,
+          "ref": 104,
+          "pct": 87,
+          "nodig_per_week": 1.9,
+          "test": "2027-02-08",
+          "status": "krap"
+        },
+        {
+          "lift": "OHP",
+          "date": "2026-12-19",
+          "set": "60 × 5",
+          "e1rm": 70.0,
+          "ref": 77,
+          "pct": 91,
+          "nodig_per_week": 0.91,
+          "test": "2027-02-13",
+          "status": "haalbaar"
+        }
+      ]
+    },
+    "week": {
+      "nr": 2,
+      "gedaan": 0,
+      "gepland": 6,
+      "niet_gelogd": [],
+      "vorige": {
+        "nr": 1,
+        "gedaan": 3,
+        "gepland": 6,
+        "niet_gelogd": [
+          {
+            "date": "2026-12-15",
+            "day": "DI",
+            "plan": "Zone 2 · 45–60′ · HR 120–135"
+          },
+          {
+            "date": "2026-12-16",
+            "day": "WO",
+            "plan": "Intervallen 4×4 min · HR ±165–170"
+          },
+          {
+            "date": "2026-12-20",
+            "day": "ZO",
+            "plan": "Kickboksen"
+          }
+        ]
+      },
+      "niet_gelogd_gisteren": {
+        "date": "2026-12-20",
+        "day": "ZO",
+        "plan": "Kickboksen"
+      }
+    },
+    "vs_plan": -0.48,
+    "liften_haalbaar": 2,
+    "liften_totaal": 4,
+    "week_gedaan": 0,
+    "week_gepland": 6,
+    "niet_gelogd_gisteren": {
+      "date": "2026-12-20",
+      "day": "ZO",
+      "plan": "Kickboksen"
     }
   }
 }
