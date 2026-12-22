@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:07:25",
+  "updated": "2026-12-22T08:23:32",
   "weight": 85.3,
   "weight_date": "2026-12-20",
   "training_days_total": 200,
@@ -168,8 +168,8 @@
     }
   },
   "widget": {
-    "generated": "2026-12-21T15:07:26",
-    "date": "2026-12-21",
+    "generated": "2026-12-22T08:23:32",
+    "date": "2026-12-22",
     "weight": {
       "last": 85.3,
       "last_date": "2026-12-20",
@@ -236,13 +236,13 @@
           "kg": 85.3
         }
       ],
-      "stale_days": 1,
+      "stale_days": 2,
       "ignored": [
         "2026-12-12"
       ],
-      "plan_kg": 86.31,
+      "plan_kg": 86.29,
       "plan_start_kg": 86.5,
-      "vs_plan_kg": -0.48
+      "vs_plan_kg": -0.46
     },
     "goal": {
       "end_kg": 83,
@@ -262,7 +262,7 @@
         "A": "2027-02-08",
         "B": "2027-02-13"
       },
-      "days_to_test": 49
+      "days_to_test": 48
     },
     "schedule": {
       "MA": "Kracht A",
@@ -274,16 +274,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2026-12-21",
-      "day": "MA",
-      "plan": "Thuis: core + REV · loopje"
+      "date": "2026-12-22",
+      "day": "DI",
+      "plan": "Kracht A"
     },
     "next_days": [
-      {
-        "date": "2026-12-22",
-        "day": "DI",
-        "plan": "Kracht A"
-      },
       {
         "date": "2026-12-23",
         "day": "WO",
@@ -308,6 +303,11 @@
         "date": "2026-12-27",
         "day": "ZO",
         "plan": "Kickboksen"
+      },
+      {
+        "date": "2026-12-28",
+        "day": "MA",
+        "plan": "Kracht A"
       }
     ],
     "next_strength": {
@@ -315,7 +315,7 @@
       "day": "DI",
       "session": "A",
       "title": "Squat + bench",
-      "today": false,
+      "today": true,
       "lifts": [
         {
           "key": "squat",
@@ -342,27 +342,26 @@
       {
         "lift": "SQ",
         "last_date": "2026-12-14",
-        "days": 7
+        "days": 8
       },
       {
         "lift": "DL",
         "last_date": "2026-12-19",
-        "days": 2
+        "days": 3
       },
       {
         "lift": "BP",
         "last_date": "2026-12-14",
-        "days": 7
+        "days": 8
       },
       {
         "lift": "OHP",
         "last_date": "2026-12-19",
-        "days": 2
+        "days": 3
       }
     ],
     "activity": {
       "days_10d": [
-        false,
         true,
         true,
         false,
@@ -371,10 +370,11 @@
         false,
         true,
         false,
-        true
+        true,
+        false
       ],
       "active_10d": 5,
-      "streak": 1
+      "streak": 0
     },
     "strength": {
       "haalbaar": 2,
@@ -388,7 +388,7 @@
           "e1rm": 105.0,
           "ref": 126,
           "pct": 83,
-          "nodig_per_week": 3.0,
+          "nodig_per_week": 3.06,
           "test": "2027-02-08",
           "status": "haalbaar"
         },
@@ -399,7 +399,7 @@
           "e1rm": 116.7,
           "ref": 145,
           "pct": 80,
-          "nodig_per_week": 3.67,
+          "nodig_per_week": 3.74,
           "test": "2027-02-13",
           "status": "krap"
         },
@@ -410,7 +410,7 @@
           "e1rm": 90.7,
           "ref": 104,
           "pct": 87,
-          "nodig_per_week": 1.9,
+          "nodig_per_week": 1.94,
           "test": "2027-02-08",
           "status": "krap"
         },
@@ -421,7 +421,7 @@
           "e1rm": 70.0,
           "ref": 77,
           "pct": 91,
-          "nodig_per_week": 0.91,
+          "nodig_per_week": 0.92,
           "test": "2027-02-13",
           "status": "haalbaar"
         }
@@ -431,7 +431,13 @@
       "nr": 2,
       "gedaan": 0,
       "gepland": 6,
-      "niet_gelogd": [],
+      "niet_gelogd": [
+        {
+          "date": "2026-12-21",
+          "day": "MA",
+          "plan": "Kracht A"
+        }
+      ],
       "vorige": {
         "nr": 1,
         "gedaan": 3,
@@ -455,20 +461,20 @@
         ]
       },
       "niet_gelogd_gisteren": {
-        "date": "2026-12-20",
-        "day": "ZO",
-        "plan": "Kickboksen"
+        "date": "2026-12-21",
+        "day": "MA",
+        "plan": "Kracht A"
       }
     },
-    "vs_plan": -0.48,
+    "vs_plan": -0.46,
     "liften_haalbaar": 2,
     "liften_totaal": 4,
     "week_gedaan": 0,
     "week_gepland": 6,
     "niet_gelogd_gisteren": {
-      "date": "2026-12-20",
-      "day": "ZO",
-      "plan": "Kickboksen"
+      "date": "2026-12-21",
+      "day": "MA",
+      "plan": "Kracht A"
     }
   }
 }
