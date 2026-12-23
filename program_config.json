@@ -1,6 +1,6 @@
 {
   "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
-  "laatste_update": "2026-12-21",
+  "laatste_update": "2026-12-23",
   "negeer_metingen": [
     {
       "datum": "2026-12-12",
@@ -914,7 +914,8 @@
                   "rest": 150,
                   "load": true,
                   "main": true,
-                  "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht."
+                  "cue": "Hele voet, hiel zwaar · adem, zet, zak · zak tussen je heupen · duw je rug in de stang. Kies er één per set. 3 × 6 → +5 kg · minstens 5 per set → +2,5 kg · onder 5, nipt, ondieper of niet volledig recht → zelfde gewicht.",
+                  "why": "Video van 22/12: de halter schoof onderaan 6 tot 9 cm naar voren, je zat net boven parallel en je stond bovenaan minder dan een halve seconde stil. Je romp en hielen bleven goed staan."
                 }
               ],
               "min": 15
@@ -1802,6 +1803,35 @@
           "cue": "17,5 als tussenstap: op 19/12 ging 15 × 8 vlot en 20 × 6 net niet. Dumbbell in de hand tegenover het standbeen. Lukt 2 × 8 per been zonder wankelen, dan volgende keer 20."
         }
       },
+      "2026-12-28": {
+        "squat": {
+          "sets": 3,
+          "reps": "5",
+          "w": 90,
+          "cue": "Bewust nog eens 90, met strengere uitvoering. Hele voet, hiel zwaar: halter boven je middenvoet. Bovenaan: adem, zet, zak. Opwarmset 60: 3 tellen omlaag, 2 tellen pauze."
+        }
+      },
+      "2027-01-04": {
+        "squat": {
+          "sets": 3,
+          "reps": "5",
+          "cue": "Adem, zet, zak: sta elke rep eerst volledig recht en pak lucht. Hiel zwaar. Opwarmset 60: 3 tellen omlaag, 2 tellen pauze. Film één set van achteren."
+        }
+      },
+      "2027-01-11": {
+        "squat": {
+          "sets": 3,
+          "reps": "5",
+          "cue": "Diepte: zak tussen je heupen tot je heupplooi gelijk is met de bovenkant van je knie. Hiel zwaar. Beide opwarmsets met 2 tellen pauze onderaan."
+        }
+      },
+      "2027-01-18": {
+        "squat": {
+          "sets": 3,
+          "reps": "5",
+          "cue": "Alles samen: hiel zwaar, adem-zet-zak, rug in de stang. Film van opzij op heuphoogte, 3 à 4 m ver. Doel: rep 5 even diep en even recht als rep 1."
+        }
+      },
       "_uitleg": "Per datum en oefening een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Kan ook: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft."
     },
     "extra": {
@@ -1905,7 +1935,8 @@
       "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
       "2026-12-25": "Kracht B",
       "2026-12-26": "Rust"
-    }
+    },
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder."
   },
   "doel_bodycomp": {
     "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
