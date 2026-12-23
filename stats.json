@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T07:49:12",
-  "weight": 85.3,
-  "weight_date": "2026-12-20",
+  "updated": "2026-12-23T08:35:18",
+  "weight": 86.7,
+  "weight_date": "2026-12-23",
   "training_days_total": 201,
   "last_training_day": "2026-12-22",
   "lifts": {
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-23T08:34:51",
+    "generated": "2026-12-23T08:35:23",
     "date": "2026-12-23",
     "weight": {
       "last": 86.7,
