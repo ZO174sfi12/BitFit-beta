@@ -168,21 +168,17 @@
     }
   },
   "widget": {
-    "generated": "2026-12-23T07:50:09",
+    "generated": "2026-12-23T08:34:51",
     "date": "2026-12-23",
     "weight": {
-      "last": 85.3,
-      "last_date": "2026-12-20",
-      "avg3": 85.83,
-      "avg7": 86.17,
-      "delta_7d": null,
-      "fat_pct": 20.2,
-      "fat_date": "2026-12-20",
+      "last": 86.7,
+      "last_date": "2026-12-23",
+      "avg3": 86.13,
+      "avg7": 86.05,
+      "delta_7d": -0.37,
+      "fat_pct": 21.0,
+      "fat_date": "2026-12-23",
       "spark": [
-        {
-          "date": "2026-10-27",
-          "kg": 88.5
-        },
         {
           "date": "2026-10-28",
           "kg": 88.5
@@ -234,22 +230,26 @@
         {
           "date": "2026-12-20",
           "kg": 85.3
+        },
+        {
+          "date": "2026-12-23",
+          "kg": 86.7
         }
       ],
-      "stale_days": 3,
+      "stale_days": 0,
       "ignored": [
         "2026-12-12"
       ],
       "plan_kg": 86.26,
       "plan_start_kg": 86.5,
-      "vs_plan_kg": -0.43
+      "vs_plan_kg": -0.13
     },
     "goal": {
       "end_kg": 83,
       "end_fat_pct": 17.0,
       "test_kg": 85,
       "test_date": "2027-02-08",
-      "to_go_kg": 2.8
+      "to_go_kg": 3.1
     },
     "block": {
       "name": "FULLBODY II",
@@ -471,7 +471,7 @@
         "plan": "Zone 2 · 45–60′ · HR 120–135"
       }
     },
-    "vs_plan": -0.43,
+    "vs_plan": -0.13,
     "liften_haalbaar": 3,
     "liften_totaal": 4,
     "week_gedaan": 0,

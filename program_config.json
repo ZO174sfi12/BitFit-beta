@@ -1809,6 +1809,12 @@
           "reps": "5",
           "w": 90,
           "cue": "Bewust nog eens 90, met strengere uitvoering. Hele voet, hiel zwaar: halter boven je middenvoet. Bovenaan: adem, zet, zak. Opwarmset 60: 3 tellen omlaag, 2 tellen pauze."
+        },
+        "bench": {
+          "sets": 3,
+          "reps": "5–7",
+          "w": 80,
+          "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5."
         }
       },
       "2027-01-04": {
@@ -1936,7 +1942,7 @@
       "2026-12-25": "Kracht B",
       "2026-12-26": "Rust"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder."
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende."
   },
   "doel_bodycomp": {
     "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
