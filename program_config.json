@@ -1503,7 +1503,7 @@
               "items": [
                 {
                   "key": "cardio_zone2",
-                  "name": "Zone 2 · fiets, roeier of lopen",
+                  "name": "Zone 2 · fiets, roeimachine of lopen",
                   "tier": "Z2",
                   "sets": 1,
                   "reps": "2700",
@@ -1552,7 +1552,7 @@
                   "rest": 180,
                   "unit": "sec",
                   "hr": true,
-                  "cue": "HR ±165–170 in de laatste 2 minuten · 3 min rustig ertussen · roeier of lopen, niet de dag vóór zware squat of deadlift. Vul na elk blok je gemiddelde of piekhartslag in. Bij slecht herstel valt deze sessie als eerste weg."
+                  "cue": "HR ±165–170 in de laatste 2 minuten · 3 min rustig ertussen · roeimachine of lopen, niet de dag vóór zware squat of deadlift. Vul na elk blok je gemiddelde of piekhartslag in. Bij slecht herstel valt deze sessie als eerste weg."
                 }
               ]
             },
@@ -2058,7 +2058,7 @@
     },
     "progressie_tekst": "squat en deadlift: alle sets 6 → +5 · alle sets ≥5 → +2,5 · bench en OHP: zelfde gewicht tot 3 × 7, dan +2,5 · een set onder 5 of nipt → zelfde",
     "bijwerk_regel": "Bert, 20 dec 2026 (nazicht, voorstel 3 en 5): split squat en hip thrust 8–10 per been, cable row en lat pulldown 10–12, laatste set 1–3 herhalingen van falen. BitFit Log geeft een duwtje als alle sets bovenaan de range zaten, maar schrijft zelf geen zwaarder gewicht voor: Bert beslist, evenwicht gaat voor. Single-leg RDL contralateraal (gewicht tegenover het standbeen), trap 15 → 17,5 → 20 kg. Polsextensie: elke sessie één herhaling meer tot 3 × 12, dan 5 kg en terug naar 3 × 8.",
-    "teen_regel": "Bert, 20 dec 2026 (nazicht, voorstel 4, aangepast): plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft: 4×4 en zone 2 houden 'roeier of lopen'.",
+    "teen_regel": "Bert, 20 dec 2026 (nazicht, voorstel 4, aangepast): plank met de wreef op een bankje, step-ups in plaats van lunges. Lopen blijft: 4×4 en zone 2 houden 'roeimachine of lopen'.",
     "verschuiving": {
       "_uitleg": "Krachtsessie naar een andere dag (Bert, 21 dec): {oude datum: {sessie, naar}}. widget_stats.py toont de sessie op de nieuwe dag, met de gewichten (overrides) van de oude datum.",
       "2026-12-21": {
@@ -2127,7 +2127,7 @@
       "fietsindex": "hartslag op Domyos niveau 8 / 85 rpm −5 bpm tegen eind feb 2027 (±127 i.p.v. 132)",
       "rustpols": "≤ 52 (nu ±55, OpenCircuit)"
     },
-    "aanpak_vanaf_dec": "1× zone 2 45–60 min (HR 120–135) · 1× intervallen 4×4 min HR ±165–170, 3 min rustig ertussen (roeier of lopen, niet de dag vóór zware squat/deadlift) · kickboksen blijft de derde prikkel",
+    "aanpak_vanaf_dec": "1× zone 2 45–60 min (HR 120–135) · 1× intervallen 4×4 min HR ±165–170, 3 min rustig ertussen (roeimachine of lopen, niet de dag vóór zware squat/deadlift) · kickboksen blijft de derde prikkel",
     "looptest": "wekelijks, afwisselend met de fietstest · zelfde parcours als 26 okt · Helio Strap + OpenCircuit · rustig beginnen (inlopen vrij) · daarna minstens 15–20 min aan ±140 bpm, sturen op hartslag, niet op tempo · Claude knipt het langste stabiele stuk rond 140 bpm uit de data · loopindex = tempo (min/km) in dat stuk, sneller = fitter · loop-VO2max = ACSM-loopformule + hartslagreserve (rust 55, max 185)",
     "hoofdmaat": {
       "maat": "fietsindex",
