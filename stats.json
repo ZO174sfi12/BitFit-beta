@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T08:35:18",
+  "updated": "2026-12-26T14:35:30",
   "weight": 86.7,
   "weight_date": "2026-12-23",
-  "training_days_total": 201,
-  "last_training_day": "2026-12-22",
+  "training_days_total": 202,
+  "last_training_day": "2026-12-26",
   "lifts": {
     "Squat": {
       "last_date": "2026-12-22",
@@ -13,9 +13,9 @@
       "pr_weight": 120.0
     },
     "Deadlift": {
-      "last_date": "2026-12-19",
-      "last_weight": 100.0,
-      "last_volume": 2040.0,
+      "last_date": "2026-12-26",
+      "last_weight": 60.0,
+      "last_volume": 180.0,
       "pr": false,
       "pr_weight": 140.0
     },
@@ -41,9 +41,9 @@
       "pr_weight": 70.0
     },
     "Lat PD": {
-      "last_date": "2026-12-19",
+      "last_date": "2026-12-26",
       "last_weight": 40.0,
-      "last_volume": 1280.0,
+      "last_volume": 1200.0,
       "pr": false,
       "pr_weight": 70.0
     },
@@ -168,8 +168,8 @@
     }
   },
   "widget": {
-    "generated": "2026-12-23T08:35:23",
-    "date": "2026-12-23",
+    "generated": "2026-12-26T14:35:39",
+    "date": "2026-12-26",
     "weight": {
       "last": 86.7,
       "last_date": "2026-12-23",
@@ -236,13 +236,13 @@
           "kg": 86.7
         }
       ],
-      "stale_days": 0,
+      "stale_days": 3,
       "ignored": [
         "2026-12-12"
       ],
-      "plan_kg": 86.26,
+      "plan_kg": 86.18,
       "plan_start_kg": 86.5,
-      "vs_plan_kg": -0.13
+      "vs_plan_kg": -0.05
     },
     "goal": {
       "end_kg": 83,
@@ -262,7 +262,7 @@
         "A": "2027-02-08",
         "B": "2027-02-13"
       },
-      "days_to_test": 47
+      "days_to_test": 44
     },
     "schedule": {
       "MA": "Kracht A",
@@ -274,26 +274,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2026-12-23",
-      "day": "WO",
-      "plan": "Zone 2 · ±45′ · HR ≤135 · fietstest"
+      "date": "2026-12-26",
+      "day": "ZA",
+      "plan": "Kracht B"
     },
     "next_days": [
-      {
-        "date": "2026-12-24",
-        "day": "DO",
-        "plan": "Kickboksen"
-      },
-      {
-        "date": "2026-12-25",
-        "day": "VR",
-        "plan": "Kracht B"
-      },
-      {
-        "date": "2026-12-26",
-        "day": "ZA",
-        "plan": "Rust"
-      },
       {
         "date": "2026-12-27",
         "day": "ZO",
@@ -308,20 +293,35 @@
         "date": "2026-12-29",
         "day": "DI",
         "plan": "Zone 2 · 45–60′ · HR 120–135"
+      },
+      {
+        "date": "2026-12-30",
+        "day": "WO",
+        "plan": "Intervallen 4×4 min · HR ±165–170"
+      },
+      {
+        "date": "2026-12-31",
+        "day": "DO",
+        "plan": "Kickboksen"
+      },
+      {
+        "date": "2027-01-01",
+        "day": "VR",
+        "plan": "Rust"
       }
     ],
     "next_strength": {
-      "date": "2026-12-25",
-      "day": "VR",
+      "date": "2026-12-26",
+      "day": "ZA",
       "session": "B",
       "title": "Deadlift + OHP",
-      "today": false,
+      "today": true,
       "lifts": [
         {
           "key": "deadlift",
           "name": "Deadlift met straps",
           "tier": "T1",
-          "sets": 3,
+          "sets": 0,
           "reps": "5–6",
           "kg": 100,
           "cue": null
@@ -330,51 +330,50 @@
           "key": "ohp",
           "name": "Overhead press",
           "tier": "T1",
-          "sets": 3,
+          "sets": 0,
           "reps": "5–7",
-          "kg": 57.5,
-          "cue": "57,5: op 19/12 kalibreerde je met een piramide (40 × 6 · 50 × 8 · 60 × 5). Drie vlotte sets; haal je 3 × 7, dan volgende keer 60."
+          "kg": 55,
+          "cue": null
         }
-      ],
-      "verschoven_van": "2026-12-26"
+      ]
     },
     "rest_days": [
       {
         "lift": "SQ",
         "last_date": "2026-12-22",
-        "days": 1
+        "days": 4
       },
       {
         "lift": "DL",
-        "last_date": "2026-12-19",
-        "days": 4
+        "last_date": "2026-12-26",
+        "days": 0
       },
       {
         "lift": "BP",
         "last_date": "2026-12-22",
-        "days": 1
+        "days": 4
       },
       {
         "lift": "OHP",
         "last_date": "2026-12-19",
-        "days": 4
+        "days": 7
       }
     ],
     "activity": {
       "days_10d": [
         true,
         false,
-        false,
         true,
         false,
         true,
+        true,
         false,
-        true,
-        true,
-        false
+        false,
+        false,
+        true
       ],
       "active_10d": 5,
-      "streak": 0
+      "streak": 1
     },
     "strength": {
       "haalbaar": 3,
@@ -388,18 +387,18 @@
           "e1rm": 105.0,
           "ref": 126,
           "pct": 83,
-          "nodig_per_week": 3.13,
+          "nodig_per_week": 3.34,
           "test": "2027-02-08",
           "status": "haalbaar"
         },
         {
           "lift": "Deadlift",
-          "date": "2026-12-19",
-          "set": "100 × 5",
-          "e1rm": 116.7,
+          "date": "2026-12-26",
+          "set": "60 × 3",
+          "e1rm": 66.0,
           "ref": 145,
-          "pct": 80,
-          "nodig_per_week": 3.81,
+          "pct": 46,
+          "nodig_per_week": 11.29,
           "test": "2027-02-13",
           "status": "krap"
         },
@@ -410,7 +409,7 @@
           "e1rm": 99.0,
           "ref": 104,
           "pct": 95,
-          "nodig_per_week": 0.74,
+          "nodig_per_week": 0.8,
           "test": "2027-02-08",
           "status": "haalbaar"
         },
@@ -421,7 +420,7 @@
           "e1rm": 70.0,
           "ref": 77,
           "pct": 91,
-          "nodig_per_week": 0.94,
+          "nodig_per_week": 1.0,
           "test": "2027-02-13",
           "status": "haalbaar"
         }
@@ -429,7 +428,7 @@
     },
     "week": {
       "nr": 2,
-      "gedaan": 0,
+      "gedaan": 1,
       "gepland": 6,
       "niet_gelogd": [
         {
@@ -441,6 +440,16 @@
           "date": "2026-12-22",
           "day": "DI",
           "plan": "Zone 2 · 45–60′ · HR 120–135"
+        },
+        {
+          "date": "2026-12-23",
+          "day": "WO",
+          "plan": "Intervallen 4×4 min · HR ±165–170"
+        },
+        {
+          "date": "2026-12-24",
+          "day": "DO",
+          "plan": "Kickboksen"
         }
       ],
       "vorige": {
@@ -465,21 +474,13 @@
           }
         ]
       },
-      "niet_gelogd_gisteren": {
-        "date": "2026-12-22",
-        "day": "DI",
-        "plan": "Zone 2 · 45–60′ · HR 120–135"
-      }
+      "niet_gelogd_gisteren": null
     },
-    "vs_plan": -0.13,
+    "vs_plan": -0.05,
     "liften_haalbaar": 3,
     "liften_totaal": 4,
-    "week_gedaan": 0,
+    "week_gedaan": 1,
     "week_gepland": 6,
-    "niet_gelogd_gisteren": {
-      "date": "2026-12-22",
-      "day": "DI",
-      "plan": "Zone 2 · 45–60′ · HR 120–135"
-    }
+    "niet_gelogd_gisteren": null
   }
 }

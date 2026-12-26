@@ -639,7 +639,7 @@
     },
     "sessieduur": {
       "A": 55,
-      "B": 60
+      "B": 65
     },
     "sessieduur_regel": "60–75 min totaal, van opwarming tot REV",
     "volgorde": "Opwarmen → core 1 ronde → T1 (2 hoofdliften × 3 sets) → [B: lat pulldown] → T2 superset unipodaal (2 rondes) → T3 (A: na elkaar · B: superset, 3 rondes) → REV optioneel",
@@ -687,7 +687,10 @@
       ],
       "T3_superset": [
         "Excentrische polsextensie 3 × 8–12 · 4 kg · 3–4 tellen zakken",
-        "Schouders met elastiek 12–15"
+        "Cable face pull 3 × 12–15 · start 10 kg (of elastiek)"
+      ],
+      "T3": [
+        "Leg curl zittend 2 × 10–12 · 35 kg · hiel 4, knie 2, rug 6"
       ]
     },
     "rust": {
@@ -1013,184 +1016,206 @@
           ]
         },
         "B": {
-          "title": "Deadlift + OHP",
-          "dur": 60,
+          "dur": 65,
           "groups": [
             {
-              "label": "Opwarmen",
-              "tag": "cardio",
-              "min": 4,
               "items": [
                 {
+                  "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang.",
                   "key": "gym_warmup",
                   "name": "Opwarmen",
-                  "tier": "WU",
-                  "sets": 1,
                   "reps": "240",
                   "rest": 0,
-                  "unit": "sec",
-                  "cue": "3–5 min roeien of fietsen tot je warm bent. Daarna pas core en de eerste stang."
+                  "sets": 1,
+                  "tier": "WU",
+                  "unit": "sec"
                 }
-              ]
+              ],
+              "label": "Opwarmen",
+              "min": 4,
+              "tag": "cardio"
             },
             {
-              "label": "Core · 1 ronde",
-              "tag": "core",
-              "min": 4,
               "items": [
                 {
+                  "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand.",
                   "key": "plank",
                   "name": "Plank",
-                  "sets": 1,
                   "reps": "45",
                   "rest": 20,
-                  "unit": "sec",
-                  "cue": "Wreef op een bankje in plaats van op de tenen: zo komt de grote teen niet in de eindstand."
+                  "sets": 1,
+                  "unit": "sec"
                 },
                 {
                   "key": "side_plank",
                   "name": "Side plank",
-                  "sets": 1,
                   "reps": "30",
                   "rest": 20,
-                  "unit": "sec",
-                  "sides": true
+                  "sets": 1,
+                  "sides": true,
+                  "unit": "sec"
                 },
                 {
+                  "hint": "10 per kant, traag",
                   "key": "dead_bug",
                   "name": "Dead bug",
-                  "sets": 1,
                   "reps": "10",
                   "rest": 0,
-                  "unit": "reps",
-                  "hint": "10 per kant, traag"
-                }
-              ]
-            },
-            {
-              "label": "T1",
-              "items": [
-                {
-                  "key": "deadlift",
-                  "name": "Deadlift met straps",
-                  "tier": "T1",
-                  "color": "var(--dl)",
-                  "sets": 3,
-                  "reps": "5–6",
-                  "rest": 180,
-                  "load": true,
-                  "main": true,
-                  "cue": "3 × 6 → volgende keer +5 kg · minstens 5 per set → +2,5 kg · een set onder 5 of nipt → zelfde gewicht. Alleen omhoog als de rug de dag erna rustig is."
+                  "sets": 1,
+                  "unit": "reps"
                 }
               ],
+              "label": "Core · 1 ronde",
+              "min": 4,
+              "tag": "core"
+            },
+            {
+              "items": [
+                {
+                  "color": "var(--dl)",
+                  "cue": "Stang boven je veters · heup iets hoger, schenen steil · oksels dicht, stang tegen je benen. Kies er één per set. 3 × 6 → +5 kg · minstens 5 per set → +2,5 kg · onder 5 of nipt → zelfde gewicht. Alleen omhoog als de rug de dag erna rustig is.",
+                  "key": "deadlift",
+                  "load": true,
+                  "main": true,
+                  "name": "Deadlift met straps",
+                  "reps": "5–6",
+                  "rest": 180,
+                  "sets": 3,
+                  "tier": "T1",
+                  "why": "Video van 26/12: de stang startte 6 tot 11 cm voor je middenvoet. In rep 2 en 3 met 60 kg zwaaide ze 4 tot 5,5 cm naar voren om langs je knieën te raken. Hoe verder van je af, hoe zwaarder voor je onderrug. Je strekking en je reset op de grond waren goed."
+                }
+              ],
+              "label": "T1",
               "min": 16
             },
             {
-              "label": "T1",
               "items": [
                 {
-                  "key": "ohp",
-                  "name": "Overhead press",
-                  "tier": "T1",
                   "color": "var(--ohp)",
-                  "sets": 3,
-                  "reps": "5–7",
-                  "rest": 150,
+                  "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog.",
+                  "key": "ohp",
                   "load": true,
                   "main": true,
-                  "cue": "Zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Een set nipt → nog niet omhoog."
+                  "name": "Overhead press",
+                  "reps": "5–7",
+                  "rest": 150,
+                  "sets": 3,
+                  "tier": "T1"
                 }
               ],
+              "label": "T1",
               "min": 10
             },
             {
-              "label": "T2",
               "items": [
                 {
-                  "key": "lat_pulldown",
-                  "name": "Lat pulldown",
-                  "tier": "T2",
+                  "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder.",
                   "hint": "Neutrale greep · straps · ellebogen naar heupen",
-                  "sets": 3,
+                  "key": "lat_pulldown",
+                  "load": true,
+                  "name": "Lat pulldown",
                   "reps": "10–12",
                   "rest": 90,
-                  "load": true,
-                  "top": 12,
-                  "cue": "Laatste set: stop met 1–3 herhalingen over. Haal je 3 × 12, dan volgende keer zwaarder."
+                  "sets": 3,
+                  "tier": "T2",
+                  "top": 12
                 }
               ],
+              "label": "T2",
               "min": 6
             },
             {
-              "label": "Superset A · 2 rondes · 60–90 sec na ronde",
-              "ss": "a",
               "items": [
                 {
-                  "key": "sl_rdl",
-                  "name": "Single-leg RDL · contralateraal",
-                  "hint": "Gewicht in de hand tegenover het standbeen · straps",
-                  "sets": 2,
-                  "reps": "8",
-                  "perSide": true,
-                  "rest": 0,
+                  "cue": "Stand: hiel 4 · knie 2 · rug 6. Knie ter hoogte van het draaipunt, rol net boven je hiel. Onderrug tegen de leuning, 3 tellen terug.",
+                  "hint": "Hiel 4 · knie 2 · rug 6",
+                  "key": "leg_curl_seated",
                   "load": true,
-                  "w": 15,
-                  "top": 8,
-                  "nudge": "als je evenwicht het toelaat",
-                  "cue": "Contralateraal: dumbbell in de hand tegenover het standbeen. Trap 15 → 17,5 → 20 kg: een stap hoger zodra 2 × 8 per been lukt zonder wankelen."
-                },
-                {
-                  "key": "box_sit_stand_single",
-                  "name": "Box sit-to-stand één been",
-                  "hint": "Lagere box = vooruitgang",
+                  "name": "Leg curl zittend",
+                  "reps": "10–12",
+                  "rest": 60,
                   "sets": 2,
-                  "reps": "8",
-                  "perSide": true,
-                  "rest": 75,
-                  "load": false
+                  "tier": "T3",
+                  "top": 12,
+                  "w": 35
                 }
               ],
-              "min": 8
+              "label": "T3",
+              "min": 5
             },
             {
-              "label": "Superset B · 3 rondes · 60 sec na ronde",
-              "ss": "b",
               "items": [
                 {
-                  "key": "wrist_ext_ecc",
-                  "name": "Excentrische polsextensie",
-                  "hint": "3–4 tellen laten zakken",
-                  "sets": 3,
-                  "reps": "8–12",
-                  "rest": 0,
+                  "cue": "Contralateraal: dumbbell in de hand tegenover het standbeen. Trap 15 → 17,5 → 20 kg: een stap hoger zodra 2 × 8 per been lukt zonder wankelen.",
+                  "hint": "Gewicht in de hand tegenover het standbeen · straps",
+                  "key": "sl_rdl",
                   "load": true,
-                  "w": 4,
-                  "repStep": {
-                    "top": 12,
-                    "kg": 1
-                  },
-                  "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
+                  "name": "Single-leg RDL · contralateraal",
+                  "nudge": "als je evenwicht het toelaat",
+                  "perSide": true,
+                  "reps": "8",
+                  "rest": 0,
+                  "sets": 2,
+                  "top": 8,
+                  "w": 15
                 },
                 {
-                  "key": "band_shoulders",
-                  "name": "Schouders met elastiek",
-                  "sets": 3,
-                  "reps": "12–15",
-                  "rest": 60,
+                  "hint": "Lagere box = vooruitgang",
+                  "key": "box_sit_stand_single",
                   "load": false,
-                  "hint": "Pull-apart · of face pull",
-                  "cue": "Pull-apart: elastiek op schouderhoogte, armen gestrekt. Trek uit elkaar tot het elastiek je borst raakt, schouderbladen naar elkaar, 2 tellen terug. Alternatief: face pull naar het voorhoofd, duimen naar achter."
+                  "name": "Box sit-to-stand één been",
+                  "perSide": true,
+                  "reps": "8",
+                  "rest": 75,
+                  "sets": 2
                 }
               ],
-              "min": 10
+              "label": "Superset A · 2 rondes · 60–90 sec na ronde",
+              "min": 8,
+              "ss": "a"
+            },
+            {
+              "items": [
+                {
+                  "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan.",
+                  "hint": "3–4 tellen laten zakken",
+                  "key": "wrist_ext_ecc",
+                  "load": true,
+                  "name": "Excentrische polsextensie",
+                  "repStep": {
+                    "kg": 1,
+                    "top": 12
+                  },
+                  "reps": "8–12",
+                  "rest": 0,
+                  "sets": 3,
+                  "w": 4
+                },
+                {
+                  "cue": "Touw op ooghoogte, duimen naar je toe. Trek naar je voorhoofd, ellebogen hoog en wijd, 1 tel vast, 2 tellen terug. Romp stil. Kabel bezet: pull-apart met het elastiek.",
+                  "hint": "Touw op ooghoogte · of elastiek",
+                  "key": "cable_face_pull",
+                  "load": true,
+                  "name": "Cable face pull",
+                  "reps": "12–15",
+                  "rest": 60,
+                  "sets": 3,
+                  "top": 15,
+                  "w": 10
+                }
+              ],
+              "label": "Superset B · 3 rondes · 60 sec na ronde",
+              "min": 10,
+              "ss": "b"
             },
             {
               "label": "REV · optioneel",
-              "rev": true,
+              "min": 0,
               "optional": true,
-              "min": 0
+              "rev": true
             }
-          ]
+          ],
+          "title": "Deadlift + OHP"
         },
         "X": {
           "date": "2026-11-24",
@@ -1804,41 +1829,112 @@
         }
       },
       "2026-12-28": {
-        "squat": {
-          "sets": 3,
-          "reps": "5",
-          "w": 90,
-          "cue": "Bewust nog eens 90, met strengere uitvoering. Hele voet, hiel zwaar: halter boven je middenvoet. Bovenaan: adem, zet, zak. Opwarmset 60: 3 tellen omlaag, 2 tellen pauze."
-        },
         "bench": {
-          "sets": 3,
+          "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5.",
           "reps": "5–7",
-          "w": 80,
-          "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5."
+          "sets": 3,
+          "w": 80
+        },
+        "cable_row": {
+          "cue": "Rug nog gevoelig? Neem het toestel met borststeun, 2 sets, en zet dat in de notitie. Anders: rechtop zitten, niet meezwaaien.",
+          "reps": "10–12",
+          "sets": 3
+        },
+        "squat": {
+          "cue": "Licht: rug was 26/12 geïrriteerd. Enkel als bukken pijnvrij is, anders leg press. Hele voet, hiel zwaar: halter boven je middenvoet. 3 tellen omlaag, stop waar je onderrug vlak blijft. Niet dieper zoeken.",
+          "reps": "5",
+          "sets": 3,
+          "w": 70
         }
       },
       "2027-01-04": {
         "squat": {
-          "sets": 3,
+          "cue": "Tussenstap naar 90, enkel met een rustige rug. Adem, zet, zak: sta elke rep eerst volledig recht en vul je buik én flanken met lucht. Film één set van achteren, met een aansluitend shirt.",
           "reps": "5",
-          "cue": "Adem, zet, zak: sta elke rep eerst volledig recht en pak lucht. Hiel zwaar. Opwarmset 60: 3 tellen omlaag, 2 tellen pauze. Film één set van achteren."
+          "sets": 3,
+          "w": 82.5
         }
       },
       "2027-01-11": {
         "squat": {
-          "sets": 3,
+          "cue": "Terug op 90. Hiel zwaar, en eerste kwart omhoog: duw je rug in de stang. Stop waar je onderrug vlak blijft. Ochtend erna stijf: volgende keer niet omhoog.",
           "reps": "5",
-          "cue": "Diepte: zak tussen je heupen tot je heupplooi gelijk is met de bovenkant van je knie. Hiel zwaar. Beide opwarmsets met 2 tellen pauze onderaan."
+          "sets": 3,
+          "w": 90
         }
       },
       "2027-01-18": {
         "squat": {
-          "sets": 3,
+          "cue": "Diepte, enkel als je rug al twee weken rustig is: zak tussen je heupen, 3 à 5 cm dieper. Rolt je bekken weg, dan is dat je diepte.",
           "reps": "5",
-          "cue": "Alles samen: hiel zwaar, adem-zet-zak, rug in de stang. Film van opzij op heuphoogte, 3 à 4 m ver. Doel: rep 5 even diep en even recht als rep 1."
+          "sets": 3
         }
       },
-      "_uitleg": "Per datum en oefening een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Kan ook: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft."
+      "_uitleg": "Per datum en oefening een vast gewicht met eigen uitleg, na een sessie bijgestuurd. Gaat als overrides naar BitFit Log (samen met piek). Kan ook: sets 0 = oefening valt die dag weg; minder sets zonder w = het gewicht van de ladder blijft.",
+      "2026-12-26": {
+        "box_sit_stand_single": {
+          "sets": 0
+        },
+        "cable_face_pull": {
+          "cue": "Vandaag 2 rondes, licht: 10 à 15 kg. Touw op ooghoogte, trek naar je voorhoofd, ellebogen hoog. Eén voet naar voren, buik aan, romp stil. Je rug voelen: doe ze zittend of neem het elastiek.",
+          "reps": "12–15",
+          "sets": 2
+        },
+        "dead_bug": {
+          "sets": 0
+        },
+        "deadlift": {
+          "sets": 0
+        },
+        "lat_pulldown": {
+          "cue": "Rug rustig: rechtop blijven zitten, bovenbenen goed onder de rol. Zakt een set onder 8, dan 35.",
+          "reps": "8–10",
+          "sets": 2
+        },
+        "leg_curl_seated": {
+          "cue": "Stand: hiel 4 · knie 2 · rug 6. Onderrug tegen de leuning, 3 tellen terug. Vervangt vandaag de single-leg RDL.",
+          "reps": "12",
+          "sets": 3,
+          "w": 35
+        },
+        "ohp": {
+          "sets": 0
+        },
+        "sl_rdl": {
+          "sets": 0
+        },
+        "wrist_ext_ecc": {
+          "cue": "Vandaag 2 rondes. 3–4 tellen laten zakken.",
+          "sets": 2
+        }
+      },
+      "2027-01-02": {
+        "deadlift": {
+          "cue": "Licht herstarten, geen opbouw. Enkel als de rug al twee dagen rustig is. Leg de schijven ±10 cm hoger, of neem een hex bar. Stang boven je veters, heup iets hoger, schenen steil. Adem in buik en flanken, oksels dicht, stang tegen je benen. Stijf of pijn: overslaan.",
+          "reps": "5",
+          "sets": 3,
+          "w": 60
+        },
+        "ohp": {
+          "cue": "57,5: op 19/12 kalibreerde je met een piramide (40 × 6 · 50 × 8 · 60 × 5). Drie vlotte sets; haal je 3 × 7, dan volgende keer 60. Billen en buik aan, niet hol trekken.",
+          "reps": "5–7",
+          "sets": 3,
+          "w": 57.5
+        },
+        "sl_rdl": {
+          "cue": "Licht: 10 kg in plaats van 17,5, tot de rug rustig is. Rug vlak, zak enkel zo ver je bekken recht blijft. Gevoelig: overslaan.",
+          "reps": "8",
+          "sets": 2,
+          "w": 10
+        }
+      },
+      "2027-01-25": {
+        "squat": {
+          "cue": "Alles samen: hiel zwaar, adem-zet-zak, rug in de stang. Film van opzij op heuphoogte, 3 à 4 m ver, aansluitend shirt. Doel: rep 5 even diep en even recht als rep 1.",
+          "reps": "5",
+          "sets": 3
+        }
+      }
     },
     "extra": {
       "_uitleg": "Extra oefeningen in een sessie op één dag (adds in BitFit Log). noProg = telt niet mee voor de ladder.",
@@ -1888,6 +1984,46 @@
             }
           ]
         }
+      },
+      "2026-12-26": {
+        "B": {
+          "after": "dead_bug",
+          "groups": [
+            {
+              "items": [
+                {
+                  "cue": "25 kg per kant. Borst blijft tegen het kussen, handpalmen naar elkaar.",
+                  "key": "chest_supported_row",
+                  "load": true,
+                  "name": "Roeien met borststeun",
+                  "reps": "10",
+                  "rest": 90,
+                  "sets": 3,
+                  "w": 50
+                }
+              ],
+              "label": "Rugvriendelijk",
+              "min": 9
+            },
+            {
+              "items": [
+                {
+                  "cue": "Eerst 40 × 10 als test, dan 80 op de slede. Niet zwaarder vandaag. Kort bereik: stop voor je onderrug rond wordt of je bekken van de zitting komt. Pijn: overslaan.",
+                  "key": "leg_press",
+                  "load": true,
+                  "name": "Leg press",
+                  "reps": "12",
+                  "rest": 90,
+                  "sets": 3,
+                  "tier": "T2",
+                  "w": 80
+                }
+              ],
+              "label": "Rugvriendelijk",
+              "min": 9
+            }
+          ]
+        }
       }
     },
     "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
@@ -1928,10 +2064,6 @@
       "2026-12-21": {
         "sessie": "A",
         "naar": "2026-12-22"
-      },
-      "2026-12-26": {
-        "sessie": "B",
-        "naar": "2026-12-25"
       }
     },
     "dagplan_per_datum": {
@@ -1939,10 +2071,10 @@
       "2026-12-21": "Thuis: core + REV · loopje",
       "2026-12-22": "Kracht A",
       "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
-      "2026-12-25": "Kracht B",
-      "2026-12-26": "Rust"
+      "2026-12-25": "Rust",
+      "2026-12-26": "Kracht B"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende."
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min)."
   },
   "doel_bodycomp": {
     "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
