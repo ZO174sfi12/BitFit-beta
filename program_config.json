@@ -1916,7 +1916,7 @@
           "sets": 3
         }
       },
-      "2026-12-29": {
+      "2026-12-30": {
         "bench": {
           "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5.",
           "reps": "5–7",
@@ -2067,7 +2067,7 @@
       },
       "2026-12-28": {
         "sessie": "A",
-        "naar": "2026-12-29"
+        "naar": "2026-12-30"
       }
     },
     "dagplan_per_datum": {
@@ -2077,14 +2077,16 @@
       "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
       "2026-12-25": "Rust",
       "2026-12-26": "Kracht B",
-      "2026-12-28": "Zone 2 · ±45′ · HR ≤135 · fietstest",
-      "2026-12-29": "Kracht A"
+      "2026-12-28": "Rust",
+      "2026-12-29": "Zone 2 · ±45′ · HR ≤135 · fietstest",
+      "2026-12-30": "Kracht A"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Kracht A van ma 28/12 naar di 29/12, zone 2 + fietstest naar ma 28/12 (Bert, 28 dec); gewichten van 28/12 gelden op 29/12.",
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Week 28/12 (Bert, 28 dec): ma rust, di zone 2 + fietstest, kracht A naar wo 30/12 (4×4 valt weg); gewichten van 28/12 gelden op 30/12.",
     "sessie_per_datum": {
       "_uitleg": "Sessie die BitFit Log op die datum opent, in plaats van de vaste weekdag (Bert, 28 dec). build_plan → plan.dayplan.",
-      "2026-12-28": "Z2",
-      "2026-12-29": "A"
+      "2026-12-28": "REV",
+      "2026-12-29": "Z2",
+      "2026-12-30": "A"
     }
   },
   "doel_bodycomp": {

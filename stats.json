@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:42:32",
+  "updated": "2026-12-28T14:17:58",
   "weight": 87.4,
   "weight_date": "2026-12-27",
   "training_days_total": 202,
@@ -168,7 +168,7 @@
     }
   },
   "widget": {
-    "generated": "2026-12-28T09:42:32",
+    "generated": "2026-12-28T14:17:58",
     "date": "2026-12-28",
     "weight": {
       "last": 87.4,
@@ -276,18 +276,18 @@
     "today": {
       "date": "2026-12-28",
       "day": "MA",
-      "plan": "Zone 2 · ±45′ · HR ≤135 · fietstest"
+      "plan": "Rust"
     },
     "next_days": [
       {
         "date": "2026-12-29",
         "day": "DI",
-        "plan": "Kracht A"
+        "plan": "Zone 2 · ±45′ · HR ≤135 · fietstest"
       },
       {
         "date": "2026-12-30",
         "day": "WO",
-        "plan": "Intervallen 4×4 min · HR ±165–170"
+        "plan": "Kracht A"
       },
       {
         "date": "2026-12-31",
@@ -311,8 +311,8 @@
       }
     ],
     "next_strength": {
-      "date": "2026-12-29",
-      "day": "DI",
+      "date": "2026-12-30",
+      "day": "WO",
       "session": "A",
       "title": "Squat + bench",
       "today": false,
