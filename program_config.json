@@ -1828,25 +1828,6 @@
           "cue": "17,5 als tussenstap: op 19/12 ging 15 × 8 vlot en 20 × 6 net niet. Dumbbell in de hand tegenover het standbeen. Lukt 2 × 8 per been zonder wankelen, dan volgende keer 20."
         }
       },
-      "2026-12-28": {
-        "bench": {
-          "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5.",
-          "reps": "5–7",
-          "sets": 3,
-          "w": 80
-        },
-        "cable_row": {
-          "cue": "Rug nog gevoelig? Neem het toestel met borststeun, 2 sets, en zet dat in de notitie. Anders: rechtop zitten, niet meezwaaien.",
-          "reps": "10–12",
-          "sets": 3
-        },
-        "squat": {
-          "cue": "Licht: rug was 26/12 geïrriteerd. Enkel als bukken pijnvrij is, anders leg press. Hele voet, hiel zwaar: halter boven je middenvoet. 3 tellen omlaag, stop waar je onderrug vlak blijft. Niet dieper zoeken.",
-          "reps": "5",
-          "sets": 3,
-          "w": 70
-        }
-      },
       "2027-01-04": {
         "squat": {
           "cue": "Tussenstap naar 90, enkel met een rustige rug. Adem, zet, zak: sta elke rep eerst volledig recht en vul je buik én flanken met lucht. Film één set van achteren, met een aansluitend shirt.",
@@ -1933,6 +1914,25 @@
           "cue": "Alles samen: hiel zwaar, adem-zet-zak, rug in de stang. Film van opzij op heuphoogte, 3 à 4 m ver, aansluitend shirt. Doel: rep 5 even diep en even recht als rep 1.",
           "reps": "5",
           "sets": 3
+        }
+      },
+      "2026-12-29": {
+        "bench": {
+          "cue": "80: drie gelijke sets, geen opbouw naar 90. Op 22/12 ging 80 × 5, op 14/12 bleef het bij 3 en 4 reps. Haal je 3 × 7, dan volgende keer 82,5.",
+          "reps": "5–7",
+          "sets": 3,
+          "w": 80
+        },
+        "cable_row": {
+          "cue": "Rug nog gevoelig? Neem het toestel met borststeun, 2 sets, en zet dat in de notitie. Anders: rechtop zitten, niet meezwaaien.",
+          "reps": "10–12",
+          "sets": 3
+        },
+        "squat": {
+          "cue": "Licht: rug was 26/12 geïrriteerd. Enkel als bukken pijnvrij is, anders leg press. Hele voet, hiel zwaar: halter boven je middenvoet. 3 tellen omlaag, stop waar je onderrug vlak blijft. Niet dieper zoeken.",
+          "reps": "5",
+          "sets": 3,
+          "w": 70
         }
       }
     },
@@ -2064,6 +2064,10 @@
       "2026-12-21": {
         "sessie": "A",
         "naar": "2026-12-22"
+      },
+      "2026-12-28": {
+        "sessie": "A",
+        "naar": "2026-12-29"
       }
     },
     "dagplan_per_datum": {
@@ -2072,9 +2076,11 @@
       "2026-12-22": "Kracht A",
       "2026-12-23": "Zone 2 · ±45′ · HR ≤135 · fietstest",
       "2026-12-25": "Rust",
-      "2026-12-26": "Kracht B"
+      "2026-12-26": "Kracht B",
+      "2026-12-28": "Zone 2 · ±45′ · HR ≤135 · fietstest",
+      "2026-12-29": "Kracht A"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min)."
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Kracht A van ma 28/12 naar di 29/12, zone 2 + fietstest naar ma 28/12 (Bert, 28 dec); gewichten van 28/12 gelden op 29/12."
   },
   "doel_bodycomp": {
     "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
