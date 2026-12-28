@@ -2080,7 +2080,12 @@
       "2026-12-28": "Zone 2 · ±45′ · HR ≤135 · fietstest",
       "2026-12-29": "Kracht A"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Kracht A van ma 28/12 naar di 29/12, zone 2 + fietstest naar ma 28/12 (Bert, 28 dec); gewichten van 28/12 gelden op 29/12."
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Kracht A van ma 28/12 naar di 29/12, zone 2 + fietstest naar ma 28/12 (Bert, 28 dec); gewichten van 28/12 gelden op 29/12.",
+    "sessie_per_datum": {
+      "_uitleg": "Sessie die BitFit Log op die datum opent, in plaats van de vaste weekdag (Bert, 28 dec). build_plan → plan.dayplan.",
+      "2026-12-28": "Z2",
+      "2026-12-29": "A"
+    }
   },
   "doel_bodycomp": {
     "_comment": "Bert, 16 dec 2026: doel afgeleid uit het aanbevolen vet% (ACE 'fitness' 14–17% voor mannen): einddoel 83 kg ≈ 17% vet bij ±69 kg vetvrije massa (BIA), tussendoel ±85 kg (≈16 kg vet, blokdoel FULLBODY II) bij de 3RM-test van 8 feb. Vervangt het doel van 26 okt (86 kg, gehaald half dec). Getoond in bitstats.html → BODY COMP (BC_GOALS) en in stats.json → widget.goal.",
