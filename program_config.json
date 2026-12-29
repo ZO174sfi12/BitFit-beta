@@ -2024,6 +2024,31 @@
             }
           ]
         }
+      },
+      "2026-12-30": {
+        "A": {
+          "after": "hip_thrust_single",
+          "groups": [
+            {
+              "label": "Extra · quads",
+              "min": 5,
+              "items": [
+                {
+                  "key": "leg_extension",
+                  "name": "Leg extension",
+                  "tier": "T3",
+                  "sets": 2,
+                  "reps": "12–15",
+                  "rest": 60,
+                  "load": true,
+                  "top": 15,
+                  "w": 30,
+                  "cue": "Quadwerk zonder last op je rug. Rug en billen tegen de leuning, boven 1 tel vast, 3 tellen terug. Stop met 1–3 herhalingen over."
+                }
+              ]
+            }
+          ]
+        }
       }
     },
     "sessie_14dec": "Uitgevoerd (BitFit Log): squat 90×5 (1 werkset, hamstring stijf/kramp, te weinig opgewarmd) · bench 75×5, 80×3, 80×4 · OHP 50×5, 50×2 (licht, noProg) · deadlift geschrapt wegens hamstring · polsextensie 3×8 @4.",
