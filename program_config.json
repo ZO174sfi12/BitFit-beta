@@ -699,7 +699,7 @@
       "superset": "60–90 sec na elke ronde",
       "T3": "A: 60 sec tussen de sets, polsextensie en cable row na elkaar · B: superset, 60 sec na elke ronde, 3 rondes"
     },
-    "progressie": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1), geen plafond. Squat en deadlift 3 × 5–6: alle sets 6 → volgende keer +5 kg · alle sets minstens 5 → +2,5 kg. Bench en OHP 3 × 5–7: zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Voor alle liften: een set onder 5 → houden · twee sessies op rij onder 5 → −2,5 kg · na een set 'nipt' geen stap. Deadlift: de rug houdt een veto, alleen omhoog als de rug de dag erna rustig is. Vorige regel (31 okt): alle sets minstens 5 → +2,5 kg voor elke lift.",
+    "progressie": "Ladder per lift (Bert, 20 dec 2026 · nazicht, voorstel 1), geen plafond. Squat en deadlift 3 × 5–6: alle sets 6 → volgende keer +5 kg · alle sets minstens 5 → +2,5 kg. Bench en OHP 3 × 5–7: zelfde gewicht tot 3 × 7, dan +2,5 kg en terug naar 5. Voor alle liften: een set onder 5 → houden · twee sessies op rij onder 5 → −2,5 kg · na een set 'nipt' geen stap. Deadlift: de rug houdt een veto, alleen omhoog als de rug de dag erna rustig is. Na een pauze van 10 dagen of meer: eerste week op ±60% van de geschatte 1RM (Bert, 30 dec 2026). Vorige regel (31 okt): alle sets minstens 5 → +2,5 kg voor elke lift.",
     "gewichten_bron": "Uit de logs, opwarmsets eruit en gecorrigeerd voor de set_type-bug: squat 80×6×3 (13 okt) · bench 82,5×4×3 (24 sep), 90×3×2 (10 okt) · deadlift 85×3×2 met straps (21 sep), 100×4×3 (4 sep), rug sprak in sep twee keer · OHP 52,5×6,6 (2 sep), 60×4×3 (24 sep), 50×6,5 (10 okt).",
     "sessies": [
       {
@@ -1783,7 +1783,7 @@
       "doel": "Verder cutten richting 16 kg vet · kracht behouden en waar het kan opbouwen",
       "bron": "Bert, 14 dec 2026 (meerkeuze): verder cutten · herstart op ±70% (squat 87,5 · bench 72,5 · deadlift 100 · OHP 55) · ma A, za B · 8 weken + 3RM-test half februari. Basis: 3RM-test 9/14 nov (squat 115×3 · bench 95×3 · deadlift 130×3 · OHP 70×3), daarna Colombia 18 nov – 13 dec.",
       "test_bron": "Bert, 20 dec 2026: 'ma 9 en za 14 feb' klopte niet (9 feb 2027 is een dinsdag, 14 feb een zondag; de dagnummers kwamen van november). Juist: ma 8 feb (A) en za 13 feb (B). Piekweek: ma 1 feb (A) en za 6 feb (B), 3 × 3. Opwarming, pogingen en piekgewichten legt Claude rond 30 jan voor op basis van de werkgewichten van dan; daarna in piek en rm_test zetten.",
-      "winconditie": "3RM van november evenaren: squat 115 · bench 95 · deadlift 130 · OHP 70, telkens 3 reps, bij een weekgemiddelde van hoogstens 85 kg (Bert, 20 dec 2026).",
+      "winconditie": "3RM van november evenaren (squat 115 · bench 95 · deadlift 130 · OHP 70, 3 reps) bij een weekgemiddelde van hoogstens 85 kg. Deadlift enkel testen na 4 weken met een rustige rug, zonder zwaai naar voren in rep 3 (Bert, 30 dec)",
       "doel_3rm": {
         "Squat": 115,
         "Bench": 95,
@@ -1830,7 +1830,7 @@
       },
       "2027-01-04": {
         "squat": {
-          "cue": "Tussenstap naar 90, enkel met een rustige rug. Adem, zet, zak: sta elke rep eerst volledig recht en vul je buik én flanken met lucht. Film één set van achteren, met een aansluitend shirt.",
+          "cue": "Tussenstap naar 90, enkel met een rustige rug. Adem, zet, zak: sta elke rep eerst volledig recht en vul je buik én flanken met lucht. Film één set van achteren, met een aansluitend shirt: daarop beslis je je vaste diepte.",
           "reps": "5",
           "sets": 3,
           "w": 82.5
@@ -1846,7 +1846,7 @@
       },
       "2027-01-18": {
         "squat": {
-          "cue": "Diepte, enkel als je rug al twee weken rustig is: zak tussen je heupen, 3 à 5 cm dieper. Rolt je bekken weg, dan is dat je diepte.",
+          "cue": "Diepte volgens je film van 4/1, en enkel als je rug al twee weken rustig is. Blijft je bekken staan: 3 à 5 cm dieper, tussen je heupen. Rolt het weg: stop daar net boven, dat is je diepte.",
           "reps": "5",
           "sets": 3
         }
@@ -1926,13 +1926,27 @@
         "cable_row": {
           "cue": "Rug nog gevoelig? Neem het toestel met borststeun, 2 sets, en zet dat in de notitie. Anders: rechtop zitten, niet meezwaaien.",
           "reps": "10–12",
-          "sets": 3
+          "sets": 0
         },
         "squat": {
           "cue": "Licht: rug was 26/12 geïrriteerd. Enkel als bukken pijnvrij is, anders leg press. Hele voet, hiel zwaar: halter boven je middenvoet. 3 tellen omlaag, stop waar je onderrug vlak blijft. Niet dieper zoeken.",
           "reps": "5",
           "sets": 3,
           "w": 70
+        }
+      },
+      "2027-02-06": {
+        "deadlift": {
+          "cue": "Rug geen 4 weken rustig, of zwaait de stang in rep 3 naar voren? Dan geen piek en geen test op 13/2. Stang boven je veters, heup iets hoger, schenen steil.",
+          "reps": "3",
+          "sets": 3
+        }
+      },
+      "2027-02-13": {
+        "deadlift": {
+          "cue": "Test enkel als je rug al 4 weken rustig is. Zwaait de stang in rep 3 naar voren, dan telt het vorige gewicht. Stijf of pijn: niet testen.",
+          "reps": "3",
+          "sets": 3
         }
       }
     },
@@ -2027,25 +2041,153 @@
       },
       "2026-12-30": {
         "A": {
-          "after": "hip_thrust_single",
+          "after": "bench",
           "groups": [
             {
-              "label": "Extra · quads",
-              "min": 5,
               "items": [
                 {
+                  "color": "var(--ohp)",
+                  "cue": "Na bench, dus licht: 45 kg. Op 14/12 bleef 50 kg na bench steken op 5 en 2 reps. Billen en buik aan, niet hol trekken. Voel je je rug: stoppen of zittend met dumbbells. Telt niet mee voor de ladder; zaterdag staat 57,5.",
+                  "fixedW": 45,
+                  "key": "ohp",
+                  "load": true,
+                  "main": true,
+                  "name": "Overhead press",
+                  "noProg": true,
+                  "reps": "6",
+                  "rest": 120,
+                  "sets": 3,
+                  "tier": "T1"
+                }
+              ],
+              "label": "In plaats van rug",
+              "min": 9
+            },
+            {
+              "items": [
+                {
+                  "cue": "Doe deze na split squat en hip thrust: veeg door en kom terug. Rug en billen tegen de leuning, boven 1 tel vast, 3 tellen terug. Stop met 1–3 herhalingen over.",
                   "key": "leg_extension",
+                  "load": true,
                   "name": "Leg extension",
-                  "tier": "T3",
-                  "sets": 2,
                   "reps": "12–15",
                   "rest": 60,
-                  "load": true,
+                  "sets": 2,
+                  "tier": "T3",
                   "top": 15,
-                  "w": 30,
-                  "cue": "Quadwerk zonder last op je rug. Rug en billen tegen de leuning, boven 1 tel vast, 3 tellen terug. Stop met 1–3 herhalingen over."
+                  "w": 30
                 }
-              ]
+              ],
+              "label": "Extra · quads",
+              "min": 5
+            }
+          ]
+        }
+      },
+      "2027-01-09": {
+        "B": {
+          "after": "ohp",
+          "groups": [
+            {
+              "items": [
+                {
+                  "color": "var(--bp)",
+                  "cue": "Extra volume, geen kracht: 65 kg, stop met 3 reps in reserve. Telt niet mee voor de ladder. Tijd te kort: overslaan.",
+                  "fixedW": 65,
+                  "key": "bench",
+                  "load": true,
+                  "main": true,
+                  "name": "Bench press · licht",
+                  "noProg": true,
+                  "reps": "8",
+                  "rest": 90,
+                  "sets": 2,
+                  "tier": "T1"
+                }
+              ],
+              "label": "Extra · licht",
+              "min": 6
+            }
+          ]
+        }
+      },
+      "2027-01-16": {
+        "B": {
+          "after": "ohp",
+          "groups": [
+            {
+              "items": [
+                {
+                  "color": "var(--bp)",
+                  "cue": "Extra volume, geen kracht: 65 kg, stop met 3 reps in reserve. Telt niet mee voor de ladder. Tijd te kort: overslaan.",
+                  "fixedW": 65,
+                  "key": "bench",
+                  "load": true,
+                  "main": true,
+                  "name": "Bench press · licht",
+                  "noProg": true,
+                  "reps": "8",
+                  "rest": 90,
+                  "sets": 2,
+                  "tier": "T1"
+                }
+              ],
+              "label": "Extra · licht",
+              "min": 6
+            }
+          ]
+        }
+      },
+      "2027-01-23": {
+        "B": {
+          "after": "ohp",
+          "groups": [
+            {
+              "items": [
+                {
+                  "color": "var(--bp)",
+                  "cue": "Extra volume, geen kracht: 65 kg, stop met 3 reps in reserve. Telt niet mee voor de ladder. Tijd te kort: overslaan.",
+                  "fixedW": 65,
+                  "key": "bench",
+                  "load": true,
+                  "main": true,
+                  "name": "Bench press · licht",
+                  "noProg": true,
+                  "reps": "8",
+                  "rest": 90,
+                  "sets": 2,
+                  "tier": "T1"
+                }
+              ],
+              "label": "Extra · licht",
+              "min": 6
+            }
+          ]
+        }
+      },
+      "2027-01-30": {
+        "B": {
+          "after": "ohp",
+          "groups": [
+            {
+              "items": [
+                {
+                  "color": "var(--bp)",
+                  "cue": "Extra volume, geen kracht: 65 kg, stop met 3 reps in reserve. Telt niet mee voor de ladder. Tijd te kort: overslaan.",
+                  "fixedW": 65,
+                  "key": "bench",
+                  "load": true,
+                  "main": true,
+                  "name": "Bench press · licht",
+                  "noProg": true,
+                  "reps": "8",
+                  "rest": 90,
+                  "sets": 2,
+                  "tier": "T1"
+                }
+              ],
+              "label": "Extra · licht",
+              "min": 6
             }
           ]
         }
@@ -2106,7 +2248,7 @@
       "2026-12-29": "Zone 2 · ±45′ · HR ≤135 · fietstest",
       "2026-12-30": "Kracht A"
     },
-    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Week 28/12 (Bert, 28 dec): ma rust, di zone 2 + fietstest, kracht A naar wo 30/12 (4×4 valt weg); gewichten van 28/12 gelden op 30/12.",
+    "bijsturing_bron": "Squat 28/12 t/m 18/1: videoanalyse 22 dec 2026 (Bert: bijsturing onthouden en cues in BitFit Log). 28/12 vast 90 kg, daarna bepaalt de ladder. Bench 28/12 op 80 kg: Berts keuze op 23 dec, omdat de ladder door 90 × 3 op 22/12 naar 87,5 rekende. Rug 26 dec 2026: onderrug geïrriteerd bij deadlift 60 kg. Squat 28/12 70, 4/1 82,5, 11/1 90, 18/1 ladder + diepte, 25/1 ladder + filmen; 2/1 deadlift 60 verhoogd, OHP 57,5, single-leg RDL 10. Alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B: cable face pull en leg curl blijvend erin (±65 min). Week 28/12 (Bert, 28 dec): ma rust, di zone 2 + fietstest, kracht A naar wo 30/12 (4×4 valt weg); gewichten van 28/12 gelden op 30/12. 30 dec (Bert, keuzekaart na de krachttrend): deadlift 130 × 3 enkel testen na 4 weken met een rustige rug en zonder zwaai in rep 3 · 2 lichte benchsets op zaterdag vanaf 9/1 · vaste squatdiepte na de film van 4/1 · na een pauze van 10 dagen of meer eerste week op ±60%.",
     "sessie_per_datum": {
       "_uitleg": "Sessie die BitFit Log op die datum opent, in plaats van de vaste weekdag (Bert, 28 dec). build_plan → plan.dayplan.",
       "2026-12-28": "REV",
