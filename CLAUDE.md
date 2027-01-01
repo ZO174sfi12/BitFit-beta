@@ -20,7 +20,7 @@ Wat er in bitfit-data staat: `bitfit-data/LEESMIJ.md`. Overzicht van alle pagina
 
 - **BitFit Log is het enige logboek.** Jefit is gestopt. De laatste export (24 okt 2026) in `GYM/jefit_archief/` blijft de basis voor de oude geschiedenis; de scripts vinden die zelf. Nooit om een CSV vragen.
 - **Het Word-programma dooft uit.** `GYM/programma/BitFit_Programma v*.docx` blijft als archief staan en wordt niet meer bijgewerkt. De checker leest het alleen nog met `--docx`.
-- **Pagina's verhuizen stap voor stap naar Claude, de gegevens blijven in Git.** Volgorde: eerst PROGRAM (als beeld in het dashboard Jaarlint, na de 3RM-test van 13 feb 2027), dan LOGS, dan STATS. Een oude pagina blijft staan tot de nieuwe een maand gelijk loopt. `stats.json` blijft op GitHub: de widgets lezen het daar.
+- **Pagina's verhuizen stap voor stap naar Claude, de gegevens blijven in Git.** Eindbeeld: BitFit Log om te trainen en één dashboard met de tabs Jaar, Blok (oude PROGRAM), Stats (oude STATS) en Sessies (oude LOGS). De tab Stats staat er sinds 1 jan 2027; Blok volgt na de 3RM-test van 13 feb, daarna Sessies. Een oude pagina blijft staan tot de nieuwe een maand gelijk loopt. `stats.json` blijft op GitHub: de widgets lezen het daar.
 - **Het zondagoverzicht** geeft één regel over het jaarplan en noemt het meetpunt van de komende week.
 
 ### Pagina's
@@ -28,7 +28,7 @@ Wat er in bitfit-data staat: `bitfit-data/LEESMIJ.md`. Overzicht van alle pagina
 | Pagina | Taak | Waar |
 |---|---|---|
 | BitFit Log | Doen: trainen en loggen, knop VERWERK | Claude-artefact |
-| Jaarlint 2027 | Sturen: jaar, meetpunten, plan tegenover meting. Leest `jaarlint.json` | Claude-artefact |
+| Dashboard (artefact "Jaarlint 2027") | Tab **Jaar**: plan, meetpunten, doelen (leest `jaarlint.json`). Tab **Stats**: wat er gebeurd is (leest `dashboard_stats.json`). Later ook Blok en Sessies | Claude-artefact |
 | `index.html`, `bitstats.html` | STATS: zien wat er gebeurd is | GitHub (deze repo) |
 | `log-view.html` | LOGS: sessies per dag | GitHub |
 | `program.html` | PROGRAM: schema van het lopende blok | GitHub |
@@ -43,7 +43,7 @@ De details staan in de sectie "Nieuw systeem naast het oude (24 okt 2026)" hiero
 2. `python3 mnt/GYM/scripts/process_jefit.py --html mnt/BitFit-beta/index.html`
 3. `python3 mnt/GYM/scripts/build_sessions.py`
 4. Bij een schemawijziging: `build_plan.py`, `plan_current.json` in de database zetten, `check_program_consistency.py`.
-5. `python3 mnt/GYM/scripts/build_jaarlint.py --week`: schrijft `bitfit-data/jaarlint.json` (de cijfers van het dashboard Jaarlint, berekend uit de logs) en toont de regel over het jaarplan en het meetpunt van de komende week. Daarna enkel dat bestand in het artefact Jaarlint vervangen (`publish_files`, `as: jaarlint.json`); `index.html` van het dashboard blijft staan.
+5. `python3 mnt/GYM/scripts/build_jaarlint.py --week`: schrijft `bitfit-data/jaarlint.json` (de cijfers van het dashboard Jaarlint, berekend uit de logs) en toont de regel over het jaarplan en het meetpunt van de komende week. Daarna `python3 mnt/GYM/scripts/build_stats.py`: schrijft `bitfit-data/dashboard_stats.json` (de cijfers van de tab Stats). Vervang dan enkel die twee bestanden in het artefact Jaarlint (`publish_files`, `as: jaarlint.json` en `as: dashboard_stats.json`); `index.html` van het dashboard blijft staan.
 6. Committen in BitFit-beta en bitfit-data. Nooit pushen. Achtergebleven `.lock`-bestanden in `.git` hernoemen naar `stale-…`.
 7. Eindbericht: korte inhoudelijke feedback over de nieuwe data, de notities uit BitFit Log (rug, teen of onderarm altijd melden), REV n/3 en core thuis n/1.
 
@@ -224,6 +224,7 @@ De details staan in de sectie "Nieuw systeem naast het oude (24 okt 2026)" hiero
 - **Techniekmetingen uit video (26 dec)** — `GYM/scripts/videometing.py` meet, resultaten in `bitfit-data/techniek/`, opname-configs in `techniek/config/`. LOGS toont één regel per opname onder de lift (datum + sessie + lift), niet op STATS. Video's nooit in Git.
 - **Indeling 2027 (1 jan 2027)** — jaarplan in `bitfit-data/jaarplan_2027.json` (blokken, subblokken, meetpunten met voorspelling en oordeel, doelen); metingen in `bitfit-data/metingen/` (`tests.json`, `video_2026.jsonl`, `testlopen.json`, `meldingen.json`). Na een meetpunt: meting en oordeel invullen in het planbestand, het dashboard Jaarlint en het leesdocument; een voorspelling nooit stil aanpassen. `program_config.json` telt nog 27 sleutels; 22 oude staan in `program_config_archief_2026.json`. `check_program_consistency.py` leest de docx enkel met `--docx` (backup `GYM/scripts/_backup/check_program_consistency_2027-01-01.py`).
 - **Jaarlint uit de logs (1 jan 2027)** — `GYM/scripts/build_jaarlint.py` bouwt `bitfit-data/jaarlint.json` uit `jaarplan_2027.json` (blokken, meetpunten, `dashboard` met de vaste delen), `sessions.jsonl` (zwaarste werkset per dag voor de vier lifts), `manual_activities.json` en `zone2_test.json` (lopen), `metingen/testlopen.json` en `GYM/health/archief.csv` (vetmassa als weekgemiddelde). Het dashboard (slug 93a91e53-1ff5-418d-a8dd-ba81a805e100) haalt dat bestand op en heeft een ingebouwde terugval. De zondagtaak draait het script en vervangt het bestand in het artefact. Voorspellingen, oordelen, doelen en de statusregel staan in `jaarplan_2027.json` en wijzigen enkel in een gesprek met Bert.
+- **Tab Stats (1 jan 2027)** — `GYM/scripts/build_stats.py` bouwt `bitfit-data/dashboard_stats.json` vanaf januari 2026: zwaarste werkset per dag voor de vier hoofdlifts en de bijlifts (uit `sessions.jsonl`), dagcategorie per dag (uit `DATA.dag_categorie` in index.html, dus dezelfde dagtelling als de oude STATS; REV-dagen uit `rev_catalog.json` zonder de groep core), gewicht en vet (`GYM/health/archief.csv` gaat voor op `DATA.weight` en `DATA.body_comp`), maanden (`bodycomp.json`), lopen, fietstest en doel, stangsnelheid per opname (`metingen/video_*.jsonl`) en de blokken. Het script leest dus `index.html`: draai het na `process_jefit.py`. De pagina toont bij 90 dagen en langer de zwaarste werkset per week, anders elke sessie; kracht per kilo lichaamsgewicht staat in de info van een punt. Het herstelpaneel (HRV, slaap) is bewust niet overgenomen. De oude `bitstats.html` blijft bestaan tot Bert ze laat vervallen.
 
 ---
 
