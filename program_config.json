@@ -1,5 +1,6 @@
 {
   "_comment": "CANONIEKE BRON VAN WAARHEID voor het phase-programma. Wanneer je een waarde bijstuurt (gewicht, datum, %, doel), pas ze hier aan én in index.html + program.html + het docx-bouwscript (outputs/prog/build.js). Draai daarna check_program_consistency.py om drift tussen de bestanden te vinden. Zie ook BitFit-beta/CLAUDE.md.",
+  "_archief": "Sinds 1 jan 2027: 22 sleutels van het phase-programma (juli tot oktober 2026) die geen script of pagina meer leest, staan in program_config_archief_2026.json. Actueel zijn blok_fullbody, blokken (FULLBODY2), doel_bodycomp, doel_vo2max, negeer_metingen en ref_1rm. Het jaarplan 2027 staat in bitfit-data/jaarplan_2027.json. De overige sleutels zijn van het phase-programma en blijven hier tot de controle ervan in check_program_consistency.py vervalt. De verwijzing naar een docx-bouwscript in _comment is achterhaald: het Word-programma dooft uit.",
   "laatste_update": "2026-12-23",
   "negeer_metingen": [
     {
@@ -74,21 +75,12 @@
     "OHP": 52.5,
     "Row": 60
   },
-  "strength_start_bron": "70% van de 1RM, naar boven afgerond op 2,5 kg. Herzien 21 aug na feedback van Lotte: starten op 80% en oplopen tot 94% is te zwaar om 3 sets explosief te houden. Nu 71-73% start.",
-  "proces_doel_3x5": {
-    "Squat": 105,
-    "Bench": 87.5,
-    "Deadlift": 125,
-    "OHP": 62.5
-  },
-  "proces_doel_bron": "Werkgewicht in week 4 (14 sep), 80-83% van de 1RM. Lotte: bouw op tot 80%, max 85% — hoger is niet houdbaar voor 3 explosieve sets.",
   "doel_5rm": {
     "Squat": "105–115",
     "Bench": "87,5–90",
     "Deadlift": "125–130",
     "OHP": "62,5–67,5"
   },
-  "doel_5rm_bron": "ondergrens = proces_doel_3x5 (als je 3×5 haalt op dat gewicht, is je 5RM minstens dat); bovengrens = Lotte's 1RM-plafond × 6/7 (inverse Epley). Deadlift 125–130 is een expliciete keuze van Bert (30 jul) en ligt boven de 120 die uit Lotte's 140 zou volgen — af te stemmen 17 aug.",
   "historiek": {
     "_comment": "Achterhaalde doelwaarden per veld. De checker faalt als zo'n getal nog binnen ~120 tekens van een doel-label staat. Bij een bijsturing: oude waarde hier bijzetten, niet verwijderen.",
     "proces_doel_3x5": {
@@ -246,7 +238,6 @@
     ]
   },
   "kalibratie_lotte": "20 aug",
-  "test_aanpak": "De meting van ma 28 sep is NIET doorgegaan — verschoven op 24 sep na twee rugepisodes (14 en 19 sep), eerst naar donderdag 15 en definitief naar dinsdag 13 oktober (Bert, 3 okt). Aanloop: tien dagen met drie krachtsessies (ma 5, wo 7, za 10 okt), een primer op ma 12 okt en de meting op di 13 okt. Alles in één sessie bij Lotte: bench een zware single op RPE 9 (doel 105) en OHP een 3RM (doel 70 → 1RM 77). Squat en deadlift krijgen expres GEEN doelgetal: klimmen in stappen tot de rep traag wordt of de rug praat — wat het eerst komt — en dat is de 3RM. Deadlift mag mét straps (Lotte, bevestigd 3 okt). Row wordt niet getest.",
   "getest_1rm": {
     "Squat": 120,
     "Bench": 100,
@@ -254,18 +245,6 @@
     "OHP": 74,
     "Row": 82.5
   },
-  "getest_1rm_bron": "Squat 120 · bench 100 · deadlift 140 getest bij Lotte op 20 aug (zware single RPE 9). OHP en Row op 22 aug als 3RM getest (67,5 en 75 kg) — 1RM afgeleid via 3RM x 1,1: 74,25 en 82,5.",
-  "progressie_per_week": {
-    "lower": 5.0,
-    "upper": 2.5
-  },
-  "progressie_bron": "Bert, 21 aug: +5 kg/week op squat en deadlift, +2,5 kg/week op bench, OHP en row. Lineair t/m week 4 (14 sep); daarna deload, want week 5-6 zou boven 95% van de 1RM uitkomen en dat is niet houdbaar op 3×3-4.",
-  "rep_schema": {
-    "hoofdliften": "week 1-2: 3 sets x 4 reps · week 3-4: 3 sets x 3 reps, altijd explosief",
-    "t3": "3 sets x 3-5 reps",
-    "deload": "2 sets x 3 op ~60% 1RM"
-  },
-  "doel_1rm_bron": "Hertest ma 28 sep. Squat/bench/deadlift afgeleid uit het werkgewicht van week 4. OHP en Row hebben nog geen geteste 1RM — hun linkerzijde is de verwachte 1RM uit de 3RM-test van 22 aug (3RM x 1,1), rechterzijde dezelfde relatieve sprong als de andere liften. SBD nu 360 (20 aug).",
   "doel_1rm_range": {
     "Squat": "120–130",
     "Bench": "100–105",
@@ -273,42 +252,17 @@
     "OHP": "74–77",
     "Row": "82,5–90"
   },
-  "doel_1rm_range_bron": "Band in de voortgangsband: van de geteste 1RM van 20 aug naar het doel van 4 okt. Vervangt Lotte’s schattingsranges, die nu in historiek staan.",
-  "test_22aug": {
-    "OHP": {
-      "3RM": 67.5,
-      "afgeleide_1RM": 74,
-      "doel_was": 67.5
-    },
-    "Row": {
-      "3RM": 75,
-      "afgeleide_1RM": 82.5,
-      "doel_was": 72.5
-    },
-    "formule": "1RM = 3RM x 1,1 (Epley)"
-  },
   "sessieduur": {
     "MA": 70,
     "WO": 75,
     "ZA": 75
   },
-  "sessieduur_bron": "Geijkt op werkelijke sessies uit de Jefit-export (WORKOUT SESSIONS -> total_time, 55-73 min), niet op een theoretisch model. Per dagtype een echte sessie als ijkpunt plus de v7-toevoegingen: langere T1-rust, T3-rust van 60 naar 120 sec, core als blok van 10 min. Let op: workout_time uit Jefit is onbruikbaar als noemer — die telt alleen expliciet getimede sets (3-20 min/sessie).",
   "proces_doel_eindblok": {
     "Squat": 100,
     "Bench": 80,
     "Deadlift": 110,
     "OHP": 60,
     "Row": 67.5
-  },
-  "pct_regel": "Start op 70% van de geteste 1RM en push elke week het gewicht omhoog tot 80%, maximaal 85%. Criterium is niet het percentage maar de uitvoering: het gewicht moet in één beweging verplaatst worden, niet hakkelend. Gaat het hoger dan 85% en blijft het explosief, dan mag dat.",
-  "deload_core": true,
-  "lotte_feedback_21aug": "Startpercentage van 80 naar 70, plafond van 94 naar 80-85%, rep-schema begint op 3x4 en gaat naar 3x3, en core blijft ook tijdens de deloadweek staan (in de opwarming) omdat die sessie toch korter is.",
-  "topset_week4": {
-    "Squat": 110,
-    "Bench": 90,
-    "Deadlift": 120,
-    "bron": "Eén zware single op ~90% ná de werksets in week 4 (14-20 sep), negen dagen voor de hertest van 28 sep met de deload ertussen. Doel: de opener ijken en de single-vaardigheid oefenen — geen max-poging. Alleen doen als de werksets explosief aanvoelden. Wijkt af van Lotte's plafond van 85%; Bert koos hiervoor op 21 aug. Herzien 13 sep na de onderarmblessure: deadlift van 125 naar 120 en het werkgewicht van 115 naar 110, want de lift lag negen dagen stil. OHP kreeg een topset van 65 omdat Bert hem mogelijk toch test bij Lotte.",
-    "OHP": 65
   },
   "doel_1rm_hertest": {
     "Bench": 105,
@@ -317,11 +271,6 @@
     "Deadlift": "niet getest — geschrapt op 10 okt 2026",
     "Row": "niet getest",
     "SBD": "geen doelgetal"
-  },
-  "proces_doel_eindblok_bron": "Week 4 stond kort op 57,5 (besluit 13 sep, OHP stond vier weken stil op 52,5). Teruggezet op 60 na 16 sep: Bert draaide 60 kg 3x3 en zette er een single van 70 bovenop — PR en eerste echte OHP-single. De redline in de docx is daarom verworpen (Bert, 17 sep).",
-  "doel_3rm_hertest": {
-    "OHP": 70,
-    "bron": "70 × 3 op 28 sep → 1RM 77. Referentie: 67,5 × 3 op 22 aug (1RM 74), 60 kg 3×3 plus single 70 op 16 sep."
   },
   "opbouw_gewichten": {
     "_bron": "Bert, 24 sep; bijgesteld 27 sep. Op vrijdag 25 sep deed hij buiten plan squat 80-80-90 en bench 85-90-95, met een schone rug zaterdagochtend en zondag — de eerste volledig schone zware blootstelling sinds 14 sep. Squat en bench daarom naar 87,5, OHP naar 62,5. Deadlift blijft op 75: sinds 21 sep niet meer belast, sprak toen op 85, en een schone squat zegt niets over de hinge.",
@@ -427,19 +376,6 @@
     ],
     "verwachtingswaarde_meting": "Geen piekprestatie maar een momentopname. Met twaalf dagen onbelast, één herintroductiesessie en één openersessie meet hij zijn huidige staat, niet zijn potentieel. Bench 105 is 105% van de echte single van 20 aug en is met deze aanloop niet realistisch; 95–100 is het eerlijke venster. OHP 3RM 70 blijft haalbaar — die lift heeft nooit iets gemankeerd en stond op 24 sep nog op 60×4×3. Squat en deadlift komen op gevoel ruim onder 120 en 140 uit; dat is geen krachtverlies maar gebrek aan recente blootstelling, en juist dat onderscheid kan deze meting niet maken. Te gebruiken als ijkpunt om het volgende blok mee te bouwen."
   },
-  "set_type_bug": {
-    "status": "NIET rechtgezet per 3 okt 2026",
-    "waar": "process_jefit.py — compute_sessions() en merge_lift_points() leiden de warm-upvlag af als 'gewicht < zwaarste set van de dag én vóór de eerste zwaarste set'. De parser leest alleen het logs-veld uit EXERCISE LOGS; de kolom set_type in EXERCISE SET LOGS (met de echte waarden warm-up / default) wordt nooit uitgelezen.",
-    "gevolg": "Een topset ná de werksets maakt die werksets retroactief tot opwarming, en een afgebroken sessie waarin alleen opwarmsets staan levert een vals werkgewicht op.",
-    "vertekende_punten": {
-      "bench_16sep": "DATA zegt 90 kg. JEFIT set_type: 60×5 = warm-up, 80×3 ×3 = default, 90×4 = default. Werkelijk werkgewicht 80 kg (3×3), met 90 als topset erna.",
-      "deadlift_14sep": "DATA zegt 75 kg als werkset. JEFIT set_type: beide sets (60×5 en 75×3) = warm-up. De sessie is afgebroken (eerste rugepisode) — er hoort helemaal geen progressiepunt te staan.",
-      "ohp_16sep": "Zelfde mechanisme, niet eerder gemeld: DATA zegt 70 kg terwijl hij 60×3 ×3 werkte met één single van 70 erna.",
-      "squat_25sep": "Zelfde mechanisme: DATA zegt 90 kg terwijl hij 80×4, 80×4, 90×4 deed."
-    },
-    "aanpak_3okt": "Niet in de pipeline gerepareerd — dat raakt de hele historiek en elke PR-vlag, en hoort een eigen beslissing van Bert te zijn. De uitgangscijfers van het aanloopplan zijn handmatig gecorrigeerd; zie aanloop_13okt._grondslag_cijfers."
-  },
-  "hertest_scope": "Bench, OHP en squat worden gemeten op di 13 okt. DEADLIFT GESCHRAPT (Bert, 10 okt 2026): laatst getrokken op 24 sep (60 kg), daarvoor 85 kg op 21 sep — negentien dagen zonder hinge. Een 3RM op een bewegingspatroon dat zo lang stilligt meet vooral risico en geen kracht, en de opzet is bij hem het gevoelige moment, niet de trek. Bench: zware single, doel op papier 105 maar realistisch venster 95–100 na deze aanloop. OHP: 3RM, doel 70 → 1RM 77. Squat: 3RM op gevoel zonder doelgetal; 90 × 5 ging schoon op vr 9 okt. Row wordt niet gemeten.",
   "hertest_datum": "2026-10-13",
   "hertest_datum_label": "di 13 okt",
   "blokoverzicht": {
@@ -602,27 +538,6 @@
         "noot_lang": "ma 12/10 primer · <b>di 13/10 krachtmeting bij Lotte</b>"
       }
     ]
-  },
-  "lotte_sessies": {
-    "_doel": "Bijhouden hoeveel sessies Bert met Lotte gehad heeft. Stond nergens, waardoor ik op 13 okt niet kon zeggen of het de tweede of de derde was.",
-    "sessies": [
-      {
-        "nr": 1,
-        "datum": "2026-07-16",
-        "wat": "Eerste sessie (Bert, 13 okt). Past bij de data: 16 jul is de enige dag in juli met de vier hoofdliften samen (squat 80 · deadlift 90 · bench 60 · row 50), allemaal ruim onder zijn werkgewicht van die week — deadlift 115 op 13 jul, bench 85 op 14 jul — met weinig sets en geen accessoirewerk. Dat profiel hoort bij een beoordelingssessie. Gevolgtrekking uit het patroon, niet uit een logregel."
-      },
-      {
-        "nr": 2,
-        "datum": "2026-08-20",
-        "wat": "1RM-kalibratie: squat 120 · bench 100 · deadlift 140, zware single op RPE 9. Oorspronkelijk gepland op 17 aug, verschoven naar 20 aug."
-      },
-      {
-        "nr": 3,
-        "datum": "2026-10-13",
-        "wat": "Gepland als krachtmeting (bench single, OHP 3RM, squat 3RM). Werd een gewone sessie van ±60 min (Bert, 13 okt): 15 min core-opwarming · squat 60×6, 80×6, 80×6 (drie werksets) · unipodale RDL met lege stang 20 kg · onderarmoefeningen · schouders en rug met elastiek · hip thrust op één en twee benen. Niet in Jefit gelogd; staat in bitfit-data/t3_log.json. De meting zelf is niet doorgegaan."
-      }
-    ],
-    "_overleg": "21 aug feedback van Lotte (startpercentage 80→70%, plafond 94→80-85%, repschema 3×4→3×3, core blijft in de deloadweek). Niet duidelijk of dat een sessie was of overleg. De 3RM-test van 22 aug (OHP, row) staat niet op haar naam."
   },
   "blok_fullbody": {
     "_bron": "Bert, 13 okt 2026; herzien 17 okt 2026 na een logica-doorlichting. Vervangt het phase-programma na de krachtmeting die een gewone sessie werd. Loopt tot het vertrek naar Colombia op 18 nov.",
