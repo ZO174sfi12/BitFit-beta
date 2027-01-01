@@ -28,7 +28,7 @@ Wat er in bitfit-data staat: `bitfit-data/LEESMIJ.md`. Overzicht van alle pagina
 | Pagina | Taak | Waar |
 |---|---|---|
 | BitFit Log | Doen: trainen en loggen, knop VERWERK | Claude-artefact |
-| Jaarlint 2027 | Sturen: jaar, meetpunten, plan tegenover meting | Claude-artefact |
+| Jaarlint 2027 | Sturen: jaar, meetpunten, plan tegenover meting. Leest `jaarlint.json` | Claude-artefact |
 | `index.html`, `bitstats.html` | STATS: zien wat er gebeurd is | GitHub (deze repo) |
 | `log-view.html` | LOGS: sessies per dag | GitHub |
 | `program.html` | PROGRAM: schema van het lopende blok | GitHub |
@@ -43,8 +43,9 @@ De details staan in de sectie "Nieuw systeem naast het oude (24 okt 2026)" hiero
 2. `python3 mnt/GYM/scripts/process_jefit.py --html mnt/BitFit-beta/index.html`
 3. `python3 mnt/GYM/scripts/build_sessions.py`
 4. Bij een schemawijziging: `build_plan.py`, `plan_current.json` in de database zetten, `check_program_consistency.py`.
-5. Committen in BitFit-beta en bitfit-data. Nooit pushen. Achtergebleven `.lock`-bestanden in `.git` hernoemen naar `stale-…`.
-6. Eindbericht: korte inhoudelijke feedback over de nieuwe data, de notities uit BitFit Log (rug, teen of onderarm altijd melden), REV n/3 en core thuis n/1.
+5. `python3 mnt/GYM/scripts/build_jaarlint.py --week`: schrijft `bitfit-data/jaarlint.json` (de cijfers van het dashboard Jaarlint, berekend uit de logs) en toont de regel over het jaarplan en het meetpunt van de komende week. Daarna enkel dat bestand in het artefact Jaarlint vervangen (`publish_files`, `as: jaarlint.json`); `index.html` van het dashboard blijft staan.
+6. Committen in BitFit-beta en bitfit-data. Nooit pushen. Achtergebleven `.lock`-bestanden in `.git` hernoemen naar `stale-…`.
+7. Eindbericht: korte inhoudelijke feedback over de nieuwe data, de notities uit BitFit Log (rug, teen of onderarm altijd melden), REV n/3 en core thuis n/1.
 
 ---
 
@@ -222,6 +223,7 @@ De details staan in de sectie "Nieuw systeem naast het oude (24 okt 2026)" hiero
 - **Rug en kracht B (26 dec)** — onderrug geïrriteerd bij deadlift 60 kg: overrides 28/12 t/m 25/1 in `blok_fullbody.bijsturing` (squat 70 → 82,5 → 90, deadlift 2/1 60 verhoogd), alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B kreeg `cable_face_pull` (in plaats van elastiek) en `leg_curl_seated`, ±65 min. Nieuwe sleutels in `LOG_KEYS`: `chest_supported_row` (50 kg = 25 per kant, niet vergelijken met cable row), `leg_press`, `leg_curl_seated`, `cable_face_pull`. Backups `*_2026-12-26.*`.
 - **Techniekmetingen uit video (26 dec)** — `GYM/scripts/videometing.py` meet, resultaten in `bitfit-data/techniek/`, opname-configs in `techniek/config/`. LOGS toont één regel per opname onder de lift (datum + sessie + lift), niet op STATS. Video's nooit in Git.
 - **Indeling 2027 (1 jan 2027)** — jaarplan in `bitfit-data/jaarplan_2027.json` (blokken, subblokken, meetpunten met voorspelling en oordeel, doelen); metingen in `bitfit-data/metingen/` (`tests.json`, `video_2026.jsonl`, `testlopen.json`, `meldingen.json`). Na een meetpunt: meting en oordeel invullen in het planbestand, het dashboard Jaarlint en het leesdocument; een voorspelling nooit stil aanpassen. `program_config.json` telt nog 27 sleutels; 22 oude staan in `program_config_archief_2026.json`. `check_program_consistency.py` leest de docx enkel met `--docx` (backup `GYM/scripts/_backup/check_program_consistency_2027-01-01.py`).
+- **Jaarlint uit de logs (1 jan 2027)** — `GYM/scripts/build_jaarlint.py` bouwt `bitfit-data/jaarlint.json` uit `jaarplan_2027.json` (blokken, meetpunten, `dashboard` met de vaste delen), `sessions.jsonl` (zwaarste werkset per dag voor de vier lifts), `manual_activities.json` en `zone2_test.json` (lopen), `metingen/testlopen.json` en `GYM/health/archief.csv` (vetmassa als weekgemiddelde). Het dashboard (slug 93a91e53-1ff5-418d-a8dd-ba81a805e100) haalt dat bestand op en heeft een ingebouwde terugval. De zondagtaak draait het script en vervangt het bestand in het artefact. Voorspellingen, oordelen, doelen en de statusregel staan in `jaarplan_2027.json` en wijzigen enkel in een gesprek met Bert.
 
 ---
 
