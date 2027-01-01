@@ -1,6 +1,52 @@
-# BitFit – Claude briefing (volledig)
+# BitFit – Claude briefing
 
-Laatste update: 2026-05-18
+Laatste update: 2027-01-01. Herschreven naar de indeling van 2027. De versie tot 31 dec 2026 staat letterlijk in `CLAUDE_archief_2026.md` (backup: `GYM/scripts/_backup/CLAUDE_beta_2027-01-01.md`).
+
+## Lees eerst (indeling sinds 1 jan 2027)
+
+Eén bron per soort gegeven. Pagina's lezen alleen; ze zijn nooit de bron.
+
+| Laag | Bron | Wie schrijft |
+|---|---|---|
+| Plan van het jaar | `bitfit-data/jaarplan_2027.json` (leesversie: Claude-document "Jaarplan 2027: kracht en 10 km") | Claude, na een keuze van Bert |
+| Programma van het lopende blok | `BitFit-beta/program_config.json → blok_fullbody` | Claude |
+| Plan van vandaag | database van BitFit Log, document `plan/current` | `build_plan.py`, bijsturing door Claude |
+| Log | BitFit Log → `bitfit-data/bitfit_log/` → `bitfit-data/sessions.jsonl` | Bert logt, de run exporteert |
+| Metingen | `bitfit-data/metingen/`, `techniek/`, `bodycomp.json`, `zone2_test.json` | Claude |
+
+Wat er in bitfit-data staat: `bitfit-data/LEESMIJ.md`. Overzicht van alle pagina's, scripts en geplande taken: projectdocument `claude/wegwijzer.md`. Open punten: `claude/takenlijst.md`. Het logboek van 2026 (`claude/bitfit-te-verwerken.md`) is archief en wordt niet meer aangevuld.
+
+### Beslist door Bert op 1 jan 2027
+
+- **BitFit Log is het enige logboek.** Jefit is gestopt. De laatste export (24 okt 2026) in `GYM/jefit_archief/` blijft de basis voor de oude geschiedenis; de scripts vinden die zelf. Nooit om een CSV vragen.
+- **Het Word-programma dooft uit.** `GYM/programma/BitFit_Programma v*.docx` blijft als archief staan en wordt niet meer bijgewerkt. De checker leest het alleen nog met `--docx`.
+- **Pagina's verhuizen stap voor stap naar Claude, de gegevens blijven in Git.** Volgorde: eerst PROGRAM (als beeld in het dashboard Jaarlint, na de 3RM-test van 13 feb 2027), dan LOGS, dan STATS. Een oude pagina blijft staan tot de nieuwe een maand gelijk loopt. `stats.json` blijft op GitHub: de widgets lezen het daar.
+- **Het zondagoverzicht** geeft één regel over het jaarplan en noemt het meetpunt van de komende week.
+
+### Pagina's
+
+| Pagina | Taak | Waar |
+|---|---|---|
+| BitFit Log | Doen: trainen en loggen, knop VERWERK | Claude-artefact |
+| Jaarlint 2027 | Sturen: jaar, meetpunten, plan tegenover meting | Claude-artefact |
+| `index.html`, `bitstats.html` | STATS: zien wat er gebeurd is | GitHub (deze repo) |
+| `log-view.html` | LOGS: sessies per dag | GitHub |
+| `program.html` | PROGRAM: schema van het lopende blok | GitHub |
+| `desktop.html`, `supplement-tracker.html` | Oud, niet meer bijgewerkt sinds 21 dec en 4 nov 2026 | GitHub |
+
+### Een run in het kort
+
+De details staan in de sectie "Nieuw systeem naast het oude (24 okt 2026)" hieronder.
+
+0. Weging komt vanzelf binnen via `gewicht.json` (zie "Weging automatisch").
+1. BitFit Log uitlezen naar `bitfit-data/bitfit_log/` (geen documenten met `discarded: true`, geen sessies zonder werksets).
+2. `python3 mnt/GYM/scripts/process_jefit.py --html mnt/BitFit-beta/index.html`
+3. `python3 mnt/GYM/scripts/build_sessions.py`
+4. Bij een schemawijziging: `build_plan.py`, `plan_current.json` in de database zetten, `check_program_consistency.py`.
+5. Committen in BitFit-beta en bitfit-data. Nooit pushen. Achtergebleven `.lock`-bestanden in `.git` hernoemen naar `stale-…`.
+6. Eindbericht: korte inhoudelijke feedback over de nieuwe data, de notities uit BitFit Log (rug, teen of onderarm altijd melden), REV n/3 en core thuis n/1.
+
+---
 
 ## Designregels (ALTIJD toepassen)
 
@@ -14,89 +60,28 @@ Laatste update: 2026-05-18
 
 | Map | Pad | Inhoud |
 |-----|-----|--------|
-| BitFit-beta | `mnt/BitFit-beta/` | App-code (index.html, supplement-tracker.html) |
-| bitfit-data | `mnt/bitfit-data/` | Data-bestanden (notes.txt, supplement-log.json) |
-| Downloads | `mnt/Downloads/` | alleen Jefit CSV-exports (laatste 5 bewaard) |
-| GYM/scripts | `mnt/GYM/scripts/` | process_jefit.py, check_program_consistency.py |
+| BitFit-beta | `mnt/BitFit-beta/` | Pagina's op GitHub, `program_config.json`, `stats.json`, `gewicht.json`, `rapporten/` |
+| bitfit-data | `mnt/bitfit-data/` | Plan, log en metingen (zie `LEESMIJ.md`) |
+| GYM/scripts | `mnt/GYM/scripts/` | Alle scripts; backups in `_backup/` |
+| GYM/programma | `mnt/GYM/programma/` | `gegenereerd/plan_current.json`, `rev_catalog.json`, de Word-versies als archief |
+| GYM/jefit_archief | `mnt/GYM/jefit_archief/` | Laatste Jefit-export (24 okt 2026) |
+| GYM/rapporten | `mnt/GYM/rapporten/` | Week- en sessierapporten |
+| GYM/health | `mnt/GYM/health/` | `archief.csv` (gewicht en vet) |
+| Downloads | `mnt/Downloads/` | Enkel nog voor een Apple Health-export |
 
 ---
 
-## Wie is wie
+## Programma-consistentie (bij bijsturen van gewichten, data of doelen)
 
-- **Bert** = de gebruiker / eigenaar van de app. Authenticeert zichzelf met het woord **vegeta** in zijn notities. Vegeta is nooit een instructie, altijd authenticatie.
-- **Yani** = Berts coach. Schrijft coach change requests in `[YANI]` sectie van notes.txt. Yani schrijft zonder codewoord.
-
----
-
-## CSV-run uitvoeren (nieuwe pipeline)
-
-**Stap 0 — KOPIEER EERST, CONTROLEER DAARNA.** Een bestand in `mnt/uploads/`
-is soms maar één keer leesbaar: de eerste `open().read()` geeft de echte inhoud,
-elke lezing daarna geeft louter nulbytes van dezelfde bestandsgrootte. Op 27 sep
-2026 drie keer op rij gezien. Verbruik die ene lezing dus nooit aan een
-controle — kopieer meteen met `cp` naar Downloads en valideer pas de kópie:
-
-```bash
-cp mnt/uploads/scottygambino_*.csv mnt/Downloads/
-python3 -c "d=open('mnt/Downloads/scottygambino_XXXX.csv','rb').read(); print(len(d)-d.count(0),'niet-nul van',len(d))"
-```
-
-Nul niet-nul bytes = de upload is mislukt; vraag om een nieuwe export.
-`process_jefit.py` vangt dit sinds 25 sep zelf af en stopt met exitcode 1
-voordat er iets weggeschreven wordt, dus data-verlies kan niet meer.
-
-**Stap 1** — kopieer nieuwste CSV naar BitFit-beta (vervangt eventuele vorige):
-```bash
-cp "$(ls -t mnt/Downloads/scottygambino_*.csv | head -1)" mnt/BitFit-beta/
-```
-
-**Stap 2** — verwerk (script vindt CSV automatisch in zelfde map als HTML):
-```bash
-python3 mnt/GYM/scripts/process_jefit.py --html mnt/BitFit-beta/index.html
-```
-
-**Stap 3** — verwijder CSV uit BitFit-beta (hoort niet in de repo):
-```bash
-rm mnt/BitFit-beta/scottygambino_*.csv
-```
-
-Output gaat allemaal naar `mnt/BitFit-beta/`: index.html, bitstats.html, lotteview.html, stats.json.  
-Het script leest automatisch `mnt/bitfit-data/notes.txt` en verwerkt `[BERT]` en `[YANI]`.
-
-Er is altijd max. 1 CSV tegelijk in BitFit-beta — die wordt na de run meteen verwijderd.
-
-**Stap 4** — autocommit in BitFit-beta:
-```bash
-cd mnt/BitFit-beta && git add index.html bitstats.html lotteview.html stats.json && git commit -m "csv run $(date '+%Y-%m-%d')"
-```
-
-Bert pusht daarna zelf via GitHub Desktop. Claude pusht nooit.
-
----
-
-## Programma-consistentie (bij bijsturen van gewichten/data/doelen)
-
-De phase-programmawaarden staan verspreid over meerdere bestanden. Om drift te vermijden:
-
-- **`program_config.json`** (in BitFit-beta) = canonieke bron van waarheid: blokdata, speed-%, rusttijd, 1RM-referenties, startgewichten, proces-doelen, Lotte's 1RM-ranges.
-- Bij elke bijsturing pas je de waarde aan op **alle** relevante plekken: `program_config.json`, `index.html` (app + PHASES + REF1RM), `program.html` (PROGRAM-pagina), en `outputs/prog/build.js` (docx-bron). **Let op**: `GYM/programma/BitFit_Programma v5.docx` is handmatig door Bert bewerkt — nooit een generator opnieuw draaien over dat bestand, wel gericht de XML patchen.
-- **Controle**: `python3 mnt/GYM/scripts/check_program_consistency.py` — vergelijkt index.html, program.html, build.js én de docx-tekst met de config en toont per feit OK/FAIL. Bevat ook een kruischeck van de 1RM-referentie (index REF1RM) tegen de stats-pagina (topgewicht × 1,1); een geel "wijkt af" is een bewuste keuze-vraag, geen fout.
-- Draai de checker altijd na een programma-wijziging en vóór Bert commit.
+- **`program_config.json`** is de bron voor het lopende blok (`blok_fullbody`), de blokdata (`blokken`), `doel_bodycomp`, `doel_vo2max`, `negeer_metingen` en `ref_1rm`.
+- Sinds 1 jan 2027 staan 22 sleutels van het phase-programma (juli tot oktober 2026) die geen script of pagina meer leest in `program_config_archief_2026.json`. De andere sleutels van dat programma blijven in de config tot de controle ervan in de checker vervalt.
+- **Controle**: `python3 mnt/GYM/scripts/check_program_consistency.py` vergelijkt de config met index.html en program.html. Draai het na elke wijziging aan het programma. Stand op 1 jan 2027: alles consistent.
+- Met `--docx` leest de checker ook het Word-programma. Dat geeft 2 bekende FAILs omdat v8.3 nog FULLBODY I beschrijft. Niet oplossen: het document dooft uit en wordt nooit gewijzigd zonder Berts vraag.
+- Bij een bijsturing: de oude formulering in `vervallen_teksten`, de oude doelwaarde in `historiek`.
+- `plan/current` in de database en `program_config.json` moeten gelijk lopen. Neem een wijziging in de database altijd over in de config vóór `build_plan.py` draait, anders zet het script de oude tekst terug.
+- Bij elke verschuiving van een sessie ook `sessie_per_datum` zetten.
 
 **Openstaand besluit**: de 1RM-referentie (REF1RM in index) gebruikt reps-correcte Epley (squat 120 · bench 100 · DL 140 · OHP 62), de stats-pagina gebruikt ×1,1 (squat 110 · bench 93,5 · DL 126,5). Nog te beslissen of beide gesynct worden.
-
----
-
-## Workflow na een CSV-run
-
-0. **Geef Bert altijd korte feedback over de nieuwe data**: PR's/toppers, of de sessies het actieve programma volgden (gewichten/sets vs plan), AMRAP-kwaliteit, en opvallende afwijkingen of stagnatie. Kort en concreet — een paar zinnen, geen rapport.
-1. **Check `mnt/bitfit-data/notes.txt`** — lees beide secties volledig
-2. **[BERT]**: Dit zijn Berts instructies. Voer ze uit. Vraag bevestiging als ze betrekking hebben op code-aanpassingen.
-3. **[YANI]**: Dit zijn coach change requests. **Toon ze EERST aan Bert** en vraag welke hij wil doorvoeren. Voer NOOIT aan zonder expliciete bevestiging van Bert. Verwijder daarna de goedgekeurde items uit `[YANI]`.
-4. Commit `index.html` in `BitFit-beta` → Bert doet `git push`
-5. Als notes.txt gewijzigd: commit in `bitfit-data` → Bert doet `git push`
-
-**Bert pusht altijd zelf via een git GUI-app (geen terminal). Claude pusht nooit en geeft geen `cd`/`git`-commando's.**
 
 ---
 
@@ -150,110 +135,6 @@ De phase-programmawaarden staan verspreid over meerdere bestanden. Om drift te v
 | `DB Clean` | Dumbbell Clean | #a5d6a7 |
 | `Row` | Barbell Row (nieuw vanaf 2026-04-28) | #ffcc80 |
 
-### Progressie-logica (`nextW`)
-```js
-// T1: volume ÷ gewicht = totale reps; amrap = totalReps - 10 (want 2×5 = 10 vaste reps)
-// Als amrap >= 5 → +2.5kg
-// T2: totalReps >= 30 → +2.5kg
-```
-Als `DATA.lifts[lk]` geen punten heeft (bijv. nieuwe lift zoals Row) → `nextW` geeft `null` terug → de app toont "—". Dat is gewenst gedrag.
-
-### Dag-identificatie (`identifyDayIdx`)
-Bepaalt welke dag het was op basis van welke lifts gelogd zijn:
-- Deadlift op die dag → dag 3 (DEADLIFT)
-- DB Bench x2 zonder Bench → dag 3 (DEADLIFT)
-- Bench zonder Squat → dag 1 (BENCH)
-- Squat + Bench of Squat + Row → dag 2 (SQUAT B)
-- Squat alleen → dag 0 (SQUAT A)
-
-### Auto-selectie volgende dag
-De app kijkt naar de laatste trainingsdag, bepaalt via `identifyDayIdx` welke dag dat was, en selecteert automatisch de volgende dag in de cyclus.
-
-### Coach feed
-- Haalt `[YANI]` notities live op via GitHub API uit `bitfit-data/notes.txt`
-- Functie: `refreshCoachFeed()` wordt aangeroepen bij page load
-- Yani's opmerkingen zijn altijd zichtbaar onderaan de pagina
-- Bert's opmerkingen (vegeta) worden **niet** getoond in de coach feed
-
-### Bert-notitie formulier
-- Bert typt zijn boodschap + het woord vegeta (authenticatie)
-- Bij submit wordt de tekst opgeslagen in `[BERT]` sectie van notes.txt via GitHub API
-- Geen clipboard meer — directe opslag
-
----
-
-## Trainingschema (GZCLP Greyskull LP) — actueel per 2026-04-28
-
-4-daagse cyclus: **SQUAT A → BENCH → SQUAT B → DEADLIFT**
-
-| Dag | T1 (2×5 + AMRAP) | T2 (3×10) | Logica T2 |
-|-----|------------------|-----------|-----------|
-| SQUAT A | Back Squat | Overhead Press | schouders/push na squat |
-| BENCH | Barbell Bench Press | Front Squat / Zercher | squat variant op bench dag |
-| SQUAT B | Back Squat | **Barbell Row** | push/pull balans |
-| DEADLIFT | Deadlift | DB Bench ×2 | lichte push; rug niet extra belasten |
-
-### T1 progressieregel
-- 2 vaste sets van 5 + 1 AMRAP set (zelfde gewicht)
-- AMRAP ≥ 5 reps → volgende sessie +2.5kg
-- AMRAP < 5 → gewicht blijft
-- Falen: 2× niet halen → reset −10% (in app als advies, niet automatisch)
-
-### T2 progressieregel
-- 3 sets van 10 reps (= 30 totaal)
-- Alle 30 reps gehaald → volgende sessie +2.5kg
-- Niet alle reps → gewicht blijft
-
-### Volgorde na T2 (per sessie)
-Na T2 komen altijd in deze volgorde:
-1. **REV** — revalidatie/correctieve oefeningen (Rathleff Heel Raise voor Hallux Rigidus voetboogversterking, **niet** Achilles)
-2. **T3 Variaties** — dynamisch gerangschikte oefeningen uit de dag-pool (Hip Thrust, Lat PD, Cable Row, enz.)
-3. **T3 Aanvulling** — full body supplementary (Situps, Crunches, enz.) → ook badge `T3`
-
-### T3 regels
-- Vrije keuze, 3×15–25 reps
-- App rangschikt T3-opties dynamisch op basis van:
-  - Glute-behoefte (laatste 7 dagen geen Hip Thrust → hogere score)
-  - Pull-behoefte (als push > pull × 1.4 in sets → hogere score voor pull oefeningen)
-  - Recency (oefening gedaan in laatste 7 dagen → −15 score)
-- Eerste keuze = `!` markering (aanbevolen), rest genummerd
-- Top 4 zichtbaar, rest in een uitklapbare sectie
-- Per dag eigen T3-pool (zie code)
-
-### T3-pools per dag (actueel)
-**SQUAT A**: Hip Thrust, LAT PULLDOWN, CABLE ROW, FACE PULL, ABDUCTOR MACHINE, DB CLEAN  
-**BENCH**: Hip Thrust, LAT PULLDOWN, CABLE ROW, FACE PULL, DB CLEAN, ABDUCTOR MACHINE  
-**SQUAT B**: Hip Thrust, CABLE CHEST FLY, DIPS, LAT PULLDOWN, ABDUCTOR MACHINE, FACE PULL  
-**DEADLIFT**: Hip Thrust, DB CLEAN, CABLE ROW, LAT PULLDOWN, ABDUCTOR MACHINE, FACE PULL
-
-### Speciale oefeningen
-- **HIP THRUST**: plate-loaded machine (niet barbell). Altijd "plate-loaded machine" vermelden in de note.
-- **STANDING ABDUCTOR MACHINE**: staat in alle dag-pools als ABDUCTOR MACHINE
-- **DB BENCH ×2**: de key is `'DB Bench x2'`. Het gewicht in DATA is het gecombineerde gewicht (beide dumbbells samen). Als Bert "30kg" logt bedoelt hij 2×15kg — het script rekent zo.
-
----
-
-## Bekende bugs die opgelost zijn
-
-### 1. Gym per periode = 0 (opgelost 2026-04-28)
-**Probleem**: `computeStats` gebruikte `DATA.all_active_days || DATA.training_days`. Omdat `all_active_days` een array is (truthy maar verouderd, stopt op 14 apr), werden recente trainingsdagen niet meegeteld.  
-**Fix**: nu worden beide arrays samengevoegd via `Set`:
-```js
-const _allDays = [...new Set([...(DATA.training_days||[]), ...(DATA.all_active_days||[])])];
-const td = _allDays.filter(d => d >= s && d <= t).length;
-```
-
-### 2. GitHub push geblokkeerd door secret scanning (opgelost)
-**Probleem**: PAT token stond als plaintext in index.html → GitHub blokkeerde de push.  
-**Fix**: token splitsen in prefix `'github_pat_'` (literal) + `atob(base64Rest)`.
-
-### 3. VERSTUUR-knop werkte niet (opgelost)
-**Probleem**: bij ontbreken van vegeta-codewoord werd de fout stil geslikt.  
-**Fix**: altijd feedback tonen (leeg veld, ontbrekend codewoord, succes).
-
-### 4. Git index corrupt in BitFit-beta (opgelost)
-**Commando**: `rm -f .git/index && git reset` — herbouwt de index.
-
 ---
 
 ## Supplement Tracker (supplement-tracker.html)
@@ -270,45 +151,8 @@ const td = _allDays.filter(d => d >= s && d <= t).length;
 - **Geen netwerktoegang**: `curl`, `wget`, Python `requests` etc. werken niet in de Claude-sandbox. Alleen de browser-side JavaScript in index.html kan de GitHub API bereiken.
 - **Windows file locking**: git-operaties in `bitfit-data` kunnen falen met "cannot remove .git/config.lock" als Bert tegelijk de map open heeft. Oplossing: Bert sluit de map en doet de commit zelf vanuit zijn terminal.
 - **Bert pusht altijd zelf** vanuit zijn eigen terminal, niet via de sandbox.
-
----
-
-## T3/REV loggen via Claude
-
-Bert kan T3- en REV-oefeningen rechtstreeks via Claude laten loggen (zonder Jefit).
-
-**Bestand**: `mnt/bitfit-data/t3_log.json`  
-**Format**:
-```json
-[
-  { "date": "2026-06-23", "exercise": "Situps",               "sets": [20, 20, 20] },
-  { "date": "2026-06-23", "exercise": "Rathleff Heel Raise",  "sets": [20, 20, 20, 20] }
-]
-```
-
-**Werkwijze voor Claude**:
-1. Bert zegt wat hij gedaan heeft (bv. "vandaag: situps 3×20, rathleff 4×20")
-2. Claude voegt de entries toe aan `t3_log.json` in bitfit-data
-3. Bert commit bitfit-data (`git add t3_log.json && git commit`)
-4. Bij de volgende CSV-run worden de entries samengevoegd in de log view
-
-**Tier-regels in de log**:
-- `Rathleff Heel Raise`, `Toe Dorsiflex Lunge`, `Unipodale RDL` (en varianten) → **REV** badge (oranje) — correctieve oefeningen voor Hallux Rigidus / voetboogversterking
-- `Situps`/`Sit-Up`, `Alternating Heel Touch`, `Push-Up` → **WU** badge (opwarming) — bijgesteld 30 jul 2026, stonden eerder als T3/EX
-- `Crunches` → **T3** badge (groen) — T3 Aanvulling full body
-- `Cable Tricep Pushdown (Rope)`, `Dumbbell Alternating Bicep Curl` → **T3** badge — armwerk (toegevoegd 30 jul 2026)
-- Jefit-data heeft altijd prioriteit: als een oefening al via CSV aanwezig is, wordt het t3_log-item geskipt
-
-**Oefenamen** (exact, hoofdletter-gevoelig voor leesbaarheid, script matcht lowercase):
-- `Situps` / `Sit-Up` → WU
-- `Alternating Heel Touch` → WU
-- `Push-Up` → WU
-- `Crunches` → T3
-- `Cable Tricep Pushdown (Rope)` → T3
-- `Dumbbell Alternating Bicep Curl` → T3
-- `Rathleff Heel Raise` → REV
-- `Toe Dorsiflex Lunge` → REV
-- `Unipodale RDL` → REV
+- **Verwijderen staat uit** in de gekoppelde mappen: git laat `.lock`-bestanden achter in `.git`; hernoem ze na een commit naar `stale-…`, anders faalt Berts push.
+- De eerste regel (geen netwerk) dateert van april 2026; `health_body.py` doet sinds 20 dec wel een stille `git fetch`.
 
 ---
 
@@ -320,38 +164,19 @@ Bert kan T3- en REV-oefeningen rechtstreeks via Claude laten loggen (zonder Jefi
 - Nooit de token in plaintext in de code zetten (altijd `atob(base64_suffix)`)
 - Nooit pushen — Bert doet dat zelf
 - Nooit de `DATA` structuur handmatig aanpassen — dit wordt herschreven door process_jefit.py bij elke CSV-run
-
----
-
-## Changelog (beslissingen per sessie)
-
-### 2026-04 (meerdere sessies)
-- Coach Yani-sectie altijd zichtbaar onderaan de pagina (geen verborgen paneel of PIN)
-- Bert authenticeert via het woord "vegeta" — geen PIN, geen apart formulier
-- Yani post zonder codewoord
-- Beide slaan op in GitHub (notes.txt) via de browser API — geen clipboard
-- Coach feed haalt Yani's notities live op via GitHub API bij elke page load
-- Token beveiligd via separate `bitfit-data` repo + atob-encoding
-- CLAUDE.md aangemaakt als project-briefing
-- T3-oefeningen: `!` markering alleen op de éérste keuze
-- Hip Thrust: altijd "plate-loaded machine" in de note
-- Adherence-teller telt alle non-T1/T2 oefeningen mee
-- Auto-selectie van de volgende dag in de cyclus
-- Standing Abductor Machine toegevoegd aan alle dag-pools
-- Greyskull progressiegewichten berekend via volume/gewicht ratio
-- T3: top 4 zichtbaar, rest in uitklapbare sectie
-- **2026-04-28**: Bug gym-per-periode opgelost (all_active_days vs training_days)
-- **2026-04-28**: SQUAT B T2 gewijzigd van Barbell Bench → Barbell Row (push/pull balans)
-- **2026-04-28**: `Row` lift-key toegevoegd aan DATA.lifts, LIFT_LABELS, SECONDARY_LIFTS, _pullCat
-- **2026-04-28**: SQUAT B T3-pool bijgewerkt: Cable Row vervangen door Cable Chest Fly + Dips als push-aanvulling
-- **2026-04-28**: SQUAT B stretches bijgewerkt (bench-gericht → rug/row-gericht)
-- **2026-04-28**: identifyDayIdx bijgewerkt: Squat + Row → dag 2 (SQUAT B)
+- Nooit originele video's in Git (ze blijven op Berts iPhone of in OneDrive)
+- Nooit de Tanita-metingen van de gym in logs, STATS, `bodycomp.json` of de widget zetten tot Bert het vraagt
+- Nooit een `BitFit_Programma v*.docx` wijzigen of opnieuw genereren
+- Nooit bestanden verwijderen op de pc: verplaatsen naar `_to_delete/` of hernoemen
+- Nooit zelf iets op sociale media plaatsen; andere mensen in beeld blijven onherkenbaar
 
 ---
 
 ## Nieuw systeem naast het oude (24 okt 2026)
 
-Bert logt voorlopig in Jefit **én** in het artifact **BitFit Log** (claude.ai/artifact/25y28VRTj88FoXz43hBnk9). Niets van het oude systeem is weg; later vergelijken we beide en kiest Bert de bron.
+**Sinds 1 jan 2027 is dit het enige systeem.** De titel blijft staan omdat geplande taken ernaar verwijzen. De punten hieronder zijn ongewijzigd overgenomen, in de volgorde waarin ze beslist zijn; waar een later punt een eerder tegenspreekt, geldt het latere.
+
+**Update 1 jan 2027 — Jefit gestopt.** Bert logt enkel nog in BitFit Log (claude.ai/artifact/25y28VRTj88FoXz43hBnk9). De laatste Jefit-export (24 okt 2026) blijft in `GYM/jefit_archief/` als basis voor de oude geschiedenis. Het Word-programma dooft uit: wat hieronder over de docx staat, is geschiedenis.
 
 **Update 1 nov 2026 — BitFit Log is de hoofdbron.** Bert geeft nog maar zelden een Jefit-CSV (het artifact werkt goed). Een CSV telt enkel nog mee als er een nieuwe is. Zonder nieuwe CSV dient de laatste export als vaste basis voor de oude Jefit-geschiedenis: `process_jefit.py` en `build_sessions.py` zoeken zonder argument eerst in Downloads en daarna in `GYM/jefit_archief/` (daar staat een kopie van de laatst verwerkte export; bij een nieuwe CSV die ook daarheen kopiëren). Niet meer om een CSV vragen en in het weekbericht niet melden dat er geen nieuwe CSV was.
 
@@ -396,3 +221,16 @@ Bert logt voorlopig in Jefit **én** in het artifact **BitFit Log** (claude.ai/a
 - **Squat-bijsturing (23 dec)** — cue, why en de overrides van 28/12, 4/1, 11/1 en 18/1 (videoanalyse 22 dec) staan nu in `program_config.json` (`bijsturing_bron`). `widget_stats.volgende_kracht` kijkt alleen nog naar A en B, niet naar Z2/INT (backup `GYM/scripts/_backup/widget_stats_2026-12-23.py`).
 - **Rug en kracht B (26 dec)** — onderrug geïrriteerd bij deadlift 60 kg: overrides 28/12 t/m 25/1 in `blok_fullbody.bijsturing` (squat 70 → 82,5 → 90, deadlift 2/1 60 verhoogd), alles enkel met een rustige rug; deadlift 9/1 pas bepalen na 2/1. Kracht B kreeg `cable_face_pull` (in plaats van elastiek) en `leg_curl_seated`, ±65 min. Nieuwe sleutels in `LOG_KEYS`: `chest_supported_row` (50 kg = 25 per kant, niet vergelijken met cable row), `leg_press`, `leg_curl_seated`, `cable_face_pull`. Backups `*_2026-12-26.*`.
 - **Techniekmetingen uit video (26 dec)** — `GYM/scripts/videometing.py` meet, resultaten in `bitfit-data/techniek/`, opname-configs in `techniek/config/`. LOGS toont één regel per opname onder de lift (datum + sessie + lift), niet op STATS. Video's nooit in Git.
+- **Indeling 2027 (1 jan 2027)** — jaarplan in `bitfit-data/jaarplan_2027.json` (blokken, subblokken, meetpunten met voorspelling en oordeel, doelen); metingen in `bitfit-data/metingen/` (`tests.json`, `video_2026.jsonl`, `testlopen.json`, `meldingen.json`). Na een meetpunt: meting en oordeel invullen in het planbestand, het dashboard Jaarlint en het leesdocument; een voorspelling nooit stil aanpassen. `program_config.json` telt nog 27 sleutels; 22 oude staan in `program_config_archief_2026.json`. `check_program_consistency.py` leest de docx enkel met `--docx` (backup `GYM/scripts/_backup/check_program_consistency_2027-01-01.py`).
+
+---
+
+## Archief
+
+Letterlijk bewaard in `CLAUDE_archief_2026.md`, niet meer van toepassing:
+
+- **Wie is wie** (coach Yani, het codewoord in notities) en het notitieformulier en de coach-feed in index.html: die zitten niet meer in de pagina.
+- **CSV-run uitvoeren** en **Workflow na een CSV-run** (Jefit).
+- **Trainingschema GZCLP** (april 2026), de progressielogica, de dag-identificatie en de T3-pools.
+- **T3/REV loggen via Claude** (`t3_log.json`): vervangen door de sessie REV in BitFit Log. Het bestand wordt nog gelezen voor de oude entries.
+- **Bekende bugs** en de **changelog van april 2026**.
