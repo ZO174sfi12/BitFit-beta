@@ -900,12 +900,12 @@
          "reps": "8–12",
          "rest": 60,
          "load": true,
-         "w": 4,
+         "w": 6,
          "repStep": {
           "top": 12,
           "kg": 1
          },
-         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
+         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 1 kg erbij en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan."
         },
         {
          "key": "cable_row",
@@ -1092,7 +1092,7 @@
       {
        "items": [
         {
-         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 5 kg en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan.",
+         "cue": "Elke sessie één herhaling meer per set, tot 3 × 12. Dan 1 kg erbij en terug naar 3 × 8. Pijn hoogstens licht en de ochtend erna weg, anders blijf je staan.",
          "hint": "3–4 tellen laten zakken",
          "key": "wrist_ext_ecc",
          "load": true,
@@ -1104,7 +1104,7 @@
          "reps": "8–12",
          "rest": 0,
          "sets": 3,
-         "w": 4
+         "w": 6
         },
         {
          "cue": "Touw op ooghoogte, duimen naar je toe. Trek naar je voorhoofd, ellebogen hoog en wijd, 1 tel vast, 2 tellen terug. Romp stil. Kabel bezet: pull-apart met het elastiek.",
@@ -2322,6 +2322,9 @@
     "Brede stang",
     "MAG-greep"
    ]
+  },
+  "historiek_bijwerk": {
+   "wrist_ext_ecc": "Tot 2 jan 2027: start 4 kg, na 3 × 12 naar 5 kg. Bert deed al 6 kg × 8 en koos op 2 jan: 6 kg, 3 × 8, opbouwen tot 3 × 12, dan 7 kg."
   }
  },
  "doel_bodycomp": {
