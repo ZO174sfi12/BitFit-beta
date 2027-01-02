@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T19:30:15",
-  "weight": 86.5,
-  "weight_date": "2026-12-29",
-  "training_days_total": 203,
-  "last_training_day": "2026-12-30",
+  "updated": "2027-01-02T12:33:41",
+  "weight": 85.9,
+  "weight_date": "2026-12-31",
+  "training_days_total": 204,
+  "last_training_day": "2027-01-02",
   "lifts": {
     "Squat": {
       "last_date": "2026-12-30",
@@ -13,9 +13,9 @@
       "pr_weight": 120.0
     },
     "Deadlift": {
-      "last_date": "2026-12-26",
+      "last_date": "2027-01-02",
       "last_weight": 60.0,
-      "last_volume": 180.0,
+      "last_volume": 900.0,
       "pr": false,
       "pr_weight": 140.0
     },
@@ -34,16 +34,16 @@
       "pr_weight": 72.0
     },
     "OHP": {
-      "last_date": "2026-12-30",
-      "last_weight": 60.0,
-      "last_volume": 610.0,
+      "last_date": "2027-01-02",
+      "last_weight": 57.5,
+      "last_volume": 637.5,
       "pr": false,
       "pr_weight": 70.0
     },
     "Lat PD": {
-      "last_date": "2026-12-26",
+      "last_date": "2027-01-02",
       "last_weight": 40.0,
-      "last_volume": 1200.0,
+      "last_volume": 1440.0,
       "pr": false,
       "pr_weight": 70.0
     },
@@ -168,8 +168,8 @@
     }
   },
   "widget": {
-    "generated": "2027-01-01T20:27:20",
-    "date": "2027-01-01",
+    "generated": "2027-01-02T12:33:42",
+    "date": "2027-01-02",
     "weight": {
       "last": 85.9,
       "last_date": "2026-12-31",
@@ -236,13 +236,13 @@
           "kg": 85.9
         }
       ],
-      "stale_days": 1,
+      "stale_days": 2,
       "ignored": [
         "2026-12-12"
       ],
-      "plan_kg": 86.02,
+      "plan_kg": 85.99,
       "plan_start_kg": 86.5,
-      "vs_plan_kg": 0.58
+      "vs_plan_kg": 0.61
     },
     "goal": {
       "end_kg": 83,
@@ -262,7 +262,7 @@
         "A": "2027-02-08",
         "B": "2027-02-13"
       },
-      "days_to_test": 38
+      "days_to_test": 37
     },
     "schedule": {
       "MA": "Kracht A",
@@ -274,16 +274,11 @@
       "ZO": "Kickboksen"
     },
     "today": {
-      "date": "2027-01-01",
-      "day": "VR",
-      "plan": "Rust"
+      "date": "2027-01-02",
+      "day": "ZA",
+      "plan": "Kracht B"
     },
     "next_days": [
-      {
-        "date": "2027-01-02",
-        "day": "ZA",
-        "plan": "Kracht B"
-      },
       {
         "date": "2027-01-03",
         "day": "ZO",
@@ -308,6 +303,11 @@
         "date": "2027-01-07",
         "day": "DO",
         "plan": "Kickboksen"
+      },
+      {
+        "date": "2027-01-08",
+        "day": "VR",
+        "plan": "Rust"
       }
     ],
     "next_strength": {
@@ -315,7 +315,7 @@
       "day": "ZA",
       "session": "B",
       "title": "Deadlift + OHP",
-      "today": false,
+      "today": true,
       "lifts": [
         {
           "key": "deadlift",
@@ -341,44 +341,44 @@
       {
         "lift": "SQ",
         "last_date": "2026-12-30",
-        "days": 2
+        "days": 3
       },
       {
         "lift": "DL",
-        "last_date": "2026-12-26",
-        "days": 6
+        "last_date": "2027-01-02",
+        "days": 0
       },
       {
         "lift": "BP",
         "last_date": "2026-12-30",
-        "days": 2
+        "days": 3
       },
       {
         "lift": "OHP",
-        "last_date": "2026-12-30",
-        "days": 2
+        "last_date": "2027-01-02",
+        "days": 0
       }
     ],
     "activity": {
       "days_10d": [
         false,
         false,
-        false,
         true,
         true,
         false,
         false,
         true,
         false,
-        false
+        false,
+        true
       ],
-      "active_10d": 3,
-      "streak": 0
+      "active_10d": 4,
+      "streak": 1
     },
     "strength": {
-      "haalbaar": 2,
+      "haalbaar": 1,
       "totaal": 4,
-      "tekst": "kracht 2/4 haalbaar",
+      "tekst": "kracht 1/4 haalbaar",
       "lifts": [
         {
           "lift": "Squat",
@@ -387,18 +387,18 @@
           "e1rm": 93.3,
           "ref": 126,
           "pct": 74,
-          "nodig_per_week": 6.02,
+          "nodig_per_week": 6.18,
           "test": "2027-02-08",
           "status": "krap"
         },
         {
           "lift": "Deadlift",
-          "date": "2026-12-26",
-          "set": "60 × 3",
-          "e1rm": 66.0,
+          "date": "2027-01-02",
+          "set": "60 × 5",
+          "e1rm": 70.0,
           "ref": 145,
-          "pct": 46,
-          "nodig_per_week": 12.86,
+          "pct": 48,
+          "nodig_per_week": 12.5,
           "test": "2027-02-13",
           "status": "krap"
         },
@@ -409,26 +409,26 @@
           "e1rm": 96.0,
           "ref": 104,
           "pct": 92,
-          "nodig_per_week": 1.47,
+          "nodig_per_week": 1.51,
           "test": "2027-02-08",
           "status": "haalbaar"
         },
         {
           "lift": "OHP",
-          "date": "2026-12-30",
-          "set": "60 × 4",
-          "e1rm": 68.0,
+          "date": "2027-01-02",
+          "set": "57.5 × 3",
+          "e1rm": 63.3,
           "ref": 77,
-          "pct": 88,
-          "nodig_per_week": 1.47,
+          "pct": 82,
+          "nodig_per_week": 2.29,
           "test": "2027-02-13",
-          "status": "haalbaar"
+          "status": "krap"
         }
       ]
     },
     "week": {
       "nr": 3,
-      "gedaan": 0,
+      "gedaan": 1,
       "gepland": 6,
       "niet_gelogd": [
         {
@@ -479,21 +479,13 @@
           }
         ]
       },
-      "niet_gelogd_gisteren": {
-        "date": "2026-12-31",
-        "day": "DO",
-        "plan": "Kickboksen"
-      }
+      "niet_gelogd_gisteren": null
     },
-    "vs_plan": 0.58,
-    "liften_haalbaar": 2,
+    "vs_plan": 0.61,
+    "liften_haalbaar": 1,
     "liften_totaal": 4,
-    "week_gedaan": 0,
+    "week_gedaan": 1,
     "week_gepland": 6,
-    "niet_gelogd_gisteren": {
-      "date": "2026-12-31",
-      "day": "DO",
-      "plan": "Kickboksen"
-    }
+    "niet_gelogd_gisteren": null
   }
 }
